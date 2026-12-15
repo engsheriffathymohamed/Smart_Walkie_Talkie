@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "Smart_Walkie_Talkie.kicad_sch")
-		(date "2026-12-15T08:07:49")
+		(date "2026-12-15T09:13:28")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -2180,7 +2180,7 @@
 			(description "NiceRF SA818S 1 W FM voice transceiver module, VHF or UHF variant, UART configured")
 			(fields
 				(field
-					(name "Note") "FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
+					(name "Note") "PROVISIONAL FOOTPRINT - HOLD FABRICATION pending NiceRF reply confirming the host PCB land pattern. FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
 				(field
 					(name "MPN")
 				)
@@ -2200,7 +2200,7 @@
 			)
 			(property
 				(name "Note")
-				(value "FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
+				(value "PROVISIONAL FOOTPRINT - HOLD FABRICATION pending NiceRF reply confirming the host PCB land pattern. FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
 			)
 			(property
 				(name "MPN")
@@ -4939,7 +4939,7 @@
 		(comp
 			(ref "RV1")
 			(value "10k log + switch")
-			(footprint "Potentiometer_THT:Potentiometer_Alps_RK097_Single_Horizontal_Switch")
+			(footprint "SWT_Components:Potentiometer_Alps_RK097_Single_Horizontal_Switch_EdgeSilk")
 			(datasheet "https://tech.alpsalpine.com/e/products/category/potentiometer/sub/01/series/rk097/")
 			(description "Alps RK097 9 mm potentiometer with rotary switch: unit 1 the track, unit 2 the switch")
 			(fields
@@ -4948,7 +4948,7 @@
 				(field
 					(name "Manufacturer") "Alps Alpine")
 				(field
-					(name "Footprint") "Potentiometer_THT:Potentiometer_Alps_RK097_Single_Horizontal_Switch")
+					(name "Footprint") "SWT_Components:Potentiometer_Alps_RK097_Single_Horizontal_Switch_EdgeSilk")
 				(field
 					(name "Datasheet") "https://tech.alpsalpine.com/e/products/category/potentiometer/sub/01/series/rk097/")
 				(field
@@ -6627,7 +6627,7 @@
 		(comp
 			(ref "J2")
 			(value "USB-C 16P")
-			(footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+			(footprint "SWT_Components:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Gap025")
 			(datasheet "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
 			(description "USB 2.0-only 16P Type-C Receptacle connector")
 			(fields
@@ -6636,7 +6636,7 @@
 				(field
 					(name "Manufacturer") "Korean Hroparts Elec")
 				(field
-					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+					(name "Footprint") "SWT_Components:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Gap025")
 				(field
 					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
 				(field
@@ -8127,7 +8127,7 @@
 		(comp
 			(ref "U3")
 			(value "BQ24074RGTR")
-			(footprint "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm")
+			(footprint "SWT_Components:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_TI_RGT0016C")
 			(datasheet "http://www.ti.com/lit/ds/symlink/bq24074.pdf")
 			(description "USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16")
 			(fields
@@ -8136,7 +8136,7 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm")
+					(name "Footprint") "SWT_Components:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_TI_RGT0016C")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/bq24074.pdf")
 				(field
@@ -9147,7 +9147,7 @@
 		(comp
 			(ref "U5")
 			(value "MAX17048G+T10")
-			(footprint "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm")
+			(footprint "SWT_Components:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm_Gap025")
 			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf")
 			(description "1-cell Li+ ModelGauge fuel gauge, I2C address 0x36, TDFN-8")
 			(fields
@@ -9156,7 +9156,7 @@
 				(field
 					(name "Manufacturer") "Analog Devices")
 				(field
-					(name "Footprint") "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm")
+					(name "Footprint") "SWT_Components:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm_Gap025")
 				(field
 					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf")
 				(field
