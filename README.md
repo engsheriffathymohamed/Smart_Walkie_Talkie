@@ -4,6 +4,8 @@
 
 # Smart Walkie-Talkie V1.0
 
+[![KiCad ERC 1.0B: passed](https://img.shields.io/badge/KiCad%20ERC%201.0B-passed-brightgreen)](reports/erc_schematic.rpt)
+
 **Designer: SHERIF FATHY** - Portable radio communication system - Hardware V1.0
 
 Rechargeable handheld analog FM two-way radio with digital control: ESP32-S3 controller, SA818S FM transceiver module, OLED display, 18650 cell with USB-C charging. Half-duplex push-to-talk. Two identical units.
