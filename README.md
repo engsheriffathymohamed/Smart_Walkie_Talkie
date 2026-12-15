@@ -1,4 +1,4 @@
-> **Electrical review 1.0B — SHERIF FATHY.** Use the native schematic, current netlist, PDF, BOM and updated GPIO reference. All 14 pages carry design and test notes. KiCad ERC: 0 errors, 0 warnings. 178 references, 115 nets. Not released for fabrication. U2, C301 and C601 need land patterns. R304 remains open. Use only a qualified, keyed protected 1S pack with a 10 kΩ thermistor; verify J6 polarity. The revised microphone stage was simulated using a one-pole approximation only. No hardware tests.
+> **Electrical review 1.0B — SHERIF FATHY.** All 178 references have KiCad footprints. U2 is a fit-check template only, not a production land pattern. R304 remains open. Use only a qualified, keyed protected 1S pack with a 10 kΩ thermistor; verify J6 polarity. The revised microphone stage was simulated using a one-pole approximation only. No hardware tests. Not released for fabrication.
 >
 > The original generator scripts and preliminary design studies apply to 1.0, NOT 1.0B. Do not regenerate over this revision. The new pack needs a fresh fit and safety assessment. Older power estimates and firmware assignments are not release data.
 
@@ -15,14 +15,14 @@ Rechargeable handheld analog FM two-way radio with digital control: ESP32-S3 con
 
 ## Footprint audit
 
-**Revision 1.0B • 15 December 2026 • Placement on hold.** The [BOM](bom/Smart_Walkie_Talkie_BOM.csv) and [14-sheet schematic](reports/Smart_Walkie_Talkie_schematic.pdf) agree on all 178 references across 99 BOM groups. All 175 assigned footprints resolve in KiCad 10 and their numbered pads match the symbol pin numbers. The review covered 33 distinct library footprints, including DNP positions. These checks do not prove physical fit or manufacturing readiness. No PCB has been placed or checked by DRC.
+**Revision 1.0B • 15 December 2026 • Placement on hold.** All 178 [BOM](bom/Smart_Walkie_Talkie_BOM.csv) references resolve to 36 distinct library footprints, including DNP positions. Numbered pads match netlist pin numbers; all 461 electrical connections were preserved. [KiCad ERC](reports/erc_schematic.json) returned no findings across 14 sheets. The [new project library](SWT_Components.pretty/) must travel with the project. No PCB has been placed or checked by DRC.
 
 ### Resolve before placement
 
 | References | Finding and next action |
 |---|---|
-| U2 | No footprint. Leave the SA818S variant open until the band is authorized. Verify the exact module's mechanical drawing and pin map before creating its footprint. |
-| C301, C601 | No footprints. Select 220 µF and 100 µF polymer capacitors respectively, rated at least 10 V. Check ESR, surge rating, polarity, body height and land pattern. |
+| U2 | **Fit check only.** The [NiceRF SA818S v1.8 drawing](https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf), pp. 10–11, shows module contacts, not host solder lands. The template maps 18 contacts using the 4.45 mm contact-view datum, 2.66 and 2.54 mm end offsets, and 4.60 mm lower side pitch. It provides no toe extension, right-side unnumbered lands or paste apertures. Confirm the 4.50 vs 4.45 mm discrepancy, orientation, side spacing, unnumbered metal and host land pattern with NiceRF before layout. Band remains open. |
+| C301, C601 | Assigned KEMET T520V227M010ATE040 (220 µF, 1.9 mm maximum body height) and T520W107M010ATE040 (100 µF, 1.5 mm maximum). Both are 10 V, 40 mΩ polymer tantalum. [KEMET T520](https://media.digikey.com/pdf/Data%20Sheets/Kemet%20PDFs/T520_Rev10_13_15_ds.pdf) table 2, density B: 2.37 by 2.43 mm lands, 3.87 mm inner gap. Positive stripe to pad 1. Confirm sourcing, transients, ripple and assembled clearances. |
 | U1, U4 | Drill-size conflict resolved in the project-local library: 12 ESP32 and four regulator thermal holes now use 0.30 mm plated drills and 0.60 mm lands. Confirm filled and copper-capped via-in-pad processing and stencil design with the fabricator and assembler. |
 | U3 | The charger footprint has a 1.60 mm square exposed pad. TI's RGT0016C example uses 1.68 mm. Review the perimeter pads, paste openings and thermal pad together. |
 | MK1 | The [CMC-4013-SMT-TR drawing](https://www.sameskydevices.com/product/resource/cmc-4013-smt-tr.pdf) matches the concentric land dimensions, but the manufacturer marks the part discontinued. Qualify a replacement, including polarity, sensitivity and acoustic port. |
@@ -41,7 +41,7 @@ Measurements below are in millimetres. Differences from example layouts need rev
 | [U9 USBLC6-2SC6, fig. 19](https://www.st.com/resource/en/datasheet/usblc6-2.pdf) | 1.325 × 0.60; 0.95 pitch | 1.20 × 0.60; 0.95 pitch |
 | [U10 SN74LVC2G17, DBV0006A](https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf) | 1.325 × 0.60; 0.95 pitch | 1.10 × 0.60; 0.95 pitch |
 
-**Sourcing remains open.** Only 33 references have a nonempty manufacturer part-number field, including provisional entries. Another 117 intended fitted components lack an MPN, excluding four DNP positions and 24 mounting holes, test points and solder jumpers. Manufacturer drawings were not available for every component. Confirm connector fit and mating direction, J6 harness polarity, switch geometry, and all remaining package variants before placement.
+**Sourcing remains open.** Only 35 references have a nonempty manufacturer part-number field, including provisional entries. Another 115 intended fitted components lack an MPN, excluding four DNP positions and 24 mounting holes, test points and solder jumpers. Manufacturer drawings were not available for every component. Confirm connector fit and mating direction, J6 harness polarity, switch geometry, and all remaining package variants before placement.
 
 **Thermal footprint update.** Keep the [project library](SWT_Thermal.pretty/) and [library table](fp-lib-table) together with the project. The patterns derive from KiCad 10's ESP32-S3-WROOM-1 and Texas_DRC0010J_ThermalVias. U1 retains its hole locations and stencil. U4 moves the four centers inwards and notches the two large paste openings. Both have 0.15 mm nominal annular rings and at least 0.10 mm nominal drill-edge to paste clearance. Do not treat the stencil clearance as protection against solder wicking. The PCB is not yet laid out; full DRC remains pending.
 

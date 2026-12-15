@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "Smart_Walkie_Talkie.kicad_sch")
-		(date "2026-12-15T07:24:34")
+		(date "2026-12-15T08:07:49")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -1134,16 +1134,24 @@
 		(comp
 			(ref "C301")
 			(value "220uF")
+			(footprint "SWT_Components:CP_EIA-7343-20_Kemet-V_T520_DensityB")
+			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Kemet%20PDFs/T520_Rev10_13_15_ds.pdf")
 			(description "Polarized capacitor")
 			(fields
 				(field
-					(name "Voltage") "10V minimum; polymer ESR and surge review required")
+					(name "Note") "T520 KO-CAP case V; 1.9 mm maximum body height; 40 mOhm ESR at 100 kHz; stripe is positive pad 1. Verify ripple, surge and enclosure margin.")
 				(field
-					(name "Footprint")
-				)
+					(name "Tolerance") "20%")
 				(field
-					(name "Datasheet")
-				)
+					(name "MPN") "T520V227M010ATE040")
+				(field
+					(name "Manufacturer") "KEMET")
+				(field
+					(name "Voltage") "10 V")
+				(field
+					(name "Footprint") "SWT_Components:CP_EIA-7343-20_Kemet-V_T520_DensityB")
+				(field
+					(name "Datasheet") "https://media.digikey.com/pdf/Data%20Sheets/Kemet%20PDFs/T520_Rev10_13_15_ds.pdf")
 				(field
 					(name "Description") "Polarized capacitor")
 			)
@@ -1153,8 +1161,24 @@
 				(description "Polarized capacitor")
 			)
 			(property
+				(name "Note")
+				(value "T520 KO-CAP case V; 1.9 mm maximum body height; 40 mOhm ESR at 100 kHz; stripe is positive pad 1. Verify ripple, surge and enclosure margin.")
+			)
+			(property
+				(name "Tolerance")
+				(value "20%")
+			)
+			(property
+				(name "MPN")
+				(value "T520V227M010ATE040")
+			)
+			(property
+				(name "Manufacturer")
+				(value "KEMET")
+			)
+			(property
 				(name "Voltage")
-				(value "10V minimum; polymer ESR and surge review required")
+				(value "10 V")
 			)
 			(property
 				(name "Sheetname")
@@ -2151,19 +2175,19 @@
 		(comp
 			(ref "U2")
 			(value "SA818S / BAND TBD")
+			(footprint "SWT_Components:NiceRF_SA818S_18P_FitCheck")
 			(datasheet "https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf")
 			(description "NiceRF SA818S 1 W FM voice transceiver module, VHF or UHF variant, UART configured")
 			(fields
 				(field
-					(name "Note") "No band selected; verify ordered module before layout")
+					(name "Note") "FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
 				(field
 					(name "MPN")
 				)
 				(field
 					(name "Manufacturer") "NiceRF")
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "SWT_Components:NiceRF_SA818S_18P_FitCheck")
 				(field
 					(name "Datasheet") "https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf")
 				(field
@@ -2176,7 +2200,7 @@
 			)
 			(property
 				(name "Note")
-				(value "No band selected; verify ordered module before layout")
+				(value "FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned.")
 			)
 			(property
 				(name "MPN")
@@ -4024,16 +4048,24 @@
 		(comp
 			(ref "C601")
 			(value "100uF")
+			(footprint "SWT_Components:CP_EIA-7343-15_Kemet-W_T520_DensityB")
+			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Kemet%20PDFs/T520_Rev10_13_15_ds.pdf")
 			(description "Polarized capacitor")
 			(fields
 				(field
-					(name "Voltage") "10V minimum; polymer ESR and surge review required")
+					(name "Note") "T520 KO-CAP case W; 1.5 mm maximum body height; 40 mOhm ESR at 100 kHz; stripe is positive pad 1. Verify ripple, surge and enclosure margin.")
 				(field
-					(name "Footprint")
-				)
+					(name "Tolerance") "20%")
 				(field
-					(name "Datasheet")
-				)
+					(name "MPN") "T520W107M010ATE040")
+				(field
+					(name "Manufacturer") "KEMET")
+				(field
+					(name "Voltage") "10 V")
+				(field
+					(name "Footprint") "SWT_Components:CP_EIA-7343-15_Kemet-W_T520_DensityB")
+				(field
+					(name "Datasheet") "https://media.digikey.com/pdf/Data%20Sheets/Kemet%20PDFs/T520_Rev10_13_15_ds.pdf")
 				(field
 					(name "Description") "Polarized capacitor")
 			)
@@ -4043,8 +4075,24 @@
 				(description "Polarized capacitor")
 			)
 			(property
+				(name "Note")
+				(value "T520 KO-CAP case W; 1.5 mm maximum body height; 40 mOhm ESR at 100 kHz; stripe is positive pad 1. Verify ripple, surge and enclosure margin.")
+			)
+			(property
+				(name "Tolerance")
+				(value "20%")
+			)
+			(property
+				(name "MPN")
+				(value "T520W107M010ATE040")
+			)
+			(property
+				(name "Manufacturer")
+				(value "KEMET")
+			)
+			(property
 				(name "Voltage")
-				(value "10V minimum; polymer ESR and surge review required")
+				(value "10 V")
 			)
 			(property
 				(name "Sheetname")
