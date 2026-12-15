@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "Smart_Walkie_Talkie.kicad_sch")
-		(date "2026-12-15T01:55:59")
+		(date "2026-12-15T07:24:34")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -951,7 +951,7 @@
 		(comp
 			(ref "U1")
 			(value "ESP32-S3-WROOM-1-N8")
-			(footprint "RF_Module:ESP32-S3-WROOM-1")
+			(footprint "SWT_Thermal:ESP32-S3-WROOM-1_Thermal_030")
 			(datasheet "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 			(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
 			(fields
@@ -960,7 +960,7 @@
 				(field
 					(name "Manufacturer") "Espressif")
 				(field
-					(name "Footprint") "RF_Module:ESP32-S3-WROOM-1")
+					(name "Footprint") "SWT_Thermal:ESP32-S3-WROOM-1_Thermal_030")
 				(field
 					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 				(field
@@ -8724,7 +8724,7 @@
 		(comp
 			(ref "U4")
 			(value "TPS63001DRCR")
-			(footprint "Package_SON:Texas_DRC0010J_ThermalVias")
+			(footprint "SWT_Thermal:Texas_DRC0010J_Thermal_030")
 			(datasheet "http://www.ti.com/lit/ds/symlink/tps63000.pdf")
 			(description "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1.7A Switch Current, 3.3V Output Voltage, VSON-10")
 			(fields
@@ -8733,7 +8733,7 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Footprint") "Package_SON:Texas_DRC0010J_ThermalVias")
+					(name "Footprint") "SWT_Thermal:Texas_DRC0010J_Thermal_030")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tps63000.pdf")
 				(field

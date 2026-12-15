@@ -23,7 +23,7 @@ Rechargeable handheld analog FM two-way radio with digital control: ESP32-S3 con
 |---|---|
 | U2 | No footprint. Leave the SA818S variant open until the band is authorized. Verify the exact module's mechanical drawing and pin map before creating its footprint. |
 | C301, C601 | No footprints. Select 220 µF and 100 µF polymer capacitors respectively, rated at least 10 V. Check ESR, surge rating, polarity, body height and land pattern. |
-| U1, U4 | The ESP32 module has 12 thermal holes and the regulator has four, all drilled at 0.20 mm. The project minimum is 0.30 mm. Confirm fabrication and via-in-pad treatment before revising footprints or rules. |
+| U1, U4 | Drill-size conflict resolved in the project-local library: 12 ESP32 and four regulator thermal holes now use 0.30 mm plated drills and 0.60 mm lands. Confirm filled and copper-capped via-in-pad processing and stencil design with the fabricator and assembler. |
 | U3 | The charger footprint has a 1.60 mm square exposed pad. TI's RGT0016C example uses 1.68 mm. Review the perimeter pads, paste openings and thermal pad together. |
 | MK1 | The [CMC-4013-SMT-TR drawing](https://www.sameskydevices.com/product/resource/cmc-4013-smt-tr.pdf) matches the concentric land dimensions, but the manufacturer marks the part discontinued. Qualify a replacement, including polarity, sensitivity and acoustic port. |
 | RV1, L401 | Confirm the exact switched RK097 ordering code and shaft geometry. L401 is a zero-ohm receive evaluation link on an inductor footprint; verify the selected link fits. It is not a transmit filter. |
@@ -36,12 +36,14 @@ Measurements below are in millimetres. Differences from example layouts need rev
 |---|---|---|
 | [U1 ESP32-S3-WROOM-1, fig. 11-1](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) | 1.27 pitch; 1.50 × 0.90 perimeter; 3.90 square center | Same perimeter; 3.70 square center |
 | [U3 BQ24074, RGT0016C](https://www.ti.com/lit/ds/symlink/bq24074.pdf) | 0.875 × 0.25 perimeter; 1.60 square center | 0.60 × 0.24 perimeter; 1.68 square center |
-| [U4 TPS63001, DRC0010J](https://www.ti.com/lit/ds/symlink/tps63001.pdf) | 0.60 × 0.24 perimeter; 1.65 × 2.40 center | Matching pad sizes; drill conflict above |
+| [U4 TPS63001, DRC0010J](https://www.ti.com/lit/ds/symlink/tps63001.pdf) | 0.60 × 0.24 perimeter; 1.65 × 2.40 center | Matching pad sizes; project-specific drill positions and paste windows |
 | [U6 TLV9001, DCK0005A](https://www.ti.com/lit/ds/symlink/tlv9001.pdf) | 1.025 × 0.35; 0.65 pitch | 0.95 × 0.40; 0.65 pitch |
 | [U9 USBLC6-2SC6, fig. 19](https://www.st.com/resource/en/datasheet/usblc6-2.pdf) | 1.325 × 0.60; 0.95 pitch | 1.20 × 0.60; 0.95 pitch |
 | [U10 SN74LVC2G17, DBV0006A](https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf) | 1.325 × 0.60; 0.95 pitch | 1.10 × 0.60; 0.95 pitch |
 
-**Sourcing remains open.** Only 33 references have a nonempty manufacturer part-number field, including provisional entries. Another 117 intended fitted components lack an MPN, excluding four DNP positions and 24 mounting holes, test points and solder jumpers. Manufacturer drawings were not available for every component. Confirm connector fit and mating direction, J6 harness polarity, switch geometry, and all remaining package variants before placement. No schematic, BOM or footprint changes were made in this audit.
+**Sourcing remains open.** Only 33 references have a nonempty manufacturer part-number field, including provisional entries. Another 117 intended fitted components lack an MPN, excluding four DNP positions and 24 mounting holes, test points and solder jumpers. Manufacturer drawings were not available for every component. Confirm connector fit and mating direction, J6 harness polarity, switch geometry, and all remaining package variants before placement.
+
+**Thermal footprint update.** Keep the [project library](SWT_Thermal.pretty/) and [library table](fp-lib-table) together with the project. The patterns derive from KiCad 10's ESP32-S3-WROOM-1 and Texas_DRC0010J_ThermalVias. U1 retains its hole locations and stencil. U4 moves the four centers inwards and notches the two large paste openings. Both have 0.15 mm nominal annular rings and at least 0.10 mm nominal drill-edge to paste clearance. Do not treat the stencil clearance as protection against solder wicking. The PCB is not yet laid out; full DRC remains pending.
 
 ## Original 1.0 history (superseded)
 
