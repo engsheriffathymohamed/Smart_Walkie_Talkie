@@ -90,7 +90,7 @@
 "TP17","SDA","TestPoint:TestPoint_Pad_D1.5mm","1","","","","","",""
 "TP18","SCL","TestPoint:TestPoint_Pad_D1.5mm","1","","","","","",""
 "U1","ESP32-S3-WROOM-1-N8","SWT_Thermal:ESP32-S3-WROOM-1_Thermal_030","1","Espressif","ESP32-S3-WROOM-1-N8","","","",""
-"U2","SA818S / BAND TBD","SWT_Components:NiceRF_SA818S_18P_FitCheck","1","NiceRF","","","","","FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned."
+"U2","SA818S / BAND TBD","SWT_Components:NiceRF_SA818S_18P_FitCheck","1","NiceRF","","","","","PROVISIONAL FOOTPRINT - HOLD FABRICATION pending NiceRF reply confirming the host PCB land pattern. FIT CHECK ONLY: 1:1 projected contacts, no paste. NiceRF rev 1.8 pp 10-11: verify orientation, 4.45/4.50 offsets, end pitch and solder lands with vendor before fabrication. Band unassigned."
 "U3","BQ24074RGTR","Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm","1","Texas Instruments","BQ24074RGTR","","","",""
 "U4","TPS63001DRCR","SWT_Thermal:Texas_DRC0010J_Thermal_030","1","Texas Instruments","TPS63001DRCR","","","",""
 "U5","MAX17048G+T10","Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm","1","Analog Devices","MAX17048G+T10","","","",""
