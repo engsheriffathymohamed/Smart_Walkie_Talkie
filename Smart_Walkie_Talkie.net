@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "Smart_Walkie_Talkie.kicad_sch")
-		(date "2026-12-15T09:13:28")
+		(date "2026-12-16T15:55:52")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -6573,11 +6573,11 @@
 		(comp
 			(ref "F1")
 			(value "1.1A PTC")
-			(footprint "Fuse:Fuse_1206_3216Metric")
+			(footprint "SWT_Components:PTC_1206_3216Metric_Provisional")
 			(description "Resettable fuse, polymeric positive temperature coefficient")
 			(fields
 				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+					(name "Footprint") "SWT_Components:PTC_1206_3216Metric_Provisional")
 				(field
 					(name "Datasheet")
 				)
@@ -7464,11 +7464,11 @@
 		(comp
 			(ref "F2")
 			(value "1.5A PTC")
-			(footprint "Fuse:Fuse_1206_3216Metric")
+			(footprint "SWT_Components:PTC_1206_3216Metric_Provisional")
 			(description "Resettable fuse, polymeric positive temperature coefficient")
 			(fields
 				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+					(name "Footprint") "SWT_Components:PTC_1206_3216Metric_Provisional")
 				(field
 					(name "Datasheet")
 				)

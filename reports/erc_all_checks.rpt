@@ -1,0 +1,93 @@
+ERC report (2026-12-16T09:39:58, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[four_way_junction]: Four items connected at 1041400, 685800
+    ; warning
+    @(104.14 mm, 68.58 mm): Symbol #PWR14005 Pin 1 [Power input, Line]
+    @(104.14 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 1193800, 685800
+    ; warning
+    @(119.38 mm, 68.58 mm): Symbol #PWR14006 Pin 1 [Power input, Line]
+    @(119.38 mm, 66.04 mm): Vertical Wire, length 2.54 mm
+[four_way_junction]: Four items connected at 1346200, 685800
+    ; warning
+    @(134.62 mm, 68.58 mm): Symbol #PWR14007 Pin 1 [Power input, Line]
+    @(134.62 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 1498600, 685800
+    ; warning
+    @(149.86 mm, 68.58 mm): Symbol #PWR14008 Pin 1 [Power input, Line]
+    @(149.86 mm, 66.04 mm): Vertical Wire, length 2.54 mm
+[four_way_junction]: Four items connected at 1651000, 685800
+    ; warning
+    @(165.10 mm, 68.58 mm): Symbol #PWR14009 Pin 1 [Power input, Line]
+    @(165.10 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 1803400, 685800
+    ; warning
+    @(180.34 mm, 68.58 mm): Symbol #PWR14010 Pin 1 [Power input, Line]
+    @(180.34 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 1955800, 685800
+    ; warning
+    @(195.58 mm, 68.58 mm): Symbol #PWR14011 Pin 1 [Power input, Line]
+    @(195.58 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 2108200, 685800
+    ; warning
+    @(210.82 mm, 68.58 mm): Symbol #PWR14012 Pin 1 [Power input, Line]
+    @(210.82 mm, 68.58 mm): Vertical Wire, length 0.00 mm
+[four_way_junction]: Four items connected at 1701800, 1295400
+    ; warning
+    @(170.18 mm, 129.54 mm): Vertical Wire, length 20.32 mm
+    @(165.10 mm, 129.54 mm): Horizontal Wire, length 5.08 mm
+[four_way_junction]: Four items connected at 736600, 889000
+    ; warning
+    @(73.66 mm, 88.90 mm): Horizontal Wire, length 10.16 mm
+    @(73.66 mm, 88.90 mm): Vertical Wire, length 7.62 mm
+[four_way_junction]: Four items connected at 1244600, 889000
+    ; warning
+    @(124.46 mm, 83.82 mm): Vertical Wire, length 5.08 mm
+    @(124.46 mm, 88.90 mm): Horizontal Wire, length 10.16 mm
+[four_way_junction]: Four items connected at 1752600, 889000
+    ; warning
+    @(175.26 mm, 88.90 mm): Vertical Wire, length 7.62 mm
+    @(175.26 mm, 88.90 mm): Horizontal Wire, length 10.16 mm
+[four_way_junction]: Four items connected at 2260600, 889000
+    ; warning
+    @(226.06 mm, 88.90 mm): Vertical Wire, length 7.62 mm
+    @(226.06 mm, 83.82 mm): Vertical Wire, length 5.08 mm
+[footprint_filter]: Assigned footprint (fuse_1206_3216metric) doesn't match footprint filters (*polyfuse* *PTC*)
+    ; warning
+    @(87.63 mm, 76.20 mm): Symbol F1 [Polyfuse]
+[footprint_filter]: Assigned footprint (fuse_1206_3216metric) doesn't match footprint filters (*polyfuse* *PTC*)
+    ; warning
+    @(189.23 mm, 121.92 mm): Symbol F2 [Polyfuse]
+
+***** Sheet /02 ESP32-S3 Controller/
+
+***** Sheet /03 RF Transceiver/
+
+***** Sheet /04 Antenna Interface/
+
+***** Sheet /05 Microphone Preamplifier/
+
+***** Sheet /06 Audio Power Amplifier/
+
+***** Sheet /07 PTT and User Controls/
+
+***** Sheet /08 OLED Display/
+
+***** Sheet /09 USB Type-C Interface/
+
+***** Sheet /10 Battery Charger and Protection/
+
+***** Sheet /11 Voltage Regulators/
+
+***** Sheet /12 Battery Monitoring/
+
+***** Sheet /13 Status Indicators/
+
+***** Sheet /14 Programming and Test Points/
+
+ ** ERC messages: 15  Errors 0  Warnings 15
+
+ ** Ignored checks:
+    - None
