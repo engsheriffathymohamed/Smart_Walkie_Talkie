@@ -1,12 +1,4 @@
 {
-  "erc": {
-    "rule_severities": {
-      "four_way_junction": "warning",
-      "single_global_label": "warning",
-      "simulation_model_issue": "warning",
-      "footprint_filter": "warning"
-    }
-  },
   "board": {
     "3dviewports": [],
     "design_settings": {
