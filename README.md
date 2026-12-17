@@ -1,17 +1,28 @@
-> **Electrical review 1.0B — SHERIF FATHY.** All 178 references have KiCad footprints. U2 is a fit-check template only, not a production land pattern. R304 remains open. Use only a qualified, keyed protected 1S pack with a 10 kΩ thermistor; verify J6 polarity. The revised microphone stage was simulated using a one-pole approximation only. No hardware tests. Not released for fabrication.
->
-> The original generator scripts and preliminary design studies apply to 1.0, NOT 1.0B. Do not regenerate over this revision. The new pack needs a fresh fit and safety assessment. Older power estimates and firmware assignments are not release data.
+# Smart Walkie-Talkie | Hardware 1.0B
 
-# Smart Walkie-Talkie V1.0
+**Engineering snapshot • Rev 04 • 17 December 2026 • Fabrication on hold**
 
-[![KiCad ERC 1.0B: passed](https://img.shields.io/badge/KiCad%20ERC%201.0B-passed-brightgreen)](reports/erc_schematic.rpt)
-[![PCB placement: on hold](https://img.shields.io/badge/PCB%20placement-on%20hold-orange)](#footprint-audit)
+Designed by Sherif Fathy. Handheld half-duplex radio with an ESP32-S3, SA818S, OLED and USB-C charging.
 
-**Designer: SHERIF FATHY** - Portable radio communication system - Hardware V1.0
+## Open the correct design in KiCad 10
 
-Rechargeable handheld analog FM two-way radio with digital control: ESP32-S3 controller, SA818S FM transceiver module, OLED display, 18650 cell with USB-C charging. Half-duplex push-to-talk. Two identical units.
+- **Current PCB:** [routed board](Smart_Walkie_Talkie-routed.kicad_pcb) and [routed project rules](Smart_Walkie_Talkie-routed.kicad_pro). The unsuffixed PCB is the older baseline with 86 open connections. Do not order it.
+- **Schematic:** [root sheet](Smart_Walkie_Talkie.kicad_sch) and its 13 child sheets. Keep both project-local footprint libraries and the library tables with the project.
+- **Exports:** [BOM](bom/Smart_Walkie_Talkie_BOM.csv) and [netlist](Smart_Walkie_Talkie.net). U1, U6, U9 and U10 now use the routed footprints.
+- **Checks:** [current DRC](reports/Rev04-Routed-DRC.json) has zero active errors, warnings or opens, with one documented U4 exclusion. Schematic ERC was clean; 178 footprint assignments and 461 assigned terminals matched. Older DRC/DFM reports, the schematic PDF and images are historical snapshots.
 
-> **Do not transmit.** The RF band is unassigned and R304 is intentionally unpopulated. Confirm applicable NTRA requirements before hardware testing. See the [regulatory notes](docs/05_Regulatory_Requirements.md).
+## Before fabrication
+
+Read the [Rev 04 fabrication notes](FAB_ORDER.txt). The board is four layers, 1.60 mm nominal, JLC04161H-7628. The USB and RF impedances are targets, not measurements. The latest reroutes improved MK1 ground-ring clearance, cleared both jumper vias and moved the UART RX via away from the USB return path.
+
+1. Obtain NiceRF guidance on the [U2 land pattern and pad 19](docs/U2-SA818S-Pad19.md). Qualify the discontinued MK1 replacement and resolve its center via.
+2. Review MCU_3V3 and ESP_BOOT same-net gaps, narrow U3/U4 pads and silkscreen. Confirm NP-155F, impedance testing, selective fill and cap planarity with JLCPCB.
+3. Complete sourcing and mechanical checks. Use a qualified, keyed protected 1S pack with a 10 kΩ thermistor and verify J6 polarity. The microphone simulation is preliminary; no hardware validation is claimed.
+4. Repeat checks after any changes and inspect final fabrication outputs before release. Keep R304 unpopulated; do not transmit without the applicable authorizations. See the [regulatory notes](docs/05_Regulatory_Requirements.md).
+
+## Historical design notes
+
+The following records predate Rev 04. The earlier footprint and routing status is retained for traceability, not as current ordering guidance. Do not regenerate the current design from the 1.0 scripts.
 
 ## Footprint audit
 

@@ -1,0 +1,97 @@
+SMART WALKIE TALKIE  |  JLCPCB BARE-BOARD ORDER NOTES  |  REV 04  |  2026-12-17
+Status: RFQ / engineering review only. Hold fabrication for written release.
+Board: Smart_Walkie_Talkie-routed.kicad_pcb | 55 x 105 mm outline envelope
+KiCad board SHA-256: bdecc5d4ed2d37ec9c32aeb85025dd2f53f26b60b37b2ece4c02b0358e629406
+
+REV 04 | ROUTED ENGINEERING SNAPSHOT - NOT FOR PRODUCTION
+KiCad stack: JLC04161H-7628. Black mask and white legend, ENIG as modeled;
+confirm order options before release. Preserve published layer dimensions.
+MK1 ground-ring clearance 0.20 mm; JP1 and JP2 ground drills relocated.
+UART RX via shifted away from the USB pair. Refilled L2 margin across the
+coupled section: 0.2445 mm minimum. Verify impedance separately.
+Outstanding: MK1.2 via is outside the 16-hole fill request below. Resolve
+capsule selection, drill escape or fill approval before manufacturing.
+Review MCU_3V3 and ESP_BOOT etch gaps, narrow U3/U4 lands and legend.
+
+REV 03 ARTWORK CHANGES
+U1: nine 0.90 mm square GND lands on 1.40 mm pitch (3.70 mm overall).
+    All 12 thermal drill locations and antenna keepout retained.
+U9: ST USBLC6-2SC6, 1.20 x 0.60 mm lands, 0.95 mm pitch, 2.30 mm row
+    spacing. Local L4 trace ends adjusted; controlled L1 pair unchanged.
+U6 and U10: TI DCK0005A and DBV0006A land patterns, respectively.
+
+ORDER SETTINGS
+Impedance control: YES. Select JLC04161H-7628, not 7628A or a generic stack.
+4-layer FR-4, 1.60 mm nominal finished thickness. Outer copper 1 oz;
+inner copper 0.5 oz. Request Nan Ya NP-155F; confirm availability.
+
+STACK FROM TOP TO BOTTOM (nominal dimensions in mm)
+  L1  F.Cu     0.0350   Signal / RF and USB
+      7628     0.2104   Prepreg, nominal Dk 4.4
+  L2  In1.Cu   0.0152   GND reference
+      Core     1.0650   Nominal Dk 4.6
+  L3  In2.Cu   0.0152   SYS_POWER, signals and local USB ground fill
+      7628     0.2104   Prepreg, nominal Dk 4.4
+  L4  B.Cu     0.0350   Signal / components
+Use the named stack's finished process data for impedance modeling. Include
+actual plated copper thickness, etched profile and solder mask. The nominal
+copper table does not prescribe a finished trace cross section.
+
+CONTROLLED IMPEDANCE  |  dimensions below are drawn artwork, not CAM values
+
+1. USB D+ / D-  |  90 ohm DIFFERENTIAL +/-10% (81 to 99 ohm)
+   L1 edge-coupled microstrip over L2 GND. Each trace 0.250 mm wide;
+   0.200 mm edge-to-edge gap on the 28.99 mm parallel run.
+   D+  R905 pad 1 to U9 pad 4   Net-(R905-Pad1)
+   D-  R906 pad 1 to U9 pad 6   Net-(R906-Pad1)
+   Apply the controlled cross section to the uniform L1 pair. Preserve
+   spacing symmetry, transitions, stitching vias and local L3 GND copper.
+   L4 breakouts at U1, resistors, U9 and J2 are not uniform L1 geometry.
+   Do not assume L3 is a continuous ground plane.
+
+2. RF antenna feed  |  50 ohm SINGLE-ENDED, requested tolerance +/-10%
+   L1 microstrip over L2 GND. Drawn width 0.360 mm on both feed sections:
+   /RF_ANT: U2 pad 12 to L401 pad 1; C401 pad 1 on this net.
+   /04 Antenna Interface/RF_ANT_SMA: L401 pad 2 to J1 pad 1; C402 pad 1.
+   Preserve the matching network pads and SMA launch geometry.
+
+FAB REVIEW BEFORE RELEASE
+Return the proposed production stack, predicted impedances, final widths
+and USB gap for both impedance targets. Flag any required artwork changes;
+do not substitute stack, materials or change nominal geometry without
+written approval. Confirm NP-155F availability and written acceptance of
+both +/-10% limits. Quote precision testing and TDR coupon reports for
+both structures, with test method, sampling and pass/fail criteria.
+
+MANDATORY VIA-IN-PAD PROCESSING | IPC-4761 TYPE VII (POFV)
+JLCPCB option: Epoxy Filled & Capped. Apply to these 16 thermal holes:
+  U1 ESP32-S3-WROOM-1-N8  | B.Cu GND pad 41 | 12 plated holes
+  U4 TPS63001DRCR          | B.Cu GND pad 11 |  4 plated holes
+Each has a 0.30 mm drill and a 0.60 mm copper land. Fill the plated
+holes with non-conductive epoxy, planarize and copper-cap both ends.
+Keep the thermal pads flat and solderable for SMT reflow. Tenting or
+solder-mask plugging alone is not acceptable.
+These holes are part of footprint pads, not component lead holes.
+Identify by reference, pad number and location, not drill diameter alone:
+278 other vias share the 0.30 mm drill. Provide a marked CAM fill map.
+Confirm selective processing or obtain approval for any broader scope.
+Keep component lead holes open. Quote the process and confirm cap copper
+thickness on each face, fill/void criteria, inspection method and maximum
+local recess and protrusion relative to the surrounding finished SMT pad.
+No recess or protrusion limit is accepted until agreed in writing.
+
+BUYER CHECKS BEFORE RELEASE
+- Obtain NiceRF approval of the SA818S variant and host land pattern.
+  U2 pad 19 is provisional: exposed, no assigned net, no paste. Confirm
+  its function, grounding, vias, mask and keepout before PCB release.
+  Confirm paste apertures for pads 1-19 before stencil release.
+- Confirm quantity, surface finish, solder mask, stackup, material,
+  impedance testing and via treatment. No substitutions without approval.
+- Complete fit and DFM review. After any PCB change, refill zones, rerun
+  DRC and schematic checks, revise these notes and recompute the hash.
+- Check final Gerbers and drills against the identified board. Enable
+  Confirm Production Files and review CAM data before written release.
+
+JLCPCB references:
+https://jlcpcb.com/impedance
+https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator

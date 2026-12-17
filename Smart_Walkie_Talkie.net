@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "Smart_Walkie_Talkie.kicad_sch")
-		(date "2026-12-15T09:13:28")
+		(date "2026-12-17T15:51:30")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -951,7 +951,7 @@
 		(comp
 			(ref "U1")
 			(value "ESP32-S3-WROOM-1-N8")
-			(footprint "SWT_Thermal:ESP32-S3-WROOM-1_Thermal_030")
+			(footprint "SWT_Thermal:ESP32-S3-WROOM-1_EP37_12V")
 			(datasheet "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 			(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
 			(fields
@@ -960,7 +960,7 @@
 				(field
 					(name "Manufacturer") "Espressif")
 				(field
-					(name "Footprint") "SWT_Thermal:ESP32-S3-WROOM-1_Thermal_030")
+					(name "Footprint") "SWT_Thermal:ESP32-S3-WROOM-1_EP37_12V")
 				(field
 					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 				(field
@@ -2288,7 +2288,7 @@
 		(comp
 			(ref "U10")
 			(value "74LVC2G17")
-			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(footprint "SWT_Components:TI_DBV0006A_SOT-23-6")
 			(datasheet "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
 			(description "Dual Buffer, Schmitt Triggered, Low-Voltage CMOS")
 			(fields
@@ -2297,7 +2297,7 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+					(name "Footprint") "SWT_Components:TI_DBV0006A_SOT-23-6")
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
 				(field
@@ -3973,7 +3973,7 @@
 		(comp
 			(ref "U6")
 			(value "TLV9001IDCKR")
-			(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+			(footprint "SWT_Components:TI_DCK0005A_SC70-5")
 			(datasheet "https://www.ti.com/lit/ds/symlink/tlv9001.pdf")
 			(description "Low-power, Rail-to-Rail, 1MHz Operational Amplifier, SOT-353")
 			(fields
@@ -3982,7 +3982,7 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+					(name "Footprint") "SWT_Components:TI_DCK0005A_SC70-5")
 				(field
 					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tlv9001.pdf")
 				(field
@@ -7074,7 +7074,7 @@
 		(comp
 			(ref "U9")
 			(value "USBLC6-2SC6")
-			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(footprint "SWT_Components:ST_USBLC6-2SC6_SOT23-6")
 			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
 			(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
 			(fields
@@ -7083,7 +7083,7 @@
 				(field
 					(name "Manufacturer") "STMicroelectronics")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+					(name "Footprint") "SWT_Components:ST_USBLC6-2SC6_SOT23-6")
 				(field
 					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
 				(field

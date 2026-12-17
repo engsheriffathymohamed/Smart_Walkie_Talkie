@@ -1,0 +1,2 @@
+# Preserve the exact routed PCB bytes referenced by the fabrication SHA-256.
+/Smart_Walkie_Talkie-routed.kicad_pcb -text diff

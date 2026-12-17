@@ -22,3 +22,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Local supplier correspondence and machine-specific audit data
+/*.eml
+/reports/Smart-Walkie-Talkie-File-Audit.xlsx
