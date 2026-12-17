@@ -1,0 +1,11 @@
+{
+  "findings": [
+    "NOTE BT1 pin 1 (+) is under raised part DS1 OLED 0.96in: needs 3 mm standoff and insulation",
+    "NOTE BT1 hole A is under raised part DS1 OLED 0.96in: needs 3 mm standoff and insulation"
+  ],
+  "areaUsedPercent": {
+    "front": 36.5,
+    "back": 69.6
+  },
+  "picture": "docs/images/placement_plan.png"
+}

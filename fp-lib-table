@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SWT_Thermal")(type "KiCad")(uri "${KIPRJMOD}/SWT_Thermal.pretty")(options "")(descr "Project-specific thermal drill patterns for U1 and U4"))
+  (lib (name "SWT_Components")(type "KiCad")(uri "${KIPRJMOD}/SWT_Components.pretty")(options "")(descr "KEMET T520 density B and provisional SA818S template"))
+)

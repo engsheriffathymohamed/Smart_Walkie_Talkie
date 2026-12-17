@@ -1,0 +1,102 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T08:11:07",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb",
+            "violations": []
+        },
+        {
+            "path": "/02 ESP32-S3 Controller/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/740feb02-fe51-46c3-abee-9eccd4c9d5cc",
+            "violations": []
+        },
+        {
+            "path": "/03 RF Transceiver/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/56bf7601-dfc2-412b-a0ac-e5b2ff5bc206",
+            "violations": []
+        },
+        {
+            "path": "/04 Antenna Interface/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/341af0a1-33e7-4449-bc01-d21c33897a3b",
+            "violations": []
+        },
+        {
+            "path": "/05 Microphone Preamplifier/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/e1c634ca-ddb2-4f31-9693-af42f91854a8",
+            "violations": []
+        },
+        {
+            "path": "/06 Audio Power Amplifier/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/db5f4837-2458-4072-a5d3-55c7a7463b39",
+            "violations": []
+        },
+        {
+            "path": "/07 PTT and User Controls/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/c54f8df6-935f-4b1c-9fd9-2e44fa01e34f",
+            "violations": []
+        },
+        {
+            "path": "/08 OLED Display/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/90a48079-4f2d-4ad6-b430-60cb9a79e2aa",
+            "violations": []
+        },
+        {
+            "path": "/09 USB Type-C Interface/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/aa0c5c22-c729-40a2-883a-2bdf89053848",
+            "violations": []
+        },
+        {
+            "path": "/10 Battery Charger and Protection/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/3842b5c5-ef18-4381-ad01-c124033d2ce6",
+            "violations": []
+        },
+        {
+            "path": "/11 Voltage Regulators/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/b0e3764b-ecd6-44cc-a341-584327dc2786",
+            "violations": []
+        },
+        {
+            "path": "/12 Battery Monitoring/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/7be34f72-900d-4da2-8e4e-cdd533f400bd",
+            "violations": []
+        },
+        {
+            "path": "/13 Status Indicators/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/a2378d40-b2d5-448b-93b1-35f3c75c2ab9",
+            "violations": []
+        },
+        {
+            "path": "/14 Programming and Test Points/",
+            "uuid_path": "/eed046ed-5d42-4359-9810-85d3e7ab9abb/572f8cf9-6af7-4cde-966f-540718e4f0a3",
+            "violations": []
+        }
+    ],
+    "source": "Smart_Walkie_Talkie.kicad_sch"
+}
