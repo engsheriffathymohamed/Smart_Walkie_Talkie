@@ -11231,7 +11231,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Vishay Beyschlag"
 			(at 590.042 60.96 90)
 			(effects
 				(font
@@ -11240,7 +11240,16 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" ""
+		(property "MPN" "MCT06030D9602BP500"
+			(at 591.82 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28700/mcx0x0xpre.pdf"
 			(at 591.82 60.96 0)
 			(effects
 				(font
@@ -13250,7 +13259,25 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "Harwin"
+			(at 485.14 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "M20-9990445"
+			(at 485.14 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.harwin.com/products/M20-9990445"
 			(at 485.14 322.58 0)
 			(effects
 				(font
@@ -16028,7 +16055,25 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "Harwin"
+			(at 604.52 254.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "M20-9990645"
+			(at 604.52 254.0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.harwin.com/products/M20-9990645"
 			(at 604.52 254.0 0)
 			(effects
 				(font
@@ -17180,7 +17225,25 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "Harwin"
+			(at 767.08 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "M20-9990245"
+			(at 767.08 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.harwin.com/products/M20-9990245"
 			(at 767.08 289.56 0)
 			(effects
 				(font
@@ -17240,7 +17303,25 @@
 			)
 			(hide yes)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "Harwin"
+			(at 571.5 393.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "M20-9990245"
+			(at 571.5 393.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" "https://www.harwin.com/products/M20-9990245"
 			(at 571.5 393.7 0)
 			(effects
 				(font

@@ -20,7 +20,13 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 
 KiCad reported zero errors and zero open connections, with three ERC and three DRC warnings. These checks do not verify radio performance, battery safety, part fit or regulatory compliance. Some mechanical models are simplified or missing. Manufacturer reference documents belong to their respective publishers.
 
-## Archives
+## Front-panel review revision
 
-- [Current V1.0 UHF prototype review package](SF_Talkie_V1.0_UHF_Prototype_Review.zip)
-- [Earlier engineering review snapshot](SF_Talkie_V1.0_Engineering_Review.zip) — superseded by the current package.
+Use the [redesigned PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb), [matching BOM](SF-Talkie/Assembly/SF_Talkie_BOM.xlsx) and [validation reports](SF-Talkie/Validation/) together. The two-sided layout has 44 front and 85 rear SMD placements. The [front-panel models](SF-Talkie/KiCad/Models/) show provisional fit, not supplier-verified parts. R16 still requires sourcing confirmation. See the [mounting dimensions and open issues](SF-Talkie/READ_ME_FIRST.md).
+
+## Historical archives
+
+These archives predate the integrated front-panel layout. Do not mix them with the current placement or fabrication files.
+
+- [Earlier UHF prototype](SF_Talkie_V1.0_UHF_Prototype_Review.zip)
+- [Earlier engineering snapshot](SF_Talkie_V1.0_Engineering_Review.zip)
