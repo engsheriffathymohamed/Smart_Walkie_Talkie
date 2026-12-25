@@ -4,13 +4,31 @@
 **REVIEW HOLD — do not order, power a real cell, or radiate from this revision.** This is a routed development design, not a certified product. The preliminary engineering workbook predates the PCB. This note and the BOM's actual netlist and GPIO tabs supersede preliminary assignments or unspecified options there.
 
 ## Contents and authority
-The KiCad directory contains the editable project, single A1 sheet, 4-layer board, local libraries and mechanical models. Keep those files together and install the stock KiCad 10 symbol, footprint and model libraries. The Assembly folder contains a grouped workbook, STEP and native KiCad SMD positions in mm. The 129 positions (44 top, 85 bottom) exclude through-hole parts, non-placement features and tuning pads. Manually fit remaining purchased parts to the board reference and polarity marks. Use two boards and the Pair quantity, not two copies of the Pair quantity. No substitutions or part rotations were approved; supplier availability was not checked. No JLCPCB plugin was detected.
+The KiCad directory contains the editable project, seven linked A3 sheets, 4-layer board, local libraries and mechanical models. Keep those files together and install the stock KiCad 10 symbol, footprint and model libraries. The Assembly folder contains a grouped workbook, STEP and native KiCad SMD positions in mm. The 129 positions (44 top, 85 bottom) exclude through-hole parts, non-placement features and tuning pads. Manually fit remaining purchased parts to the board reference and polarity marks. Use two boards and the Pair quantity, not two copies of the Pair quantity. No substitutions or part rotations were approved; supplier availability was not checked. No JLCPCB plugin was detected.
 
 The engineering workbook contains the original power and analog models, AC simulation input and design checks. The firmware targets IDF 5.4 on ESP32-S3. It was not compiled: no IDF executable, cross compiler or IDF_PATH was available in the active environment. Never use the firmware as sole protection. All preset records are empty. No country, channel assignment, license or permission was inferred. No board has been assembled or physically tested.
 
+## Seven-sheet design
+
+Open the [KiCad project](KiCad/SF_Talkie.kicad_pro) and start at the [root schematic](KiCad/SF_Talkie.kicad_sch). Keep all six child sheets in the same directory. The [A3 schematic PDF](Engineering/SF_Talkie.pdf) and [sheet preview](Engineering/SF_Talkie_7_Sheets.png) show this revision. All seven sheets are editable. The annotations distinguish calculated examples and firmware behavior from physical measurements.
+
+| Page | Circuit and references | Review focus |
+|---|---|---|
+| 01 | System overview | Power and voice paths, battery model and TX hold |
+| 02 | USB-C, charger and fuel gauge | Input limit vs. charge setpoint, NTC, timer and OVP |
+| 03 | U4 and U5 supplies | Feedback, bias derating, transient estimates and R16 availability |
+| 04 | ESP32-S3, controls and OLED | GPIO and module pad map, reset, ADC, USB, display and watchdog |
+| 05 | SA818S-U radio | Pin states, PTT interlocks, RF feed and UART readback |
+| 06 | Receive and transmit audio | BTL output, electret conditioning, gain and simulated response |
+| 07 | Service and commissioning | TP1–TP16 coordinates, PCB face, pack/SMA connections and test order |
+
+**Revision boundaries.** The hierarchy added sheet paths to component links and prefixes to 41 internal net names. The 104 net groups, 429 distinct reference/pin assignments and 157 component records were checked against the routed PCB. The change did not move copper or parts. The board BOM and existing CAM files predate this naming change: the net audit tab and Gerber attributes can show earlier flat names. Use the current KiCad netlist as the authority. Re-export all manufacturing data together only after engineering sign-off.
+
+**Interpretation of the new notes.** The 494 mA typical fast-charge setting is not available from the default USB100 input budget. The RF converter's modeled boost zero is about 276 kHz at the low-input stress point, below TI's 400 kHz guideline; qualify loop response with the real biased capacitors. NiceRF Rev 1.8 p. 9 shows both colon and equals separators for group readback; the firmware expects an equals sign. Verify the exact module reply without weakening the TX lock. The revised sheet 06 passive AC sweep includes R45, C54 and C57; its mic estimate of about 114 Hz–52.5 kHz assumes a 10 kΩ input and is not a measured radio bandwidth. The workbook retains its earlier simplified case for comparison.
+
 ## Front-panel assembly • review before fabrication
 
-This layout replaces the prior routing, not the schematic. Do not mix the earlier drill, assembly or placement files with this version. PCB upper left is the origin, X right and Y down looking at the front. Dimensions below are interface design targets, not manufacturer drawings. All four accessories mount on or against this PCB via J4–J7; they are not four new SMT components. Confirm drawings, cable exits, socket heights, screw clearances and tolerances before releasing tooling.
+Use the front-panel layout with the seven-sheet schematic and current PCB links. Do not mix the earlier drill, assembly or placement files with this version. PCB upper left is the origin, X right and Y down looking at the front. Dimensions below are interface design targets, not manufacturer drawings. All four accessories mount on or against this PCB via J4–J7; they are not four new SMT components. Confirm drawings, cable exits, socket heights, screw clearances and tolerances before releasing tooling.
 
 | Interface | Proposed fit, mm | Assembly and limits |
 |---|---|---|
@@ -41,11 +59,11 @@ Long or via-heavy routes left after retrying different route orders are listed b
 
 ## Native checks on this revision
 
-See the [detailed ERC/DRC review](Validation/ERC_DRC_REVIEW.md) for all six open warnings, the 32 local power-label endpoints, the exact footprint differences and the fabrication checks. J1 and U1 need process confirmation before ordering. All corrective actions in that review are proposals, not completed fixes.
+The [warning review](Validation/ERC_DRC_REVIEW.md) records three **closed** ERC findings and three **open** DRC footprint-library mismatches. Confirm the U1 thermal-pad process and J1 ground lands before ordering. Verify J1's edge reference, which is 1.075 mm beyond the lower board edge. Check SW1 actuator travel and the remaining off-board legend strokes at SW1 and U1. No footprint corrections or waivers are implied.
 
 - 157 schematic/PCB references including 16 test points and 4 mechanical holes. Compared all assigned pins with exported net groups and all symbol pin-number sets with footprint pad numbers. No mismatch in these comparisons. This is not an independent manufacturer audit of each package.
-- KiCad CLI ERC: 0 errors, 3 warnings, shared local/global names GND, +3V3 and +4V. Intended common rails verified by net membership. Do not rename a local power label independently.
-- Native zone refill and KiCad DRC with schematic parity: 0 unconnected, 0 errors, 0 parity differences. Three local footprint differences: U1 0.25 mm thermal drills and clipped external silkscreen, J1 slightly shortened outer ground lands for locator clearance, SW1 actuator silk cropped at edge. Do not refresh those footprints from stock without reapplying changes and rerunning DRC. No DRC exclusions added. 412 routed vias including ground and RF stitching, plus footprint holes. Reference text omitted from 38 sites (Silk exceptions tab); use the board editor to locate them. No silk DRC violations remain. The BOM's circuit map includes actual pin connections. Raw reports are in Validation.
+- KiCad 10.0.8 ERC over all seven sheets: 0 errors and 0 warnings. Phase 1 replaced 27 GND, 3 +3V3 and 2 +4V local labels with power symbols. Both power flags remained. No check was suppressed to clear these warnings.
+- Native zone refill and KiCad DRC with schematic parity: 0 unconnected, 0 errors, 0 parity differences. Three local footprint differences: U1 0.25 mm thermal drills and clipped external silkscreen, J1 slightly shortened outer ground lands for locator clearance, SW1 actuator silk cropped at edge. Do not refresh those footprints from stock without reapplying changes and rerunning DRC. No DRC exclusions added. 412 routed vias including ground and RF stitching, plus footprint holes. Reference text omitted from 38 sites (Silk exceptions tab); use the board editor to locate them. No silk violations were reported by DRC; the separate CAM inspection found residual strokes outside the outline. The BOM circuit map retains the pre-hierarchy local names. Raw reports are in Validation.
 - JLCPCB review: https://jlcpcb.com/capabilities/pcb-capabilities and https://jlcpcb.com/features/4-layer-pcb . Four-layer 1 oz minimum 0.09 mm track/space, 0.15 mm via hole, 0.20 mm via-hole gap, 0.20 mm routed-edge clearance. Observed minimum track 0.16 mm, gap 0.15 mm, hole 0.25 mm, via ring 0.125 mm, hole-to-hole 0.275 mm, zone to edge 0.30 mm. Review separately the 0.45 mm pad-hole gap criterion, PTH drill tolerance, paste, mask web and assembly yield. Confirm filled/capped thermal-pad holes and paste stencil with assembler. SW1 and USB shell extend beyond the edge deliberately.
 - Source files in Fabrication-Review are native Gerber and Excellon outputs for engineering review only; verify separate drill plating classification and CAM layer mapping. Order parameters would be 55 mm wide × 110 mm tall, 1.6 mm nominal, four 1 oz copper layers, ENIG, matte black mask, white legend. Verify matte finish availability and actual 1 oz inner dielectric dimensions. No order was placed.
 
@@ -72,6 +90,11 @@ The 20.01 mm RF feed is on L1 over continuous L2 ground, no RF vias. Adjacent gr
 
 - **R16 — sourcing hold.** [Exact third-party listing](https://www.zouser.com/product/MCT06030D9602BP500). Vishay 28700 pp. 1–3 and 9 confirm the series, ordering format, ratings and dimensions, not factory availability of this nonstandard value. Obtain written confirmation of this exact MPN from Vishay or an authorized distributor before purchase. Do not substitute a nearby value without checking the divider. Existing nonpolar 0603 pads are 0.80 mm long by 0.95 mm wide with a 0.85 mm gap. These dimensions fall between the two reflow examples in [Vishay 28950 p. 1](https://www.vishay.com/docs/28950/recsoldpaddims-drabeyresfus.pdf), not identical to either; confirm with the assembler.
 - **J4–J7 — board headers only.** Harwin M20-999XXXX drawing sheet 2: straight unkeyed male, 2.54 mm pitch, 1.00 mm recommended PCB holes, 0.64 mm square pins, 3 mm tails, 6.1 mm mating length. The existing pads are 1.70 mm with 1.00 mm holes. Pin 1 is the square board pad. Check the mating harness, polarity and enclosure height (8.64 mm above PCB before mating). Mark J6 and J7 distinctly to prevent swapping. External devices and cable mates are separate. Stock not verified.
+
+### Additional component references
+
+- [Harwin M20-9990445 and M20-999 family drawing](https://www.harwin.com/products/M20-9990445) — 2.54 mm pitch and 1.00 mm recommended mounting holes. See the official downloads for the drawing; it is not redistributed here.
+- [Vishay 28700: MCT 0603](References/MCT0603.pdf) and [Vishay 28950: pad dimensions](References/Vishay-28950.pdf). The exact 96.0 kΩ ordering code remains on hold pending confirmation.
 
 ## Assembly and service
 After clearing the holds, build one unit on a stencil-controlled process before repeating. Verify DNP pads and inspect the QFNs, central returns, converter mask and ESP castellations under magnification / X-ray. Leave the cell, speaker, OLED, U2 and antenna off for initial power checks. Inspect F1/D2, reflow and clean before fitting plugs, case controls or battery. Observe module and microphone polarity. Test one functional block at a time; do not perform a live short with a real battery.

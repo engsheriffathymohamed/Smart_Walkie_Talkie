@@ -1,39 +1,39 @@
-# SF-Talkie V1.0 · Review of the six KiCad warnings
+# SF-Talkie V1.0 · Three DRC warnings open, three ERC warnings resolved
 
 **Integrated front-panel revision · Sherif Fathy · 25 December 2026**
 
-Reviewed design: [85fa694](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a) · KiCad 10.0.8 · [Engineering and safety notes](../READ_ME_FIRST.md)
+**Current scope:** [seven-sheet schematic](../KiCad/SF_Talkie.kicad_sch), [front-panel PCB](../KiCad/SF_Talkie.kicad_pcb) and [engineering guide](../READ_ME_FIRST.md). The pinned [original review revision](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a) is historical.
 
-> **Engineering review only. All six warnings remain open.** The schematic and PCB agree electrically. Before fabrication, resolve the USB-C land tolerances and the ESP32 thermal-pad assembly process. This review does not change copper, symbol assignments, rule settings or exclusions.
+> **Prototype hold.** Phase 1 closed the power-label findings. All three board-library mismatches are still open. The latest review was read-only. No footprint substitutions, rule changes or warning exclusions were made. Electrical agreement is not assembly or regulatory approval.
 
 ## Decision register
 
-Risk is an engineering assessment, not KiCad's severity. All six entries are warnings in KiCad. The IDs below are local to this review.
+Risk is an engineering assessment, not KiCad's severity. The three ERC entries were warnings in the original revision and no longer appear in the current report. The IDs below are local to this review.
 
-| ID | Item | Risk | Finding | Next decision |
+| ID | Item | Status / risk | Finding | Next decision |
 |---|---|---|---|---|
-| ERC-01 | GND | Low | 27 local labels share a name with power symbols | Replace with GND symbols; preserve the common return. |
-| ERC-02 | +3V3 | Low | 3 local labels on the logic rail | Use +3V3 symbols at J4, J5 and TP2. |
-| ERC-03 | +4V | Low | 2 local labels on the radio/audio rail | Use +4V symbols at U2 and TP10. |
+| ERC-01 | GND | Closed | 27 local names replaced by power symbols | Keep one common return. |
+| ERC-02 | +3V3 | Closed | 3 local names replaced by power symbols | J4, J5 and TP2 verified. |
+| ERC-03 | +4V | Closed | 2 local names replaced by power symbols | U2 and TP10 verified. |
 | DRC-01 | U1 | Medium | 12 larger plated holes in the ground pad; two removed front silkscreen strokes | Confirm via treatment and stencil with assembler. |
-| DRC-02 | SW1 | Very low | Two actuator legend strokes removed; no pad changes | Retain the trim. Check enclosure travel. |
-| DRC-03 | J1 | Medium–high | Two physical USB ground lands shortened, affecting four pad IDs | Obtain supplier and assembly process approval before ordering. |
+| DRC-02 | SW1 | Very low | Two actuator legend strokes removed; no pad changes | Review the three residual off-board strokes and confirm actuator travel. |
+| DRC-03 | J1 | Medium–high | Two physical USB ground lands shortened, affecting four pad IDs | Check 1.075 mm edge offset and qualify land tolerances before ordering. |
 
 ## What was checked
 
 | Check | Result at the reviewed revision |
 |---|---|
-| [Electrical rules](ERC.json) | 0 errors, 3 warnings, all `same_local_global_label` |
+| [Electrical rules](ERC.json) | 7 sheets, 0 errors, 0 warnings |
 | [PCB design rules](DRC.json) | 0 errors, 3 warnings, all `lib_footprint_mismatch` |
 | Unconnected PCB items / schematic parity discrepancies | 0 / 0 |
-| Schematic netlist vs. PCB | 104 nets, no differences in sets of reference and pin number |
-| Silkscreen findings | None reported under the configured rules |
+| Schematic netlist vs. PCB | 104 nets, 429 distinct reference/pin assignments, 157 components; no mismatch |
+| Silkscreen findings | No KiCad violations. Off-board legend fragments were found in the front Gerber; see U1 and SW1. |
 
-The review reran ERC and DRC on the saved files, checked schematic parity and refilled zones in memory. The original JSON reports remain the published evidence. The DRC findings repeated. ERC selected different representative power symbols on the rerun, but the labels and warning classes were the same. The schematic is a single sheet. Neither a passed check nor library agreement proves a manufacturer pinout, RF performance or physical fit.
+The latest KiCad 10.0.8 check included a zone refill in memory and schematic parity. The DRC warnings match the saved report. Inspect the actual land pattern, connector support and fabrication output in addition to the DRC results.
 
-## ERC-01 to ERC-03 · Why there are three warnings, not 32
+## ERC-01 to ERC-03 · Closed in Phase 1
 
-A power symbol names a net globally. An ordinary label has sheet scope. KiCad found both naming methods for each of three supplies. On this sheet, the exported connections show one intended net per rail, with no separate same-named local net. The distinction matters if the design is later split into sheets.
+Local labels have sheet scope. Power symbols normally name global nets. The three warnings were grouped by rail. All 32 conflicting labels were replaced before the hierarchy conversion; the two power flags and electrical connectivity were preserved. The current sheet set uses 89 GND, 23 +3V3 and 8 +4V power symbols. The table and marker coordinates below describe the **original single-sheet** [ERC report](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/85fa694a91148c6ded26cf0192d60a7cb227426a/SF-Talkie/Validation/ERC.json), not open issues on today's pages.
 
 | Rail | Local labels | Global power symbols | Unique schematic pins | Unique PCB pins | Differences |
 |---|---:|---:|---:|---:|---:|
@@ -43,9 +43,9 @@ A power symbol names a net globally. An ordinary label has sheet scope. KiCad fo
 
 Pin counts use distinct **reference + pin number** pairs. Multiple physical pads or thermal holes with the same number count once. The symbol counts exclude power flags.
 
-### Markers in the saved ERC report
+### Historical markers before the split
 
-Coordinates are schematic sheet millimetres, not PCB positions. Use the local label or its connected pin to find the issue if KiCad selects a different power-symbol instance.
+Coordinates are in millimetres on the previous A1 schematic. Use the connected pin to locate the corresponding circuit on the new A3 sheets.
 
 | ID | Example global symbol (X, Y) | Local label (X, Y) | Attached pin |
 |---|---|---|---|
@@ -67,7 +67,16 @@ Coordinates are schematic sheet millimetres, not PCB positions. Use the local la
 
 **Electrical cross-check:** U5.7 and U5.8 feed the same +3V3 net as U1.2. U4.7 and U4.8 feed the +4V net shared by U2.8 and U7.6. Ground includes U1.41, U2.9, U2.10 and the USB shield. The two positive supplies remain separate. Do not ground either BTL speaker lead.
 
-**Proposed correction:** replace the 32 local labels with the corresponding `power:GND`, `power:+3V3` or `power:+4V` symbols connected to the same wires. Do not rename rails, change power flags merely to silence ERC, or introduce a second ground domain. Export the netlist before and after; compare every net and pin, not only the total count. No PCB routing change is expected if membership is preserved.
+**Verification:** the regulator and logic supplies remain separate. The hierarchy introduced sheet prefixes on 41 local nets and new footprint-to-symbol paths. The electrical pin groups, footprints and PCB geometry were preserved. No ERC rule was disabled.
+
+## Latest board and CAM findings
+
+| Item | Measurement | Required follow-up |
+|---|---|---|
+| J1 · USB-C | Board bottom Y = 110.000 mm, footprint PCB-edge guide Y = 111.075 mm. The difference is **1.075 mm**. | This is a mechanical discrepancy, not another DRC error. Check the GCT board-edge datum, front-panel opening, plug insertion and shell anchor support before approving the placement. Do not move it on this measurement alone. |
+| U1 · ground pad | The annular ring is 0.175 mm. Filling and capping are not specified as enabled in board setup. | Obtain explicit via treatment and stencil acceptance. A drill file or tenting preference does not establish filling. |
+| U1 · legend | A remaining front silkscreen line is at X = 61.15 mm, beyond the 55 mm outline. | Trim the external artwork in the approved local footprint; preserve the antenna keepout. |
+| SW1 · actuator | Three remaining front legend strokes run from X = 55.52 to 55.73 mm outside the board. The actuator outline extends approximately 0.65 mm beyond the edge. | Trim stray print only; retain the actual actuator and mechanical outline. Verify the switch travel in the enclosure. |
 
 ## DRC · Board versus library
 
@@ -158,17 +167,17 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 
 **Acceptance:** check the exact receptacle on the finished board, inspect outer solder fillets and shield retention, then test programming and charging in both plug orientations and assess insertion/removal durability. Save the accepted land pattern as `SF_Talkie:USB4105_GF_A_Rev1` only after review. Pin mapping alone does not certify USB compliance.
 
-## Closure checklist — proposed, not performed
+## Closure checklist
 
-- [ ] **Schematic:** replace the local power labels, verify the same 104 nets with identical pin sets, and inspect symbol placement. Do not add ERC exclusions.
+- [x] **Schematic:** all 32 local power labels replaced. Seven-sheet netlist and board parity checked. No ERC warnings or errors remain.
 - [ ] **Manufacturing:** obtain fabricator/assembler acceptance of U1 and J1, including stencil and hole tolerances. Check SW1 travel in the enclosure. If a change is required, repeat the appropriate clearance and routing reviews.
 - [ ] **Libraries:** capture each approved footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
-- [ ] **Recheck:** rerun ERC, refill all zones, rerun DRC with schematic parity, and review the ignored-check lists. Target zero errors, zero warnings, zero unconnected items and zero parity differences **without** making the rules more permissive. Archive the new reports against the exact revision tested. Re-export and inspect affected CAM, placement and assembly data.
+- [ ] **After board changes:** rerun ERC, refill all zones, rerun DRC with schematic parity, and review the ignored-check lists. Target zero errors, zero warnings, zero unconnected items and zero parity differences **without** making the rules more permissive. Archive the new reports against the exact revision tested. Re-export and inspect affected CAM, placement and assembly data.
 - [ ] **Prototype:** record the actual parts, hardware revision, photos, measurements and test conditions before marking mechanical or electrical items passed.
 
 ### Independent release holds
 
-Closing these six warnings alone cannot release the product. The [project review and bench procedure](../READ_ME_FIRST.md) also requires:
+Closing the remaining warnings alone cannot release the product. The [project review and bench procedure](../READ_ME_FIRST.md) also requires:
 
 - Verify the exact SA818S-U landing, orientation, logic levels, enclosure and antenna. Confirm R16's exact 96.0 kΩ MPN with Vishay or an authorized source. Confirm accessory dimensions and sourcing.
 - Qualify the battery protection, reverse connection behavior, NTC, charging and USB limits. Check converter stability, heating, ripple and rail droop under low-cell and peak-load conditions. Use current-limited test equipment before connecting a cell.
@@ -192,7 +201,7 @@ The saved reports also list checks configured as ignored. These are not addition
 - **ERC:** `single_global_label`, `four_way_junction`, `simulation_model_issue`, `footprint_filter`.
 - **DRC:** `missing_courtyard`, `track_not_centered_on_via`, `tuning_profile_track_geometries`, `footprint_filters_mismatch`, `footprint_type_mismatch`.
 
-### Pinned evidence
+### Pinned evidence · historical single-sheet baseline
 
 The links below point to the exact inputs and reports at the reviewed commit, even if the main branch later changes. Checksums are of the Git blob contents, before checkout-specific line-ending conversion.
 

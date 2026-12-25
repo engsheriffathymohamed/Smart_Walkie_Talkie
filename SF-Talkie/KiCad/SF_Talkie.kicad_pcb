@@ -215,7 +215,7 @@
 				)
 			)
 		)
-		(path "/000ebb2f-5f09-46db-9b3b-ba43be1b990b")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/000ebb2f-5f09-46db-9b3b-ba43be1b990b")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -346,7 +346,7 @@
 				)
 			)
 		)
-		(path "/4c5c8927-d2bc-4a2c-97e9-3803ba6d50d8")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/4c5c8927-d2bc-4a2c-97e9-3803ba6d50d8")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -517,7 +517,7 @@
 				)
 			)
 		)
-		(path "/ee17c4bd-08d3-4e04-8cda-a8fe42fc0a75")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/ee17c4bd-08d3-4e04-8cda-a8fe42fc0a75")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -688,7 +688,7 @@
 				)
 			)
 		)
-		(path "/592a6c99-5c49-49ae-af6a-966a3a31544f")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/592a6c99-5c49-49ae-af6a-966a3a31544f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -749,7 +749,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/D_M")
+			(net "/Controller/D_M")
 			(uuid "2eba1e30-5b7d-4288-a1cf-124daf493dcb")
 		)
 		(pad "2" smd roundrect
@@ -860,7 +860,7 @@
 				)
 			)
 		)
-		(path "/965572e4-be89-45ab-ac0a-8fd1617ea5c6")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/965572e4-be89-45ab-ac0a-8fd1617ea5c6")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1023,7 +1023,7 @@
 				)
 			)
 		)
-		(path "/95bfb6c4-a9bb-40c5-900f-b47218eeefa4")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/95bfb6c4-a9bb-40c5-900f-b47218eeefa4")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1372,14 +1372,14 @@
 			(at -3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/UP")
+			(net "/Controller/UP")
 			(uuid "bc9cd03f-6ae0-4cdc-a418-541b438d83ce")
 		)
 		(pad "1" smd rect
 			(at 3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/UP")
+			(net "/Controller/UP")
 			(uuid "6e871329-9b71-4783-bbfa-020cc9ecb635")
 		)
 		(pad "2" smd rect
@@ -1464,7 +1464,7 @@
 				)
 			)
 		)
-		(path "/4cb22cd4-02d5-4e5d-bc9a-1c0eabcd30ac")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/4cb22cd4-02d5-4e5d-bc9a-1c0eabcd30ac")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1587,7 +1587,7 @@
 				)
 			)
 		)
-		(path "/22a400a2-4a64-4e19-b3b8-6c56cecc7562")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/22a400a2-4a64-4e19-b3b8-6c56cecc7562")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2027,7 +2027,7 @@
 				)
 			)
 		)
-		(path "/921111f2-372c-40df-b6c5-6dc957ca751a")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/921111f2-372c-40df-b6c5-6dc957ca751a")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2126,7 +2126,7 @@
 				)
 			)
 		)
-		(path "/1a06746b-3995-4c68-8ccd-089bae30d023")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/1a06746b-3995-4c68-8ccd-089bae30d023")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2258,7 +2258,7 @@
 				)
 			)
 		)
-		(path "/d05b1c1e-089f-414e-a76e-f168e2112830")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/d05b1c1e-089f-414e-a76e-f168e2112830")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2429,7 +2429,7 @@
 				)
 			)
 		)
-		(path "/257e9239-984d-4fe2-b526-849510a1805a")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/257e9239-984d-4fe2-b526-849510a1805a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2490,7 +2490,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CC1")
+			(net "/Supply/CC1")
 			(uuid "a5f03a4e-b59c-455c-bbd9-26731df2cf22")
 		)
 		(pad "2" smd roundrect
@@ -2601,7 +2601,7 @@
 				)
 			)
 		)
-		(path "/247e9c1f-b267-44df-8e0b-174c6d89a1ba")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/247e9c1f-b267-44df-8e0b-174c6d89a1ba")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2662,7 +2662,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SQL_OUT")
+			(net "/Radio/SQL_OUT")
 			(uuid "8b9e2428-fef2-47b3-9942-eb38d23abd06")
 		)
 		(pad "2" smd roundrect
@@ -2773,7 +2773,7 @@
 				)
 			)
 		)
-		(path "/12ae824f-4f0e-4920-a6cc-5e50ce94be63")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/12ae824f-4f0e-4920-a6cc-5e50ce94be63")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2834,7 +2834,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MIC_AC")
+			(net "/Audio/MIC_AC")
 			(uuid "158e3ddb-2fcc-4279-a7b1-0a9a01a93215")
 		)
 		(pad "2" smd roundrect
@@ -2945,7 +2945,7 @@
 				)
 			)
 		)
-		(path "/f22f3540-db96-4a85-928f-62e1b09c8e3c")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/f22f3540-db96-4a85-928f-62e1b09c8e3c")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3006,7 +3006,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/PTT_BTN")
+			(net "/Controller/PTT_BTN")
 			(uuid "69246d6e-0a7f-42ea-a4d4-a23aa7db2080")
 		)
 		(pad "2" smd roundrect
@@ -3085,7 +3085,7 @@
 				)
 			)
 		)
-		(path "/c05d58c4-318e-402b-b6ac-4a9f7241e81a")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/c05d58c4-318e-402b-b6ac-4a9f7241e81a")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3228,7 +3228,7 @@
 				)
 			)
 		)
-		(path "/e13f88d2-810e-4fa3-9311-fbda079e2d61")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/e13f88d2-810e-4fa3-9311-fbda079e2d61")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3449,7 +3449,7 @@
 				)
 			)
 		)
-		(path "/4a3fa785-e6ae-49d0-90f8-654a6c685be4")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/4a3fa785-e6ae-49d0-90f8-654a6c685be4")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3588,7 +3588,7 @@
 				)
 			)
 		)
-		(path "/19ede249-332f-4d3b-b47f-e3d0472a5395")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/19ede249-332f-4d3b-b47f-e3d0472a5395")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3719,7 +3719,7 @@
 				)
 			)
 		)
-		(path "/03040204-d1b5-4ed9-8c12-26a2b4e2edf7")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/03040204-d1b5-4ed9-8c12-26a2b4e2edf7")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3883,7 +3883,7 @@
 				)
 			)
 		)
-		(path "/8d595b65-891b-43b8-a19b-fcafedaa23ec")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/8d595b65-891b-43b8-a19b-fcafedaa23ec")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4173,7 +4173,7 @@
 				)
 			)
 		)
-		(path "/f119afc7-fb45-4b3f-85a4-3c0b4610a667")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/f119afc7-fb45-4b3f-85a4-3c0b4610a667")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4234,7 +4234,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BIAS")
+			(net "/Audio/BIAS")
 			(uuid "8efa09f5-a764-41a0-bdd0-722c4c30fe32")
 		)
 		(pad "2" smd roundrect
@@ -4242,7 +4242,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ECM")
+			(net "/Audio/ECM")
 			(uuid "51f486c2-b2b6-4238-af18-f8b2231617e4")
 		)
 		(embedded_fonts no)
@@ -4331,7 +4331,7 @@
 				)
 			)
 		)
-		(path "/12d43fb3-c7de-4f38-85a1-916b1717b70d")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/12d43fb3-c7de-4f38-85a1-916b1717b70d")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -4372,7 +4372,7 @@
 			(size 1.8 3.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
-			(net "/SQL_OUT")
+			(net "/Radio/SQL_OUT")
 			(uuid "ef548f70-32ce-4fe3-9a3a-129f0042c090")
 		)
 		(pad "2" smd roundrect
@@ -4420,7 +4420,7 @@
 			(size 1.8 3.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
-			(net "/HL")
+			(net "/Radio/HL")
 			(uuid "de4a8c1e-f1bd-4c63-b54a-520f9cf8a81d")
 		)
 		(pad "8" smd roundrect
@@ -4492,7 +4492,7 @@
 			(size 1.8 3.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
-			(net "/UART_IN")
+			(net "/Radio/UART_IN")
 			(uuid "529df599-5c46-4747-ac38-57d37045a3da")
 		)
 		(pad "17" smd roundrect
@@ -4500,7 +4500,7 @@
 			(size 1.8 3.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
-			(net "/UART_OUT")
+			(net "/Radio/UART_OUT")
 			(uuid "2ae3d6d6-543f-4853-bf39-23c374dc2b92")
 		)
 		(pad "18" smd roundrect
@@ -4578,7 +4578,7 @@
 				)
 			)
 		)
-		(path "/6a247633-d197-4ccd-936e-8d2b956d281f")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/6a247633-d197-4ccd-936e-8d2b956d281f")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -4709,7 +4709,7 @@
 				)
 			)
 		)
-		(path "/4223f3b5-1dca-45d5-a8ef-33a8e2d9f627")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/4223f3b5-1dca-45d5-a8ef-33a8e2d9f627")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4770,7 +4770,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/D_P")
+			(net "/Controller/D_P")
 			(uuid "992a30ea-1c5a-49d8-8c52-a610c45c80d8")
 		)
 		(pad "2" smd roundrect
@@ -4892,7 +4892,7 @@
 				)
 			)
 		)
-		(path "/624fd58b-6e68-4ea9-acc6-d3c2c16e7518")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/624fd58b-6e68-4ea9-acc6-d3c2c16e7518")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5080,7 +5080,7 @@
 				)
 			)
 		)
-		(path "/df8ebc97-b50b-4fea-bf8a-55988b01245d")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/df8ebc97-b50b-4fea-bf8a-55988b01245d")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5179,7 +5179,7 @@
 				)
 			)
 		)
-		(path "/9739e06c-363e-482b-8d87-eef08c990e17")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/9739e06c-363e-482b-8d87-eef08c990e17")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5322,7 +5322,7 @@
 				)
 			)
 		)
-		(path "/3c1f88a7-4a5d-446c-90f6-aa9f341e60fb")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/3c1f88a7-4a5d-446c-90f6-aa9f341e60fb")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5542,7 +5542,7 @@
 				)
 			)
 		)
-		(path "/1cded99d-26df-4db8-8e80-0a97492bdadd")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/1cded99d-26df-4db8-8e80-0a97492bdadd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5603,7 +5603,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CC2")
+			(net "/Supply/CC2")
 			(uuid "4cf21eaf-3c78-4044-96d8-40891c79c0ce")
 		)
 		(pad "2" smd roundrect
@@ -5709,7 +5709,7 @@
 				)
 			)
 		)
-		(path "/b95c0269-df73-43e2-827b-52f14f2b3159")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/b95c0269-df73-43e2-827b-52f14f2b3159")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6017,28 +6017,28 @@
 			(at -8.75 -1.45 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/PTT_BTN")
+			(net "/Controller/PTT_BTN")
 			(uuid "7ed4046c-6d24-45a5-b0e1-7054a80381b2")
 		)
 		(pad "5" smd rect
 			(at -8.75 -0.18 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/UP")
+			(net "/Controller/UP")
 			(uuid "ca6a7759-01b4-4a81-a114-e42b13d4ee48")
 		)
 		(pad "6" smd rect
 			(at -8.75 1.09 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/DOWN")
+			(net "/Controller/DOWN")
 			(uuid "f53be112-4d83-4c6c-934f-52fb2722470c")
 		)
 		(pad "7" smd rect
 			(at -8.75 2.36 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MENU")
+			(net "/Controller/MENU")
 			(uuid "d0f4ce61-0ab4-4324-b0b1-8601bee795b9")
 		)
 		(pad "8" smd rect
@@ -6080,14 +6080,14 @@
 			(at -8.75 9.98 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/D_M")
+			(net "/Controller/D_M")
 			(uuid "5f9fca5f-df84-4fce-a934-f7edc37e9364")
 		)
 		(pad "14" smd rect
 			(at -8.75 11.25 90)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/D_P")
+			(net "/Controller/D_P")
 			(uuid "9df9c088-e6fe-40b9-aa53-419ac129f7e7")
 		)
 		(pad "15" smd rect
@@ -6206,14 +6206,14 @@
 			(at 8.75 6.17 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX_LED")
+			(net "/Controller/RX_LED")
 			(uuid "1a4647a5-81bc-4636-b6bc-2dd047341fff")
 		)
 		(pad "32" smd rect
 			(at 8.75 4.9 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/LOW_LED")
+			(net "/Controller/LOW_LED")
 			(uuid "9d145f7f-1146-41c5-823c-d1d8b049afb3")
 		)
 		(pad "33" smd rect
@@ -6255,7 +6255,7 @@
 			(at 8.75 -2.72 270)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/VSENSE")
+			(net "/Controller/VSENSE")
 			(uuid "a6963cb4-2ce2-40ab-9efb-bec041e05e19")
 		)
 		(pad "39" smd rect
@@ -6542,7 +6542,7 @@
 				)
 			)
 		)
-		(path "/b1663113-6f97-4d73-926f-fdcda2230810")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/b1663113-6f97-4d73-926f-fdcda2230810")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6611,7 +6611,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VOL_TOP")
+			(net "/Audio/VOL_TOP")
 			(uuid "ce38215e-d967-41c5-9129-28364607469f")
 		)
 		(embedded_fonts no)
@@ -6713,7 +6713,7 @@
 				)
 			)
 		)
-		(path "/a5eac62d-d7ee-40b6-aedb-c0b6b3f56dbe")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/a5eac62d-d7ee-40b6-aedb-c0b6b3f56dbe")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6876,7 +6876,7 @@
 				)
 			)
 		)
-		(path "/d7c59715-253e-437e-ad08-41fafcd57cab")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/d7c59715-253e-437e-ad08-41fafcd57cab")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7225,14 +7225,14 @@
 			(at -3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MENU")
+			(net "/Controller/MENU")
 			(uuid "3f143349-f0d5-4d8d-b6eb-828027937220")
 		)
 		(pad "1" smd rect
 			(at 3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MENU")
+			(net "/Controller/MENU")
 			(uuid "a06af829-5b9e-46b7-be09-412e3d5723a9")
 		)
 		(pad "2" smd rect
@@ -7340,7 +7340,7 @@
 				)
 			)
 		)
-		(path "/2c9bb61b-5494-4a13-9375-52af93d7e9e9")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/2c9bb61b-5494-4a13-9375-52af93d7e9e9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7772,7 +7772,7 @@
 				)
 			)
 		)
-		(path "/4823cc2c-a79d-43b1-b695-ed9739b3c2fb")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/4823cc2c-a79d-43b1-b695-ed9739b3c2fb")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7944,7 +7944,7 @@
 				)
 			)
 		)
-		(path "/d3a91aa0-83ff-4d90-850c-8e5fcb0b6da7")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/d3a91aa0-83ff-4d90-850c-8e5fcb0b6da7")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8085,7 +8085,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ECM")
+			(net "/Audio/ECM")
 			(uuid "ec63bb5b-ecb8-4213-9bae-c74ef1eeefc4")
 		)
 		(pad "2" thru_hole circle
@@ -8188,7 +8188,7 @@
 				)
 			)
 		)
-		(path "/f0a9ad2c-e7f8-49fb-b875-f710a53912b0")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/f0a9ad2c-e7f8-49fb-b875-f710a53912b0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8637,7 +8637,7 @@
 				)
 			)
 		)
-		(path "/1bc0d0d2-c9f6-4d91-9f24-f5e2179d4273")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/1bc0d0d2-c9f6-4d91-9f24-f5e2179d4273")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8769,7 +8769,7 @@
 				)
 			)
 		)
-		(path "/e0c5dbc7-0507-4bfa-9f14-929490807ece")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/e0c5dbc7-0507-4bfa-9f14-929490807ece")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8952,7 +8952,7 @@
 				)
 			)
 		)
-		(path "/ca58c96f-3dc8-484e-8e86-936633e9b7ed")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/ca58c96f-3dc8-484e-8e86-936633e9b7ed")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9062,7 +9062,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CHG")
+			(net "/Supply/CHG")
 			(uuid "ed81a876-7660-4eef-b1fd-4a808eae3329")
 		)
 		(pad "2" smd roundrect
@@ -9161,7 +9161,7 @@
 				)
 			)
 		)
-		(path "/79905078-f097-4784-a8e0-4c5b6835551c")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/79905078-f097-4784-a8e0-4c5b6835551c")
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9332,7 +9332,7 @@
 				)
 			)
 		)
-		(path "/9009866f-42de-4798-bd57-a1a59dffb392")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/9009866f-42de-4798-bd57-a1a59dffb392")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9495,7 +9495,7 @@
 				)
 			)
 		)
-		(path "/905058f6-4cae-49f9-9d04-aa9252678cd9")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/905058f6-4cae-49f9-9d04-aa9252678cd9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9844,14 +9844,14 @@
 			(at -3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/DOWN")
+			(net "/Controller/DOWN")
 			(uuid "f0817000-f4ac-48b6-ba9d-5e22062972d8")
 		)
 		(pad "1" smd rect
 			(at 3.6 -1.5)
 			(size 1.6 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/DOWN")
+			(net "/Controller/DOWN")
 			(uuid "3a0d5978-e841-4864-b28b-47777d8943a1")
 		)
 		(pad "2" smd rect
@@ -9968,7 +9968,7 @@
 				)
 			)
 		)
-		(path "/bb1f6623-f61b-4407-a4e0-1e4abf36394b")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/bb1f6623-f61b-4407-a4e0-1e4abf36394b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10139,7 +10139,7 @@
 				)
 			)
 		)
-		(path "/c1e39ad0-3f8e-425a-ac87-09f137823dab")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/c1e39ad0-3f8e-425a-ac87-09f137823dab")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10422,7 +10422,7 @@
 				)
 			)
 		)
-		(path "/52fc9fcf-bfde-4148-8429-f90f46fd6fc1")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/52fc9fcf-bfde-4148-8429-f90f46fd6fc1")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10532,7 +10532,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB_OK")
+			(net "/Supply/USB_OK")
 			(uuid "684d84f1-c9fa-4684-8354-8cd7a7e3d520")
 		)
 		(pad "2" smd roundrect
@@ -10642,7 +10642,7 @@
 				)
 			)
 		)
-		(path "/51ef42af-11b4-4745-b2db-72a3290331ca")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/51ef42af-11b4-4745-b2db-72a3290331ca")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10711,7 +10711,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BIAS")
+			(net "/Audio/BIAS")
 			(uuid "0d7097ee-f5b7-4937-90f5-e393156db84e")
 		)
 		(embedded_fonts no)
@@ -10814,7 +10814,7 @@
 				)
 			)
 		)
-		(path "/47724ce0-bdc9-4ed1-93c8-2ce6db313968")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/47724ce0-bdc9-4ed1-93c8-2ce6db313968")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10883,7 +10883,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/PTT_BTN")
+			(net "/Controller/PTT_BTN")
 			(uuid "47099d82-428a-4cac-89ff-b818cba6fc6b")
 		)
 		(embedded_fonts no)
@@ -10985,7 +10985,7 @@
 				)
 			)
 		)
-		(path "/595a0660-fdd7-44f7-90f8-af2cb258637e")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/595a0660-fdd7-44f7-90f8-af2cb258637e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11350,7 +11350,7 @@
 				)
 			)
 		)
-		(path "/fa27c9eb-d4fe-41d9-9179-15aafb9ce4fd")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/fa27c9eb-d4fe-41d9-9179-15aafb9ce4fd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11411,7 +11411,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BIAS")
+			(net "/Audio/BIAS")
 			(uuid "29a75ff5-f791-40ec-9840-79f1f443f87e")
 		)
 		(pad "2" smd roundrect
@@ -11521,7 +11521,7 @@
 				)
 			)
 		)
-		(path "/c3a66f54-dcd9-4474-a0de-1f0f49652783")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/c3a66f54-dcd9-4474-a0de-1f0f49652783")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11582,7 +11582,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ECM")
+			(net "/Audio/ECM")
 			(uuid "5f317c79-b169-476a-bea6-f8dfb3f0ce95")
 		)
 		(pad "2" smd roundrect
@@ -11590,7 +11590,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MIC_AC")
+			(net "/Audio/MIC_AC")
 			(uuid "955ae92f-aff1-411a-b49d-4efbcf1dd8b3")
 		)
 		(embedded_fonts no)
@@ -11660,7 +11660,7 @@
 				)
 			)
 		)
-		(path "/5b12e636-d3e7-47f2-a02d-3494d2339862")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/5b12e636-d3e7-47f2-a02d-3494d2339862")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -11768,7 +11768,7 @@
 				)
 			)
 		)
-		(path "/4a268b5d-36b6-49ee-aabe-be80a7c96d9a")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/4a268b5d-36b6-49ee-aabe-be80a7c96d9a")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -11900,7 +11900,7 @@
 				)
 			)
 		)
-		(path "/039f0f91-63d7-40dc-9554-8153b2638ab9")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/039f0f91-63d7-40dc-9554-8153b2638ab9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12071,7 +12071,7 @@
 				)
 			)
 		)
-		(path "/893c1bf6-eb06-49f7-81d8-0aeae5adf39f")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/893c1bf6-eb06-49f7-81d8-0aeae5adf39f")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12212,7 +12212,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SPK_P")
+			(net "/Audio/SPK_P")
 			(uuid "dba4f2b0-a365-4873-9b80-845edbcc90d5")
 		)
 		(pad "2" thru_hole circle
@@ -12221,7 +12221,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SPK_M")
+			(net "/Audio/SPK_M")
 			(uuid "4f62c58d-6d49-4750-97f4-141665730a36")
 		)
 		(embedded_fonts no)
@@ -12323,7 +12323,7 @@
 				)
 			)
 		)
-		(path "/6a38f797-6b26-44d7-882c-5dbd247fcc16")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/6a38f797-6b26-44d7-882c-5dbd247fcc16")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12471,7 +12471,7 @@
 				)
 			)
 		)
-		(path "/5ca7e489-7421-41cf-821d-6bec89e6087b")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/5ca7e489-7421-41cf-821d-6bec89e6087b")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -12581,7 +12581,7 @@
 				)
 			)
 		)
-		(path "/c540c1f6-c397-4413-ac9f-0fdd57b8472e")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/c540c1f6-c397-4413-ac9f-0fdd57b8472e")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -12701,7 +12701,7 @@
 				)
 			)
 		)
-		(path "/691653c2-854e-485b-9535-76683d91d924")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/691653c2-854e-485b-9535-76683d91d924")
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12872,7 +12872,7 @@
 				)
 			)
 		)
-		(path "/0d051d9a-9fa1-4a27-8b2b-92b9c7af6d81")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/0d051d9a-9fa1-4a27-8b2b-92b9c7af6d81")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13040,7 +13040,7 @@
 				)
 			)
 		)
-		(path "/f1e1afa2-b497-4725-ac70-53c56f2692a9")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/f1e1afa2-b497-4725-ac70-53c56f2692a9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13154,7 +13154,7 @@
 			(size 0.3 1.15)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CC1")
+			(net "/Supply/CC1")
 			(uuid "1db5e1e1-2706-4cd5-9c25-6af8cea424ed")
 		)
 		(pad "A6" smd roundrect
@@ -13218,7 +13218,7 @@
 			(size 0.3 1.15)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CC2")
+			(net "/Supply/CC2")
 			(uuid "2b492c59-ddb7-408e-94fd-ce2b8946df58")
 		)
 		(pad "B6" smd roundrect
@@ -13392,7 +13392,7 @@
 				)
 			)
 		)
-		(path "/72e9421e-dc40-4026-8a94-26fce3243772")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/72e9421e-dc40-4026-8a94-26fce3243772")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13591,7 +13591,7 @@
 			(size 1.4 1.05)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2380952381)
-			(net "/PTT_BTN")
+			(net "/Controller/PTT_BTN")
 			(uuid "6f1363f5-4408-4fd6-8412-b7dd1c388c0d")
 		)
 		(pad "1" smd roundrect
@@ -13599,7 +13599,7 @@
 			(size 1.4 1.05)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2380952381)
-			(net "/PTT_BTN")
+			(net "/Controller/PTT_BTN")
 			(uuid "4c0fb21c-9ae5-4d81-827b-ebe97a6d2be7")
 		)
 		(pad "2" smd roundrect
@@ -13718,7 +13718,7 @@
 				)
 			)
 		)
-		(path "/6453d096-2c89-4d4c-99ba-515c60869899")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/6453d096-2c89-4d4c-99ba-515c60869899")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13779,7 +13779,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ECM")
+			(net "/Audio/ECM")
 			(uuid "20245ccf-da24-4a56-a57d-6e08b1c385c5")
 		)
 		(pad "2" smd roundrect
@@ -13866,7 +13866,7 @@
 				)
 			)
 		)
-		(path "/954c5340-39f6-42af-9b1e-da853aa49748")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/954c5340-39f6-42af-9b1e-da853aa49748")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -14004,7 +14004,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/d1f6ec01-d4de-4226-825b-0c9ea785e78b")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/d1f6ec01-d4de-4226-825b-0c9ea785e78b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14074,7 +14074,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/UART_IN")
+			(net "/Radio/UART_IN")
 			(uuid "1d386f79-491b-463a-8ed1-9d7d5a735b9b")
 		)
 		(embedded_fonts no)
@@ -14183,7 +14183,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e6519d9d-8f45-4ce1-bc0b-ef55743329cd")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/e6519d9d-8f45-4ce1-bc0b-ef55743329cd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14362,7 +14362,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/24b264b5-e17a-426e-b16d-106d366cefe0")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/24b264b5-e17a-426e-b16d-106d366cefe0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14541,7 +14541,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/745b0a44-0238-499d-ae96-7fb65026aab7")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/745b0a44-0238-499d-ae96-7fb65026aab7")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14603,7 +14603,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TIMER")
+			(net "/Supply/TIMER")
 			(uuid "f0d4ad56-5cfe-4d49-a3b2-ddf406eed0fc")
 		)
 		(pad "2" smd roundrect
@@ -14720,7 +14720,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/f725b96d-9fb1-487b-bc51-3a1ecc565049")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/f725b96d-9fb1-487b-bc51-3a1ecc565049")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14899,7 +14899,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/56cd8504-79ff-43e9-8c83-a7a7edaa3228")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/56cd8504-79ff-43e9-8c83-a7a7edaa3228")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15078,7 +15078,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/25f25935-d593-4892-bfc2-7c07895b1f4c")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/25f25935-d593-4892-bfc2-7c07895b1f4c")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15257,7 +15257,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/7e75a7f8-3d96-49c6-9c08-fe86087606bf")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/7e75a7f8-3d96-49c6-9c08-fe86087606bf")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15436,7 +15436,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/cb722be3-da78-4db9-a43b-3c24ea2a74ea")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/cb722be3-da78-4db9-a43b-3c24ea2a74ea")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15602,7 +15602,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/10c97125-5300-4f9f-a07c-d03085fab958")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/10c97125-5300-4f9f-a07c-d03085fab958")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -15725,7 +15725,7 @@
 			(size 0.6 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/AUX_RF")
+			(net "/Regulators/AUX_RF")
 			(uuid "8caed8a5-5627-440e-9f06-b287da29eea1")
 		)
 		(pad "4" smd roundrect
@@ -15741,7 +15741,7 @@
 			(size 0.25 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/FB_RF")
+			(net "/Regulators/FB_RF")
 			(uuid "a503e300-cf88-4160-9bf1-11fcab8ba646")
 		)
 		(pad "6" smd roundrect
@@ -15773,7 +15773,7 @@
 			(size 1.45 0.35)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
-			(net "/LX2_RF")
+			(net "/Regulators/LX2_RF")
 			(solder_mask_margin -0.05)
 			(uuid "6da0cc75-e47f-4b90-9bd6-951c42b6af63")
 		)
@@ -15791,7 +15791,7 @@
 			(size 1.45 0.35)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
-			(net "/LX1_RF")
+			(net "/Regulators/LX1_RF")
 			(solder_mask_margin -0.05)
 			(uuid "af67c119-780e-49e5-8952-8d7c78b1c7fe")
 		)
@@ -15933,7 +15933,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/3ac6e068-6add-453b-be73-5d0d5bbf0db2")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/3ac6e068-6add-453b-be73-5d0d5bbf0db2")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16112,7 +16112,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/6f1f188f-4dfa-4466-a8a3-dab36d28ccc3")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/6f1f188f-4dfa-4466-a8a3-dab36d28ccc3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16291,7 +16291,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/35d1a2be-a08c-4906-8e99-b1d65bdac3a3")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/35d1a2be-a08c-4906-8e99-b1d65bdac3a3")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16606,7 +16606,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/f46d81ad-a0c2-4401-8ab7-25bec4d39e20")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/f46d81ad-a0c2-4401-8ab7-25bec4d39e20")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16785,7 +16785,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/b439ccdf-2df5-4a84-a3c4-6b4f52749617")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/b439ccdf-2df5-4a84-a3c4-6b4f52749617")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16847,7 +16847,7 @@
 			(size 0.875 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/OUT_P")
+			(net "/Audio/OUT_P")
 			(uuid "4d4c5f8a-9c0a-4548-8b27-7a18ea865e95")
 		)
 		(pad "2" smd roundrect
@@ -16855,7 +16855,7 @@
 			(size 0.875 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SPK_P")
+			(net "/Audio/SPK_P")
 			(uuid "b872c01f-71da-4216-a5bb-ff6e8acaef43")
 		)
 		(embedded_fonts no)
@@ -16964,7 +16964,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/73a47ed6-6ce5-48ce-9633-c59fd991df99")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/73a47ed6-6ce5-48ce-9633-c59fd991df99")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17026,7 +17026,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/UART_OUT")
+			(net "/Radio/UART_OUT")
 			(uuid "38cfd0ad-6356-47f9-bf3c-dc3ab6a6cc17")
 		)
 		(pad "2" smd roundrect
@@ -17143,7 +17143,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/c514da33-71aa-4343-8c9e-2bea6de5ef8a")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/c514da33-71aa-4343-8c9e-2bea6de5ef8a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17213,7 +17213,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VSENSE")
+			(net "/Controller/VSENSE")
 			(uuid "8f976793-f4f9-403a-9ab7-45e10c97a148")
 		)
 		(embedded_fonts no)
@@ -17322,7 +17322,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/3ed7739f-f63d-48c4-90e8-a1e0d5a1037a")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/3ed7739f-f63d-48c4-90e8-a1e0d5a1037a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17501,7 +17501,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/c11dbbec-60b3-40fe-86bd-1c35784ab8cb")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/c11dbbec-60b3-40fe-86bd-1c35784ab8cb")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17563,7 +17563,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SPK_M")
+			(net "/Audio/SPK_M")
 			(uuid "7952a469-d06e-4c2d-bfae-506ac98f6259")
 		)
 		(pad "2" smd roundrect
@@ -17681,7 +17681,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/c26499ee-12fa-4053-a258-26bc9421c758")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/c26499ee-12fa-4053-a258-26bc9421c758")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17751,7 +17751,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/FB_RF")
+			(net "/Regulators/FB_RF")
 			(uuid "de1b8e4c-bfaa-45ad-90ef-6f2b1eceecfa")
 		)
 		(embedded_fonts no)
@@ -17860,7 +17860,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/42518997-5d16-4f09-a009-2408bf7b04ef")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/42518997-5d16-4f09-a009-2408bf7b04ef")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18039,7 +18039,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/6b346c6d-80ce-4c53-80bb-03e2d08ec5f6")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/6b346c6d-80ce-4c53-80bb-03e2d08ec5f6")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18101,7 +18101,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VSENSE")
+			(net "/Controller/VSENSE")
 			(uuid "c11730e1-dc56-4b80-9576-40ec39c52ce4")
 		)
 		(pad "2" smd roundrect
@@ -18218,7 +18218,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/87d15e9b-5fda-4837-987c-85a7e1fd6ab6")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/87d15e9b-5fda-4837-987c-85a7e1fd6ab6")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18397,7 +18397,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/d7f38a42-4e93-4d65-b8b8-d51479566a11")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/d7f38a42-4e93-4d65-b8b8-d51479566a11")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18576,7 +18576,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/3ffef5c1-128c-4c8a-b854-044b3ae435df")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/3ffef5c1-128c-4c8a-b854-044b3ae435df")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18638,7 +18638,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MENU")
+			(net "/Controller/MENU")
 			(uuid "e53ab12c-6228-4539-b252-bc2b33ded855")
 		)
 		(pad "2" smd roundrect
@@ -18755,7 +18755,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/ad559ec9-f5da-48ae-9a28-bb6a0914da03")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/ad559ec9-f5da-48ae-9a28-bb6a0914da03")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19045,7 +19045,7 @@
 			(size 1.475 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/PTT_M")
+			(net "/Radio/PTT_M")
 			(uuid "1ee15139-08aa-4020-9db5-953d924dfd1a")
 		)
 		(embedded_fonts no)
@@ -19154,7 +19154,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/bd9ea870-d412-420c-8d32-73eefeb3e47e")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/bd9ea870-d412-420c-8d32-73eefeb3e47e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19333,7 +19333,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/4983dcae-839f-4e6a-88fa-8895486e8c04")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/4983dcae-839f-4e6a-88fa-8895486e8c04")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19395,7 +19395,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/DOWN")
+			(net "/Controller/DOWN")
 			(uuid "446afea4-20a1-4ba6-9a33-3a8fa789a5bf")
 		)
 		(pad "2" smd roundrect
@@ -19512,7 +19512,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/bbe0f25b-1576-450d-80d4-044aec65035b")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/bbe0f25b-1576-450d-80d4-044aec65035b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19574,7 +19574,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ISET")
+			(net "/Supply/ISET")
 			(uuid "c878a536-6395-4b47-b1f9-01ee51a77693")
 		)
 		(pad "2" smd roundrect
@@ -19656,7 +19656,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/12fc6bef-e36e-43de-b2fb-ba14982a5318")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/12fc6bef-e36e-43de-b2fb-ba14982a5318")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -19795,7 +19795,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/66912110-7ffe-4caf-b7a8-d1e7da3e669d")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/66912110-7ffe-4caf-b7a8-d1e7da3e669d")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20077,7 +20077,7 @@
 			(size 1.475 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/PTT_M")
+			(net "/Radio/PTT_M")
 			(uuid "78f11a19-e6dd-47d4-bc0f-edb5622a90b8")
 		)
 		(pad "3" smd roundrect
@@ -20194,7 +20194,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/0f286d9e-de8d-4279-a614-b5e828676ded")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/0f286d9e-de8d-4279-a614-b5e828676ded")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20256,7 +20256,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ILIM")
+			(net "/Supply/ILIM")
 			(uuid "dc4ce2e9-32a5-4632-bb3f-776800d69eff")
 		)
 		(pad "2" smd roundrect
@@ -20373,7 +20373,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/b3bfcc6f-549a-4749-a62d-5b827892d210")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/b3bfcc6f-549a-4749-a62d-5b827892d210")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20435,7 +20435,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX_LED")
+			(net "/Controller/RX_LED")
 			(uuid "9701a73e-4808-4796-b4d6-5c474fe9e096")
 		)
 		(pad "2" smd roundrect
@@ -20553,7 +20553,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/6cd75474-91db-41e5-98ca-20c0dba5de3a")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/6cd75474-91db-41e5-98ca-20c0dba5de3a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20615,7 +20615,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/FB_RF")
+			(net "/Regulators/FB_RF")
 			(uuid "0178e6a6-15a2-4976-8bf2-51be13d0a1c4")
 		)
 		(pad "2" smd roundrect
@@ -20732,7 +20732,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/4cb8b505-f267-49f8-8364-c6f46b1a9ba4")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/4cb8b505-f267-49f8-8364-c6f46b1a9ba4")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20802,7 +20802,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MENU")
+			(net "/Controller/MENU")
 			(uuid "ec102222-5b02-40f8-93b2-baf62ca87099")
 		)
 		(embedded_fonts no)
@@ -20911,7 +20911,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/dbc0ec90-2646-4349-a379-2bcfc36b8f99")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/dbc0ec90-2646-4349-a379-2bcfc36b8f99")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21090,7 +21090,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/b5ecc243-7c97-48a1-b7d9-8c15a4bb5919")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/b5ecc243-7c97-48a1-b7d9-8c15a4bb5919")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21160,7 +21160,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/DOWN")
+			(net "/Controller/DOWN")
 			(uuid "87cf8b77-a972-4d51-bf07-9c1e6d267c42")
 		)
 		(embedded_fonts no)
@@ -21256,7 +21256,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/ca731a91-0604-467c-b55c-9c5160f6d197")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/ca731a91-0604-467c-b55c-9c5160f6d197")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -21379,7 +21379,7 @@
 			(size 0.6 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/AUX_CPU")
+			(net "/Regulators/AUX_CPU")
 			(uuid "480cfef0-affd-474f-9c08-0c07022e2af1")
 		)
 		(pad "4" smd roundrect
@@ -21395,7 +21395,7 @@
 			(size 0.25 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/FB_CPU")
+			(net "/Regulators/FB_CPU")
 			(uuid "0a79a8bb-8676-4de1-a238-1b685dd3e605")
 		)
 		(pad "6" smd roundrect
@@ -21427,7 +21427,7 @@
 			(size 1.45 0.35)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
-			(net "/LX2_CPU")
+			(net "/Regulators/LX2_CPU")
 			(solder_mask_margin -0.05)
 			(uuid "146c82ff-43f2-4c95-8470-dbc1fbae274b")
 		)
@@ -21445,7 +21445,7 @@
 			(size 1.45 0.35)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
-			(net "/LX1_CPU")
+			(net "/Regulators/LX1_CPU")
 			(solder_mask_margin -0.05)
 			(uuid "5f394695-c7f3-462b-ab41-84d57320008e")
 		)
@@ -21587,7 +21587,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/b6092459-c60a-4070-bdb9-eda8158d45d9")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/b6092459-c60a-4070-bdb9-eda8158d45d9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21877,7 +21877,7 @@
 			(size 1.475 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/HL")
+			(net "/Radio/HL")
 			(uuid "b46cf2bc-5f2b-4258-bb56-5da38527b09c")
 		)
 		(embedded_fonts no)
@@ -21951,7 +21951,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e310a16e-834d-4f7e-92e4-3ac9e9514f73")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/e310a16e-834d-4f7e-92e4-3ac9e9514f73")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -22090,7 +22090,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/91bc0eb7-8bb4-4183-86ef-f1bba94e60c7")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/91bc0eb7-8bb4-4183-86ef-f1bba94e60c7")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22269,7 +22269,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/268120c0-c472-4202-bd2f-efcebdfd76a9")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/268120c0-c472-4202-bd2f-efcebdfd76a9")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22448,7 +22448,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/5bcd6425-778b-458d-88b5-77cbec96e029")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/5bcd6425-778b-458d-88b5-77cbec96e029")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22592,7 +22592,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/554bf938-59bd-493a-97c9-fe390d180bff")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/554bf938-59bd-493a-97c9-fe390d180bff")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -22731,7 +22731,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/13b15376-0964-46d2-b60f-41a4a30bfc97")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/13b15376-0964-46d2-b60f-41a4a30bfc97")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22910,7 +22910,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e2b160a2-c017-488b-a0bd-fe495d500634")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/e2b160a2-c017-488b-a0bd-fe495d500634")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23089,7 +23089,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e41416a6-9be8-458b-8eac-489ef9f158cd")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/e41416a6-9be8-458b-8eac-489ef9f158cd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23151,7 +23151,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/LOW_LED")
+			(net "/Controller/LOW_LED")
 			(uuid "943c2773-71c8-4bf6-9c99-6cbbc18bf5cd")
 		)
 		(pad "2" smd roundrect
@@ -23268,7 +23268,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/0646b65b-3e25-495c-919b-b221450b5508")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/0646b65b-3e25-495c-919b-b221450b5508")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23433,7 +23433,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/b5730859-8969-48d0-a9e5-f16220062f00")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/b5730859-8969-48d0-a9e5-f16220062f00")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -23490,7 +23490,7 @@
 			(size 1.505 0.802)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/IN_P")
+			(net "/Audio/IN_P")
 			(uuid "5afe4e93-91aa-4ed2-bd73-8b20ab76e779")
 		)
 		(pad "4" smd roundrect
@@ -23498,7 +23498,7 @@
 			(size 1.505 0.802)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/IN_M")
+			(net "/Audio/IN_M")
 			(uuid "6dffdd7d-679f-4ae0-944b-dca29902d944")
 		)
 		(pad "5" smd roundrect
@@ -23506,7 +23506,7 @@
 			(size 1.505 0.802)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/OUT_P")
+			(net "/Audio/OUT_P")
 			(uuid "7165d9ea-d320-4719-93ab-cd1c824cd41a")
 		)
 		(pad "6" smd roundrect
@@ -23530,7 +23530,7 @@
 			(size 1.505 0.802)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/OUT_M")
+			(net "/Audio/OUT_M")
 			(uuid "a90561d2-90ee-4d98-9b35-5fdbee9665d7")
 		)
 		(embedded_fonts no)
@@ -23640,7 +23640,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/8412e996-3117-457f-a683-7b5e697eb85b")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/8412e996-3117-457f-a683-7b5e697eb85b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23819,7 +23819,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/0bc8ca5a-a767-4785-9bda-29ab703c2868")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/0bc8ca5a-a767-4785-9bda-29ab703c2868")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23984,7 +23984,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/09f974e6-1edd-48ec-89e9-de0601f71cd0")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/09f974e6-1edd-48ec-89e9-de0601f71cd0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -24014,7 +24014,7 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/LX1_RF")
+			(net "/Regulators/LX1_RF")
 			(uuid "43d8def6-1647-4db7-b1f6-ae271faa0f27")
 		)
 		(pad "2" smd roundrect
@@ -24022,7 +24022,7 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/LX2_RF")
+			(net "/Regulators/LX2_RF")
 			(uuid "9038cee5-1e6e-438f-be24-eec63627ff99")
 		)
 		(embedded_fonts no)
@@ -24132,7 +24132,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/24ee36f1-43e4-41f3-9ba3-fc146faa8a30")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/24ee36f1-43e4-41f3-9ba3-fc146faa8a30")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24202,7 +24202,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/UP")
+			(net "/Controller/UP")
 			(uuid "b7987fcf-d9c6-4af0-b991-9e6e3fe01a62")
 		)
 		(embedded_fonts no)
@@ -24311,7 +24311,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e29197c6-f7c2-407c-a3fe-1ffd5520451f")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/e29197c6-f7c2-407c-a3fe-1ffd5520451f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24698,7 +24698,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/155ac23a-cd4a-469b-b6d4-85101452c1b1")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/155ac23a-cd4a-469b-b6d4-85101452c1b1")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24877,7 +24877,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/23f3c422-d53a-48de-994a-2e037f53fcd1")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/23f3c422-d53a-48de-994a-2e037f53fcd1")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25056,7 +25056,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/54724716-c0b1-4bbb-bace-f288b2113e0a")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/54724716-c0b1-4bbb-bace-f288b2113e0a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25235,7 +25235,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e9e60b95-9284-4087-8d67-3a3bbd72da97")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/e9e60b95-9284-4087-8d67-3a3bbd72da97")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25305,7 +25305,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IN_P")
+			(net "/Audio/IN_P")
 			(uuid "d2124313-a0de-4faa-88e1-257bfae69cba")
 		)
 		(embedded_fonts no)
@@ -25414,7 +25414,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/76bc77f7-baec-4835-be86-ed1fd09acdd0")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/76bc77f7-baec-4835-be86-ed1fd09acdd0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25476,7 +25476,7 @@
 			(size 0.875 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/OUT_M")
+			(net "/Audio/OUT_M")
 			(uuid "59d75c41-8a5d-4008-8d1a-214c7e070c70")
 		)
 		(pad "2" smd roundrect
@@ -25484,7 +25484,7 @@
 			(size 0.875 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SPK_M")
+			(net "/Audio/SPK_M")
 			(uuid "e1847072-2d8a-4422-835c-dcb4069b46d0")
 		)
 		(embedded_fonts no)
@@ -25593,7 +25593,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/98dedf4d-132b-412e-b179-c3173f430a97")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/98dedf4d-132b-412e-b179-c3173f430a97")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25772,7 +25772,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/bfb7c90d-4ebe-423f-8630-42ccac2fb3a6")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/bfb7c90d-4ebe-423f-8630-42ccac2fb3a6")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25842,7 +25842,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/IN_M")
+			(net "/Audio/IN_M")
 			(uuid "41e6816e-c3cd-4915-9126-35fee705d52b")
 		)
 		(embedded_fonts no)
@@ -25916,7 +25916,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/a8c97a8f-8c58-4f1f-81af-8c4d97e621a5")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/a8c97a8f-8c58-4f1f-81af-8c4d97e621a5")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -26055,7 +26055,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/d9c4d2b4-bcbc-49eb-b589-5a48d52ce670")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/d9c4d2b4-bcbc-49eb-b589-5a48d52ce670")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26206,7 +26206,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/WIPER")
+			(net "/Audio/WIPER")
 			(uuid "753c35e7-13d5-40bc-a986-ce77d628c999")
 		)
 		(pad "3" thru_hole circle
@@ -26215,7 +26215,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VOL_TOP")
+			(net "/Audio/VOL_TOP")
 			(uuid "030d41a6-e04b-4652-bd41-dbd181683937")
 		)
 		(pad "4" thru_hole circle
@@ -26351,7 +26351,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/8f909953-7409-40a3-8fe7-af6524170b07")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/8f909953-7409-40a3-8fe7-af6524170b07")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26530,7 +26530,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/39c6fdaa-78e4-4855-af49-6a2ff72cfb23")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/39c6fdaa-78e4-4855-af49-6a2ff72cfb23")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26592,7 +26592,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/AUX_RF")
+			(net "/Regulators/AUX_RF")
 			(uuid "6f839ceb-7c40-48c7-aa53-eff74afb7c91")
 		)
 		(pad "2" smd roundrect
@@ -26709,7 +26709,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/08202fa3-2b04-4b35-8822-4c9a1205e00f")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/08202fa3-2b04-4b35-8822-4c9a1205e00f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26888,7 +26888,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e7d9823f-1981-4f3a-883e-dbd561b944af")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/e7d9823f-1981-4f3a-883e-dbd561b944af")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27068,7 +27068,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/cace86b3-3bd0-407e-bf33-7b29b0ef3219")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/cace86b3-3bd0-407e-bf33-7b29b0ef3219")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27248,7 +27248,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/d75abe70-1e23-435a-b6dd-fe9b19062cca")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/d75abe70-1e23-435a-b6dd-fe9b19062cca")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27427,7 +27427,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/4af5c7c1-e733-446d-960b-c65be3403a50")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/4af5c7c1-e733-446d-960b-c65be3403a50")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27497,7 +27497,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ILIM_EN")
+			(net "/Supply/ILIM_EN")
 			(uuid "7d0b86d8-59bf-46c1-b40d-5e451e95da08")
 		)
 		(embedded_fonts no)
@@ -27606,7 +27606,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/487dd356-ea90-449d-b06f-6cbeb5a77c1b")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/487dd356-ea90-449d-b06f-6cbeb5a77c1b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27668,7 +27668,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/UP")
+			(net "/Controller/UP")
 			(uuid "91d18fca-5e7c-4141-b5be-4ace613752d9")
 		)
 		(pad "2" smd roundrect
@@ -27785,7 +27785,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/48b5c40c-a01c-4846-9f35-fc8c74350589")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/48b5c40c-a01c-4846-9f35-fc8c74350589")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27964,7 +27964,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/db5187d0-faf5-43e2-9129-64d2acb78428")
+		(path "/d3f3db95-7e5c-453c-bec2-089414572b6c/db5187d0-faf5-43e2-9129-64d2acb78428")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28143,7 +28143,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/0de6ec00-d84a-4079-971f-a0bc202d8477")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/0de6ec00-d84a-4079-971f-a0bc202d8477")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28205,7 +28205,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/FB_CPU")
+			(net "/Regulators/FB_CPU")
 			(uuid "cb549c56-adf8-4368-b6f3-788bfa2bb4bf")
 		)
 		(pad "2" smd roundrect
@@ -28323,7 +28323,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/c88f8c9b-ec9f-4a33-ab1d-f708ca943799")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/c88f8c9b-ec9f-4a33-ab1d-f708ca943799")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28707,7 +28707,7 @@
 			(size 0.25 0.875)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ILIM_EN")
+			(net "/Supply/ILIM_EN")
 			(uuid "0af29825-0383-4bfa-9240-f2fa19b88508")
 		)
 		(pad "6" smd roundrect
@@ -28723,7 +28723,7 @@
 			(size 0.25 0.875)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/USB_OK")
+			(net "/Supply/USB_OK")
 			(uuid "07e05231-9dcd-45f1-a697-21bf67213249")
 		)
 		(pad "8" smd roundrect
@@ -28739,7 +28739,7 @@
 			(size 0.875 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/CHG")
+			(net "/Supply/CHG")
 			(uuid "34291d66-bdb4-42a7-a05a-fdbe16cecb05")
 		)
 		(pad "10" smd roundrect
@@ -28763,7 +28763,7 @@
 			(size 0.875 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ILIM")
+			(net "/Supply/ILIM")
 			(uuid "c77c98b6-e948-4350-8f3c-2cf6ae4ea656")
 		)
 		(pad "13" smd roundrect
@@ -28779,7 +28779,7 @@
 			(size 0.25 0.875)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TIMER")
+			(net "/Supply/TIMER")
 			(uuid "8e9ad725-d4c3-40db-8734-cae50331e2d1")
 		)
 		(pad "15" smd roundrect
@@ -28795,7 +28795,7 @@
 			(size 0.25 0.875)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ISET")
+			(net "/Supply/ISET")
 			(uuid "a4df0619-31d1-40ac-ab92-a1c9db161634")
 		)
 		(pad "17" smd rect
@@ -28913,7 +28913,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/4291fba8-1d1d-40ef-b042-22de925a866a")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/4291fba8-1d1d-40ef-b042-22de925a866a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29092,7 +29092,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/c2db02d0-4362-4df2-a34a-fb6cee258774")
+		(path "/02f9ce1b-0063-482b-8de7-df235f0912c6/c2db02d0-4362-4df2-a34a-fb6cee258774")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29154,7 +29154,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VSENSE")
+			(net "/Controller/VSENSE")
 			(uuid "ab2fe649-afad-4e6f-9eed-fe328d6a8d4a")
 		)
 		(pad "2" smd roundrect
@@ -29271,7 +29271,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/9b7ab8e6-9e71-4d08-9146-c2c313646313")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/9b7ab8e6-9e71-4d08-9146-c2c313646313")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29333,7 +29333,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ILIM_EN")
+			(net "/Supply/ILIM_EN")
 			(uuid "4e126528-2b44-451f-a824-88b2dbee6b7c")
 		)
 		(pad "2" smd roundrect
@@ -29451,7 +29451,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/3f082cea-784d-4333-b9c1-170569f4d1fb")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/3f082cea-784d-4333-b9c1-170569f4d1fb")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29521,7 +29521,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/FB_CPU")
+			(net "/Regulators/FB_CPU")
 			(uuid "bc0a88f3-c1c3-4593-ba92-b23a940e8b43")
 		)
 		(embedded_fonts no)
@@ -29630,7 +29630,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/5d443fb6-bdfa-4d6a-ae26-b74541e9ddf1")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/5d443fb6-bdfa-4d6a-ae26-b74541e9ddf1")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29809,7 +29809,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/0382f053-b2d1-4aca-9a54-ba3d550617ce")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/0382f053-b2d1-4aca-9a54-ba3d550617ce")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29974,7 +29974,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/1586d0cd-f7c2-431f-b748-68b9da5bd2a0")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/1586d0cd-f7c2-431f-b748-68b9da5bd2a0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -30004,7 +30004,7 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/LX1_CPU")
+			(net "/Regulators/LX1_CPU")
 			(uuid "376d1a52-f5d6-4b66-a248-68555be34ba4")
 		)
 		(pad "2" smd roundrect
@@ -30012,7 +30012,7 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
-			(net "/LX2_CPU")
+			(net "/Regulators/LX2_CPU")
 			(uuid "56f42f79-ee5d-483d-95d5-29922c08a6d3")
 		)
 		(embedded_fonts no)
@@ -30121,7 +30121,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/992d6c57-b6bf-4f21-bf6e-dacd3e97509a")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/992d6c57-b6bf-4f21-bf6e-dacd3e97509a")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30183,7 +30183,7 @@
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/WIPER")
+			(net "/Audio/WIPER")
 			(uuid "246e17b7-c317-483e-853d-83e7aa285e29")
 		)
 		(pad "2" smd roundrect
@@ -30292,7 +30292,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/25a2177b-2b82-40a2-a8f8-3d8b112b3a24")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/25a2177b-2b82-40a2-a8f8-3d8b112b3a24")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30564,7 +30564,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/236fac32-36d7-4ef0-a7a9-d9871624aa79")
+		(path "/ba1ab12e-22d0-4201-9590-a0f2a6153843/236fac32-36d7-4ef0-a7a9-d9871624aa79")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -30703,7 +30703,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/afdbadc8-c644-4562-adfd-b09c7ff32a3f")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/afdbadc8-c644-4562-adfd-b09c7ff32a3f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30882,7 +30882,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/bf232aee-b63e-4835-ada3-ede61eea97c0")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/bf232aee-b63e-4835-ada3-ede61eea97c0")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31061,7 +31061,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/bc814da0-1996-4737-b5f4-ba0539bd8588")
+		(path "/dff586e0-2f59-4240-bfa7-dddc640d6a61/bc814da0-1996-4737-b5f4-ba0539bd8588")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31123,7 +31123,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SPK_P")
+			(net "/Audio/SPK_P")
 			(uuid "f1c460f8-6ee6-47b3-ad77-2c335457f8ba")
 		)
 		(pad "2" smd roundrect
@@ -31240,7 +31240,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/6d340c9f-b0a5-461d-89b2-b092367cd8d3")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/6d340c9f-b0a5-461d-89b2-b092367cd8d3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31302,7 +31302,7 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/AUX_CPU")
+			(net "/Regulators/AUX_CPU")
 			(uuid "28c2bc5f-6375-4b24-b15c-6d50f7863e82")
 		)
 		(pad "2" smd roundrect
@@ -31419,7 +31419,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/825e671b-3b66-42af-8884-bbe432a0eb0d")
+		(path "/fbca5c8a-4443-4018-9958-3df330a6dc46/825e671b-3b66-42af-8884-bbe432a0eb0d")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31598,7 +31598,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/e6a13148-fdc5-46d6-9b6e-d70c920b3f7b")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/e6a13148-fdc5-46d6-9b6e-d70c920b3f7b")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31777,7 +31777,7 @@
 				(justify mirror)
 			)
 		)
-		(path "/ea16e362-c84e-4513-a40d-e69fdad4487c")
+		(path "/1d3de992-6ed9-4a53-9cc1-9442d6f30061/ea16e362-c84e-4513-a40d-e69fdad4487c")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36171,7 +36171,7 @@
 		(end 38.27 70.325)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D_M")
+		(net "/Controller/D_M")
 		(uuid "290b4f51-c28f-4247-a3be-deba500215fd")
 	)
 	(segment
@@ -37219,7 +37219,7 @@
 		(end 26.025 53.52)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "21fc2e58-797c-473e-8379-ff675da87bfa")
 	)
 	(segment
@@ -37227,7 +37227,7 @@
 		(end 48.43 72.25)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "2cfa93b6-5267-4dc8-8aa2-b954ac9a222e")
 	)
 	(segment
@@ -37235,7 +37235,7 @@
 		(end 28.905 53.52)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "32f33f31-e5bd-4a65-b222-4fe833d8de3c")
 	)
 	(segment
@@ -37243,7 +37243,7 @@
 		(end 48.24 71.94)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "387f471e-b27c-4366-bb2d-69c22759ae22")
 	)
 	(segment
@@ -37251,7 +37251,7 @@
 		(end 44.88 54.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "5215ffaa-8d04-42b3-a386-c63c511afd90")
 	)
 	(segment
@@ -37259,7 +37259,7 @@
 		(end 47.92 55.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "6440f67f-8933-40e6-bb55-c383bc30cefb")
 	)
 	(segment
@@ -37267,7 +37267,7 @@
 		(end 25.865 53.36)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "74686577-29fb-4beb-a257-de595891430e")
 	)
 	(segment
@@ -37275,7 +37275,7 @@
 		(end 33.84 53.06)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "78fe3436-0e10-4573-b95f-9748a24af1bd")
 	)
 	(segment
@@ -37283,7 +37283,7 @@
 		(end 48.4 72.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "8b4c53b4-67c9-4fcb-bc43-34651d15f4f8")
 	)
 	(segment
@@ -37291,7 +37291,7 @@
 		(end 46.8 55.78)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "9d45e0a4-8f39-4980-9fd7-65f6f1dc5996")
 	)
 	(segment
@@ -37299,7 +37299,7 @@
 		(end 47.12 55.94)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a196fbba-6984-47e3-8809-3328ce94345a")
 	)
 	(segment
@@ -37307,7 +37307,7 @@
 		(end 31.6 53.7)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a3788a39-afa3-4557-a42f-e5a0ba69ce28")
 	)
 	(segment
@@ -37315,7 +37315,7 @@
 		(end 47.44 55.94)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "ab087fbc-1380-4bf8-924c-47f7a2c18bd4")
 	)
 	(segment
@@ -37323,7 +37323,7 @@
 		(end 33.2 53.7)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "b16c9d76-e449-4545-8460-8ef9660f1714")
 	)
 	(segment
@@ -37331,7 +37331,7 @@
 		(end 44.72 54.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "baf93c38-528b-4be4-9ff8-b5d2b79f35b9")
 	)
 	(segment
@@ -37339,7 +37339,7 @@
 		(end 45.68 55.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "c14ef177-ba94-4275-ac0c-d82051502848")
 	)
 	(segment
@@ -37347,7 +37347,7 @@
 		(end 46.48 55.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "c1fccaaa-f423-450f-90b2-e88da838ecc1")
 	)
 	(segment
@@ -37355,7 +37355,7 @@
 		(end 29.065 53.68)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "d1dd9771-3736-47fd-8361-ea30c19e136e")
 	)
 	(segment
@@ -37363,7 +37363,7 @@
 		(end 36.4 53.06)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "d9b3cd6a-947b-4f4f-adef-b58bc50b3f67")
 	)
 	(segment
@@ -37371,7 +37371,7 @@
 		(end 31.465 53.68)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "e15ffd0a-7f88-4b6c-8c6c-666c8fe115a3")
 	)
 	(segment
@@ -37379,7 +37379,7 @@
 		(end 44.4 54.34)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "f598ca87-3539-4615-a29d-c925a4147525")
 	)
 	(segment
@@ -37387,7 +37387,7 @@
 		(end 46.96 55.78)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "fd17558e-032f-45f2-95ad-018f7e0ebca7")
 	)
 	(via
@@ -37395,7 +37395,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "1fb7e67a-20a9-48d3-b1e5-0730a9269b0d")
 	)
 	(via
@@ -37403,7 +37403,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "3cd042fb-f0a7-454b-805f-6f2f754add7a")
 	)
 	(via
@@ -37411,7 +37411,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "81d681e5-f4ad-43a3-a8b0-15bf2b6f1fa8")
 	)
 	(via
@@ -37419,7 +37419,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "c36a3a38-4186-4d83-abd6-4043368a5e86")
 	)
 	(via
@@ -37427,7 +37427,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "e87e3b8c-ea77-41a5-9d7d-a5f3ad766c65")
 	)
 	(segment
@@ -37435,7 +37435,7 @@
 		(end 29.225 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "249e9042-3c2f-418c-8652-7d45dc75c066")
 	)
 	(segment
@@ -37443,7 +37443,7 @@
 		(end 26.025 53.36)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "333f8088-1815-470e-b5fa-b08005d7c1b0")
 	)
 	(segment
@@ -37451,7 +37451,7 @@
 		(end 42.32 52.42)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "374ce8cf-37fb-4594-8c11-ec5fd056d8f2")
 	)
 	(segment
@@ -37459,7 +37459,7 @@
 		(end 29.225 44.56)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "381145e3-0456-48e0-9a72-56b94c3c3c58")
 	)
 	(segment
@@ -37467,7 +37467,7 @@
 		(end 48.08 69.06)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "3adcc4a4-8326-42f1-ae87-cb2018156f59")
 	)
 	(segment
@@ -37475,7 +37475,7 @@
 		(end 42.32 53.54)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "3be8ff7b-32c1-437a-a784-bfc7fe2c4393")
 	)
 	(segment
@@ -37483,7 +37483,7 @@
 		(end 41.68 51.78)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "3eb381bb-5308-4fad-95ef-0ef399d2e337")
 	)
 	(segment
@@ -37491,7 +37491,7 @@
 		(end 47.92 68.9)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "420f3614-97d9-4b6b-afb0-a7145bd5826a")
 	)
 	(segment
@@ -37499,7 +37499,7 @@
 		(end 43.6 53.86)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "4ea0b7ea-1301-4ef2-ad67-477615da9e46")
 	)
 	(segment
@@ -37507,7 +37507,7 @@
 		(end 42.64 53.7)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "58aae529-9c67-4892-988f-b01dbc89559e")
 	)
 	(segment
@@ -37515,7 +37515,7 @@
 		(end 29.065 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "59584cf4-9f7c-48a9-9ae6-af3a0228cf8c")
 	)
 	(segment
@@ -37523,7 +37523,7 @@
 		(end 26.985 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "5a809267-df1f-4c06-beaa-192994864de3")
 	)
 	(segment
@@ -37531,7 +37531,7 @@
 		(end 29.225 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "6457a7f3-463c-4f57-8ca0-8047339d7111")
 	)
 	(segment
@@ -37539,7 +37539,7 @@
 		(end 27.145 52.24)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "6474b0d2-8c3e-4872-abc5-dca500b54c2f")
 	)
 	(segment
@@ -37547,7 +37547,7 @@
 		(end 37.04 53.06)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "7a88e41d-4c6d-413e-ae82-78d235be27a0")
 	)
 	(segment
@@ -37555,7 +37555,7 @@
 		(end 42.48 53.7)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "8bb699c0-8f3e-4a00-9863-ef775a619ac7")
 	)
 	(segment
@@ -37563,7 +37563,7 @@
 		(end 37.52 52.58)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "9262afef-33f6-438b-b8f1-32e33d32a482")
 	)
 	(segment
@@ -37571,7 +37571,7 @@
 		(end 41.68 51.62)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a0a48592-c4b9-46ad-a21d-951afb76095f")
 	)
 	(segment
@@ -37579,7 +37579,7 @@
 		(end 27.145 48.08)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a22212e0-e9b0-4c5c-8387-6e700d45e674")
 	)
 	(segment
@@ -37587,7 +37587,7 @@
 		(end 38.48 50.98)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a2b52b46-0c85-414b-9ed8-29f1e329293d")
 	)
 	(segment
@@ -37595,7 +37595,7 @@
 		(end 48.24 70.34)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a2f91dcf-edc8-4bff-a6af-36d8c29cdbe6")
 	)
 	(segment
@@ -37603,7 +37603,7 @@
 		(end 37.52 51.94)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "a9065152-85e9-47ff-ab4a-bc3537828bbc")
 	)
 	(segment
@@ -37611,7 +37611,7 @@
 		(end 42.8 53.86)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "b24f2762-0217-4739-a16b-bc23110bb9c9")
 	)
 	(segment
@@ -37619,7 +37619,7 @@
 		(end 48.08 70.18)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "becde8bc-c60d-4407-beea-06ea382f2912")
 	)
 	(segment
@@ -37627,7 +37627,7 @@
 		(end 28.905 44.88)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "d35e0e1b-2dc5-4d50-84f8-0c8edd3e79c2")
 	)
 	(segment
@@ -37635,7 +37635,7 @@
 		(end 41.04 50.98)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "d712966c-249d-450b-bde7-fe4b1cbb9e00")
 	)
 	(segment
@@ -37643,7 +37643,7 @@
 		(end 28.905 46.32)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "f0de4af8-c23e-48d1-98c5-a6786b987766")
 	)
 	(segment
@@ -37651,7 +37651,7 @@
 		(end 44.08 54.34)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UP")
+		(net "/Controller/UP")
 		(uuid "fc3748b3-ad64-47f4-8c86-e36d30901b6e")
 	)
 	(segment
@@ -38163,7 +38163,7 @@
 		(end 26.16 103.105)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC1")
+		(net "/Supply/CC1")
 		(uuid "675b20fc-0644-493c-831d-07525649df09")
 	)
 	(segment
@@ -38171,7 +38171,7 @@
 		(end 26.25 103.72)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC1")
+		(net "/Supply/CC1")
 		(uuid "b7d916b8-9f82-4567-9d0d-dfbb238d58b2")
 	)
 	(segment
@@ -38179,7 +38179,7 @@
 		(end 26.16 103.585)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC1")
+		(net "/Supply/CC1")
 		(uuid "cdc88223-c030-4ce3-b61a-b4e326263a48")
 	)
 	(segment
@@ -38187,7 +38187,7 @@
 		(end 24.88 101.825)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC1")
+		(net "/Supply/CC1")
 		(uuid "f5bee19c-6bd2-468b-9b27-b10be6481e9d")
 	)
 	(segment
@@ -38195,7 +38195,7 @@
 		(end 23.39 45.55)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "0d5d2305-fac3-47e6-8deb-6fc44c2591e4")
 	)
 	(segment
@@ -38203,7 +38203,7 @@
 		(end 25.15 45.55)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "26f055b1-e5e9-4159-a0ae-3bb875aa7510")
 	)
 	(segment
@@ -38211,7 +38211,7 @@
 		(end 22.91 45.07)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "8ca917ca-d64c-48d8-9485-636de590f28e")
 	)
 	(segment
@@ -38219,7 +38219,7 @@
 		(end 22.43 45.07)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "a34c0847-0c3a-4e96-96b8-e8d23eb3e52b")
 	)
 	(segment
@@ -38227,7 +38227,7 @@
 		(end 21.95 44.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "b8f64d37-b84f-443e-a9b3-5d041cd0be98")
 	)
 	(segment
@@ -38235,7 +38235,7 @@
 		(end 22.11 44.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/SQL_OUT")
+		(net "/Radio/SQL_OUT")
 		(uuid "b8ff028e-53c2-4e39-94b3-6d1f5569a0f5")
 	)
 	(segment
@@ -38427,7 +38427,7 @@
 		(end 26.505 80.16)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "03478f9f-bb04-4ea8-9ebc-91d3feaeae1a")
 	)
 	(segment
@@ -38435,7 +38435,7 @@
 		(end 18.025 70.88)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "0b5ad78d-23b6-4d52-9121-b22f6953685e")
 	)
 	(segment
@@ -38443,7 +38443,7 @@
 		(end 6.825 53.12)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "14cd3527-6263-475d-bd76-ab27c4788271")
 	)
 	(segment
@@ -38451,7 +38451,7 @@
 		(end 8.105 55.04)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "29608edf-51a9-4888-b1d3-eb00b576e3e1")
 	)
 	(segment
@@ -38459,7 +38459,7 @@
 		(end 26.5 80.225)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "421aa066-186d-4c33-940e-93737853c01f")
 	)
 	(segment
@@ -38467,7 +38467,7 @@
 		(end 18.185 71.04)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "593bd74d-0cd3-459d-8051-1780e08ff323")
 	)
 	(segment
@@ -38475,7 +38475,7 @@
 		(end 21.865 75.52)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "5d6b872a-3a40-4132-aa86-c7ad85c2a0f4")
 	)
 	(segment
@@ -38483,7 +38483,7 @@
 		(end 6.825 52.16)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "6806e90b-76a3-40d3-b049-795ca663cd6f")
 	)
 	(segment
@@ -38491,7 +38491,7 @@
 		(end 7.945 54.24)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "6b9df134-2b9f-4e62-b538-f1f24d2421fe")
 	)
 	(segment
@@ -38499,7 +38499,7 @@
 		(end 9.225 61.92)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "6d43f0b5-22b5-4292-919b-92c688377c36")
 	)
 	(segment
@@ -38507,7 +38507,7 @@
 		(end 9.225 59.68)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "77d6fcd7-5fab-4416-ad46-fcb36c37f1ee")
 	)
 	(segment
@@ -38515,7 +38515,7 @@
 		(end 21.865 74.88)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "a2c2fdab-25c8-4cf5-8489-532a4f9b3850")
 	)
 	(segment
@@ -38523,7 +38523,7 @@
 		(end 7.945 54.88)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "ac01263b-76c2-479a-812b-6e6a3fff1ea3")
 	)
 	(segment
@@ -38531,7 +38531,7 @@
 		(end 18.185 71.2)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "cf9173fe-1b30-4ff3-b054-9f648362f03b")
 	)
 	(segment
@@ -38539,7 +38539,7 @@
 		(end 8.105 58.56)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "cfb20804-74ea-49f8-98bb-de34197882d6")
 	)
 	(segment
@@ -38547,7 +38547,7 @@
 		(end 18.025 70.72)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MIC_AC")
+		(net "/Audio/MIC_AC")
 		(uuid "ddf9269e-3675-46ab-b6fa-2765ad5f1410")
 	)
 	(segment
@@ -38683,7 +38683,7 @@
 		(end 8.71 63.915)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "01d65063-136f-4afc-a86d-b259b1872bb7")
 	)
 	(segment
@@ -38691,7 +38691,7 @@
 		(end 49.165 73.06)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "02dd4c13-72a4-4cd9-bd64-074ebe00abf9")
 	)
 	(segment
@@ -38699,7 +38699,7 @@
 		(end 7.005 59.575)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "0aa5ba9d-b06f-4ada-89ab-f49527ca11d4")
 	)
 	(segment
@@ -38707,7 +38707,7 @@
 		(end 6.695 56.94)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "16ed5fd4-0360-4fb6-ad04-d03b694d3dab")
 	)
 	(segment
@@ -38715,7 +38715,7 @@
 		(end 6.85 56.785)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "1bc24845-1b65-4787-9ce0-f81bb5cb854e")
 	)
 	(segment
@@ -38723,7 +38723,7 @@
 		(end 16.46 72.595)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "1d3cb318-5da6-4a2d-841f-54cfb4ce1b95")
 	)
 	(segment
@@ -38731,7 +38731,7 @@
 		(end 7.005 60.97)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "24749c5e-f867-42ed-8648-d4b3e6456ce5")
 	)
 	(segment
@@ -38739,7 +38739,7 @@
 		(end 7.315 55.545)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "25609f82-83b0-41a4-8dd0-d6707eb26b54")
 	)
 	(segment
@@ -38747,7 +38747,7 @@
 		(end 6.85 59.265)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "2aaef58b-b1d8-48d6-bfc6-abc2d0ba9f8b")
 	)
 	(segment
@@ -38755,7 +38755,7 @@
 		(end 6.85 56.475)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "2bf1fc64-2b07-444f-b1d3-b157dfdbc34d")
 	)
 	(segment
@@ -38763,7 +38763,7 @@
 		(end 5.83 57.405)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "312538d1-7fcc-4e81-bfa1-021cc3e0ff9f")
 	)
 	(segment
@@ -38771,7 +38771,7 @@
 		(end 18.165 72.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "3201165b-2b5c-49de-9811-db97b63e561e")
 	)
 	(segment
@@ -38779,7 +38779,7 @@
 		(end 7.425 55.5)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "33050da9-3e72-43b6-8e96-7725d95e0530")
 	)
 	(segment
@@ -38787,7 +38787,7 @@
 		(end 7.38 55.545)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "33949d12-94a0-4ec7-98d4-73ed56ddee2c")
 	)
 	(segment
@@ -38795,7 +38795,7 @@
 		(end 21.42 75.85)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "3e8260c1-eb5b-4c29-99ff-c859d6e49642")
 	)
 	(segment
@@ -38803,7 +38803,7 @@
 		(end 15.53 70.735)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "4662719e-2dbf-4cbe-8cb7-da1d64a9b984")
 	)
 	(segment
@@ -38811,7 +38811,7 @@
 		(end 4.59 57.48)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "53c70041-1c42-4917-b182-65e1b8a33259")
 	)
 	(segment
@@ -38819,7 +38819,7 @@
 		(end 1.955 55.93)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "59e5fc02-b893-4e23-a9e7-c072fe63f0b2")
 	)
 	(segment
@@ -38827,7 +38827,7 @@
 		(end 16.305 72.595)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "61a6c74d-74fb-4c67-8edc-93726abd6592")
 	)
 	(segment
@@ -38835,7 +38835,7 @@
 		(end 49.165 72.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "6aaa3285-6d72-40c7-a2ce-54d8413cd1d9")
 	)
 	(segment
@@ -38843,7 +38843,7 @@
 		(end 15.53 70.89)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "6ae734a0-1089-4ec9-beb2-2e7c10f397ca")
 	)
 	(segment
@@ -38851,7 +38851,7 @@
 		(end 6.85 59.42)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "73b5e481-3db4-4242-9183-df9bf9d11be5")
 	)
 	(segment
@@ -38859,7 +38859,7 @@
 		(end 46.375 75.85)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "73e732e7-83c3-4435-9a3c-113284b2948c")
 	)
 	(segment
@@ -38867,7 +38867,7 @@
 		(end 15.685 71.975)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "75bb21a0-9ba9-4698-8d29-4b03458f7a90")
 	)
 	(segment
@@ -38875,7 +38875,7 @@
 		(end 6.54 58.955)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "82c16efb-ab62-4d28-800f-da2f947ca33f")
 	)
 	(segment
@@ -38883,7 +38883,7 @@
 		(end 16.615 72.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "84ca401f-7216-45bc-a323-ae8aee4ecb91")
 	)
 	(segment
@@ -38891,7 +38891,7 @@
 		(end 1.18 54.845)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "913e303e-3940-42af-a7ca-35ad195280c0")
 	)
 	(segment
@@ -38899,7 +38899,7 @@
 		(end 1.18 54.8)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "9843aa29-2e68-42fe-bd63-9d2c8a33e35f")
 	)
 	(segment
@@ -38907,7 +38907,7 @@
 		(end 2.11 56.085)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "9b79259c-8cbc-4b22-a1e2-65f0eaf0dc3a")
 	)
 	(segment
@@ -38915,7 +38915,7 @@
 		(end 2.11 56.24)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "9c66ac8c-2f59-4e38-9a79-ff31ddc5e7b4")
 	)
 	(segment
@@ -38923,7 +38923,7 @@
 		(end 6.695 57.095)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "a0c9c20a-6a13-4e7e-9911-f745f30f5cb2")
 	)
 	(segment
@@ -38931,7 +38931,7 @@
 		(end 21.11 75.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "a66f2a53-3a68-4cc4-92f6-cc11e89b1c95")
 	)
 	(segment
@@ -38939,7 +38939,7 @@
 		(end 7.315 56.01)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "ad69f38b-0343-4771-9cd0-8be69a648746")
 	)
 	(segment
@@ -38947,7 +38947,7 @@
 		(end 1.955 55.62)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "c1e720d9-e8f9-447b-b770-4bb34b1e9226")
 	)
 	(segment
@@ -38955,7 +38955,7 @@
 		(end 5.675 57.48)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "d2242796-6055-479e-8e57-189f1f6d1def")
 	)
 	(segment
@@ -38963,7 +38963,7 @@
 		(end 1.18 54.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "d22ae337-c70d-4c00-847d-e9418a3be0b1")
 	)
 	(segment
@@ -38971,7 +38971,7 @@
 		(end 8.71 62.675)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "d36c6b15-cd56-4198-8eac-d42e5e09632f")
 	)
 	(segment
@@ -38979,7 +38979,7 @@
 		(end 49.7 72.25)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "dba900c7-b5f5-43ac-abce-803f1081efd8")
 	)
 	(segment
@@ -38987,7 +38987,7 @@
 		(end 3.815 56.705)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "ddb584af-e92d-4fff-b997-7d35f584885f")
 	)
 	(segment
@@ -38995,7 +38995,7 @@
 		(end 2.575 56.705)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "e3cd94c6-2438-4b7b-864e-55f38d7c7469")
 	)
 	(segment
@@ -39003,7 +39003,7 @@
 		(end 49.63 72.285)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "e93cd679-f7f9-4bc7-ba27-e3374a47ba94")
 	)
 	(segment
@@ -39011,7 +39011,7 @@
 		(end 5.83 57.095)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "eb1b318e-2a54-428e-a9e2-98d94c7e4828")
 	)
 	(segment
@@ -39019,7 +39019,7 @@
 		(end 6.54 57.25)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "ec068cb4-fe40-4092-baea-3472c363dfd3")
 	)
 	(segment
@@ -39027,7 +39027,7 @@
 		(end 20.955 75.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "f3971ab4-6e1f-4ae5-b75e-da17d50d5a80")
 	)
 	(segment
@@ -39035,7 +39035,7 @@
 		(end 15.685 71.045)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "f6c32c87-ee88-4192-b17e-ca92dcee63f6")
 	)
 	(via
@@ -39043,7 +39043,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "0d7afd89-43ac-46b9-98b3-3cb54c7a89ad")
 	)
 	(via
@@ -39051,7 +39051,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "1d86d434-24a5-4406-9cb8-eaa7f10e9bbf")
 	)
 	(segment
@@ -39059,7 +39059,7 @@
 		(end 44.205 75.85)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_BTN")
+		(net "/Controller/PTT_BTN")
 		(uuid "4663c930-107f-46de-b2f7-6f052844e84e")
 	)
 	(segment
@@ -39211,7 +39211,7 @@
 		(end 27.41 79.215)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "137a7289-e182-4a5a-97bc-f3cbd20cca55")
 	)
 	(segment
@@ -39219,7 +39219,7 @@
 		(end 27.41 79.695)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "20d75b66-f95e-41a2-932e-f8cb1a541441")
 	)
 	(segment
@@ -39227,7 +39227,7 @@
 		(end 28.05 81.455)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "224b1de5-5354-475c-ab7a-3e2584badb00")
 	)
 	(segment
@@ -39235,7 +39235,7 @@
 		(end 28.05 81.6)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "25789e3b-b38f-481b-96e2-5745e5b34261")
 	)
 	(segment
@@ -39243,7 +39243,7 @@
 		(end 28.075 81.6)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "812df582-f55a-4375-ab39-5d311b3d6725")
 	)
 	(segment
@@ -39251,7 +39251,7 @@
 		(end 28.85 77.775)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "a7dd7df8-5560-4e47-8e6f-f319c5f4d56b")
 	)
 	(segment
@@ -39259,7 +39259,7 @@
 		(end 28.05 80.335)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "c6bf2fd8-5809-4a4e-b748-bde20883ddf9")
 	)
 	(segment
@@ -39267,7 +39267,7 @@
 		(end 29 77.775)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/BIAS")
+		(net "/Audio/BIAS")
 		(uuid "fb39073d-150d-4b34-8e76-e1e18d4177fa")
 	)
 	(segment
@@ -39275,7 +39275,7 @@
 		(end 26.5 81.775)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "0bd4242a-d40e-4d25-b8ae-063601c98c2a")
 	)
 	(segment
@@ -39283,7 +39283,7 @@
 		(end 26.5 81.935)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "0e9c9e1e-1667-4776-b5be-87eeb3d8967b")
 	)
 	(segment
@@ -39291,7 +39291,7 @@
 		(end 25.22 84.815)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "1b7bc31c-f6a5-42fa-a6a6-fd278b2bb809")
 	)
 	(segment
@@ -39299,7 +39299,7 @@
 		(end 26.2 86.24)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "2b2776c4-08b3-482d-b99f-ba28441fa7dc")
 	)
 	(segment
@@ -39307,7 +39307,7 @@
 		(end 26.02 84.815)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "2b74c7b8-1efb-4675-9c4f-daf28c2e3d9a")
 	)
 	(segment
@@ -39315,7 +39315,7 @@
 		(end 27.32 84.16)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "2c469738-fb5f-4b6d-93f4-6f94a251a0e7")
 	)
 	(segment
@@ -39323,7 +39323,7 @@
 		(end 26.2 87)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "4b56a021-4b9d-47d3-95a7-7253f129a36d")
 	)
 	(segment
@@ -39331,7 +39331,7 @@
 		(end 29.275 84)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "96f2c404-9404-4f69-9270-6eff08e6ec1b")
 	)
 	(segment
@@ -39339,7 +39339,7 @@
 		(end 24.9 84.335)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "9bad8d9a-0008-4a48-af22-57ece196a6cb")
 	)
 	(segment
@@ -39347,7 +39347,7 @@
 		(end 24.9 83.535)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "b80ce5bf-7077-4952-b657-8aad394cf10e")
 	)
 	(segment
@@ -39355,7 +39355,7 @@
 		(end 25.06 84.655)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "b9fc054c-a0ca-4608-8771-0c73d8351b49")
 	)
 	(segment
@@ -39363,7 +39363,7 @@
 		(end 25.06 84.495)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "d9b307cc-9a54-4d6b-834c-b1a1d6255308")
 	)
 	(segment
@@ -39371,7 +39371,7 @@
 		(end 27.14 84.015)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "e447f5ca-c81b-40db-8ec7-a56efcd012cf")
 	)
 	(segment
@@ -39379,7 +39379,7 @@
 		(end 26.2 86.88)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "e6b8c058-ae7a-4789-8dbc-f332ca054100")
 	)
 	(segment
@@ -39387,7 +39387,7 @@
 		(end 26.82 84.015)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "e82b34f6-b330-416c-aefb-0bf4d8b5e127")
 	)
 	(segment
@@ -39395,7 +39395,7 @@
 		(end 27.32 85.12)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "ee6f80f3-b3cf-4c9d-be1f-a909dcee5d9f")
 	)
 	(segment
@@ -39403,7 +39403,7 @@
 		(end 29.085 84)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/ECM")
+		(net "/Audio/ECM")
 		(uuid "fdeb69b8-8ab5-4b0d-957c-6ad08f118662")
 	)
 	(segment
@@ -39811,7 +39811,7 @@
 		(end 20.9375 16.86)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "00789a63-fd12-4728-b967-ffbe20609313")
 	)
 	(segment
@@ -39819,7 +39819,7 @@
 		(end 21.8975 17.98)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "2fb7d5fc-dd54-4902-9859-6199a6bff911")
 	)
 	(segment
@@ -39827,7 +39827,7 @@
 		(end 21.8975 17.82)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "5b27e5fb-8207-448b-a6d2-e25a728f92d1")
 	)
 	(via
@@ -39835,7 +39835,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "69d1ddde-5962-447a-a4bc-5314e0d285b9")
 	)
 	(segment
@@ -39843,7 +39843,7 @@
 		(end 20.9375 17.34)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "82a57f49-9ac0-4a5a-af59-f17e8a678ba3")
 	)
 	(segment
@@ -39851,7 +39851,7 @@
 		(end 20.9375 17.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/HL")
+		(net "/Radio/HL")
 		(uuid "a8a69523-4784-4d5e-a6e3-4970eb7c0593")
 	)
 	(segment
@@ -40163,7 +40163,7 @@
 		(end 5.37 35.85)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UART_IN")
+		(net "/Radio/UART_IN")
 		(uuid "12a79f2c-9e00-4857-9516-fb7b694bbce7")
 	)
 	(segment
@@ -40171,7 +40171,7 @@
 		(end 3.29 35.85)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UART_IN")
+		(net "/Radio/UART_IN")
 		(uuid "c9c3c8e2-3b60-448f-960a-d9465cafd41f")
 	)
 	(via
@@ -40179,7 +40179,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UART_IN")
+		(net "/Radio/UART_IN")
 		(uuid "f5ce68c8-ced2-4783-9aaf-582a751f9db9")
 	)
 	(segment
@@ -40187,7 +40187,7 @@
 		(end 4.575 35.85)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UART_IN")
+		(net "/Radio/UART_IN")
 		(uuid "56764926-976f-4900-b3ef-85c9f0c1c5d1")
 	)
 	(segment
@@ -40195,7 +40195,7 @@
 		(end 4.73 35.85)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UART_IN")
+		(net "/Radio/UART_IN")
 		(uuid "da3361b4-7980-4a7e-987a-0f32a5a59d24")
 	)
 	(segment
@@ -40203,7 +40203,7 @@
 		(end 5.53 40.3)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UART_OUT")
+		(net "/Radio/UART_OUT")
 		(uuid "dda27227-7173-439c-a99e-0e8baf33e3b1")
 	)
 	(segment
@@ -40211,7 +40211,7 @@
 		(end 3.29 40.3)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/UART_OUT")
+		(net "/Radio/UART_OUT")
 		(uuid "f861c300-29ab-4e35-bf15-3f8fd10d5a97")
 	)
 	(via
@@ -40219,7 +40219,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/UART_OUT")
+		(net "/Radio/UART_OUT")
 		(uuid "f199a516-6717-4f92-9ecd-136e63527b2b")
 	)
 	(segment
@@ -40227,7 +40227,7 @@
 		(end 6.225 40.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UART_OUT")
+		(net "/Radio/UART_OUT")
 		(uuid "de994664-476f-4273-b68f-0d423f231d85")
 	)
 	(segment
@@ -40235,7 +40235,7 @@
 		(end 6.17 40.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/UART_OUT")
+		(net "/Radio/UART_OUT")
 		(uuid "f6fe7967-37ff-4f9d-9fbc-6b274cc0cc07")
 	)
 	(segment
@@ -40243,7 +40243,7 @@
 		(end 36.55 70.325)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D_P")
+		(net "/Controller/D_P")
 		(uuid "06d9f5d6-1145-4b7c-935a-89936333b818")
 	)
 	(segment
@@ -40251,7 +40251,7 @@
 		(end 37 71.375)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D_P")
+		(net "/Controller/D_P")
 		(uuid "915f7051-42c2-41d5-ba40-a98f9e75cda9")
 	)
 	(segment
@@ -40259,7 +40259,7 @@
 		(end 36.55 70.925)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D_P")
+		(net "/Controller/D_P")
 		(uuid "efe7cd45-1b70-425f-92d9-bef10ef58860")
 	)
 	(segment
@@ -40467,7 +40467,7 @@
 		(end 30.69 101.825)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "0399d29f-0a8b-4f42-81ad-fc12bf40efcd")
 	)
 	(segment
@@ -40475,7 +40475,7 @@
 		(end 30.37 101.985)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "07c2cb26-1256-4cfa-865e-3c61ee626071")
 	)
 	(segment
@@ -40483,7 +40483,7 @@
 		(end 32.93 101.825)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "278a63c6-bc9c-4ff5-a60d-f11d22da94a0")
 	)
 	(segment
@@ -40491,7 +40491,7 @@
 		(end 29.25 103.72)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "3b05561e-bbe6-47a9-b658-06a10d6fdfc6")
 	)
 	(segment
@@ -40499,7 +40499,7 @@
 		(end 30.53 101.985)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "982c70ec-e251-4d0d-adac-c12d170fb87b")
 	)
 	(segment
@@ -40507,7 +40507,7 @@
 		(end 29.25 103.585)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "9a2e5213-697b-4ff4-88c4-ab617b02f83f")
 	)
 	(segment
@@ -40515,7 +40515,7 @@
 		(end 29.25 103.105)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CC2")
+		(net "/Supply/CC2")
 		(uuid "f35c3b1f-560e-4a47-87e3-034105422fce")
 	)
 	(segment
@@ -40523,7 +40523,7 @@
 		(end 46.72 70.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "18de0815-106a-4e03-8aa6-f92a80412edd")
 	)
 	(segment
@@ -40531,7 +40531,7 @@
 		(end 47.2 71.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "617ee1f9-7ceb-455d-a5c8-354d5950879c")
 	)
 	(segment
@@ -40539,7 +40539,7 @@
 		(end 47.2 72.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "6743caec-c110-4303-b664-8943fc99ef1e")
 	)
 	(segment
@@ -40547,7 +40547,7 @@
 		(end 45.625 53.2)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "7ebc1df5-b31d-414d-ba88-1652177c202e")
 	)
 	(segment
@@ -40555,7 +40555,7 @@
 		(end 43.225 50.8)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "9302a2b6-fa7f-4bb9-b8e9-277b195af04c")
 	)
 	(segment
@@ -40563,7 +40563,7 @@
 		(end 45.6 53.7)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "9aeb88ac-b71c-42c1-bdbc-434a99a02c46")
 	)
 	(segment
@@ -40571,7 +40571,7 @@
 		(end 45.625 53.52)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "a93b2785-6c75-4b6a-a858-ebf1565ba843")
 	)
 	(segment
@@ -40579,7 +40579,7 @@
 		(end 45.6 53.7)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "baa6e5b8-393a-492e-a8f1-9b83a714a9f4")
 	)
 	(via
@@ -40587,7 +40587,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "1e885d4a-5c0a-43eb-af30-61e7bc43f7fb")
 	)
 	(via
@@ -40595,7 +40595,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "5cfc60ee-a32b-4e06-b070-2324c68e048d")
 	)
 	(via
@@ -40603,7 +40603,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "a6fe4e89-3e81-41b3-b478-af4034923cd1")
 	)
 	(segment
@@ -40611,7 +40611,7 @@
 		(end 43.225 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "063b8d96-b11b-45cf-9c24-c9f79235905f")
 	)
 	(segment
@@ -40619,7 +40619,7 @@
 		(end 46.72 58.98)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "435f18d0-2252-43bc-beb2-046badd7c182")
 	)
 	(segment
@@ -40627,7 +40627,7 @@
 		(end 43.225 44.56)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "6f118bc8-450a-421b-ac80-80c5bddd5edc")
 	)
 	(segment
@@ -40635,7 +40635,7 @@
 		(end 40.985 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "8731756e-bf2e-4129-a9b3-f0f6e663e050")
 	)
 	(segment
@@ -40643,7 +40643,7 @@
 		(end 43.065 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "929090fa-fad2-4be8-95d1-529878762da7")
 	)
 	(segment
@@ -40651,7 +40651,7 @@
 		(end 40.825 44.4)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "92bba64c-1d26-461d-857e-5b256e5dee0c")
 	)
 	(segment
@@ -40659,7 +40659,7 @@
 		(end 47.2 58.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "dd67128a-f63f-44a7-8d28-713271eb2b9c")
 	)
 	(segment
@@ -40667,7 +40667,7 @@
 		(end 47.2 55.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/DOWN")
+		(net "/Controller/DOWN")
 		(uuid "e46fe6df-ddd4-47fd-8aa5-8cc9ea46194a")
 	)
 	(segment
@@ -40675,7 +40675,7 @@
 		(end 37.44 64.42)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "02a492aa-cc9d-4601-b2fd-f688c74d474e")
 	)
 	(segment
@@ -40683,7 +40683,7 @@
 		(end 17.92 53.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "058b15d1-829e-4ab3-9bc0-41942e966338")
 	)
 	(segment
@@ -40691,7 +40691,7 @@
 		(end 17.76 53.7)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "0779821b-2aad-49db-90df-333cc9e37995")
 	)
 	(segment
@@ -40699,7 +40699,7 @@
 		(end 21.12 51.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "111c627d-fdb8-4276-bdf1-811d73d2a65e")
 	)
 	(segment
@@ -40707,7 +40707,7 @@
 		(end 45.92 72.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "126f58d5-d378-4974-b164-74b8f2ec4231")
 	)
 	(segment
@@ -40715,7 +40715,7 @@
 		(end 17.525 51.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "14a69f84-65c9-48e3-984f-5c5e28e76086")
 	)
 	(segment
@@ -40723,7 +40723,7 @@
 		(end 19.84 52.58)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "163937f0-2b88-41cb-bf01-5ac174749072")
 	)
 	(segment
@@ -40731,7 +40731,7 @@
 		(end 16.725 43.3)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "1cbe7740-951d-4b53-bac7-17173add3e21")
 	)
 	(segment
@@ -40739,7 +40739,7 @@
 		(end 29.92 56.9)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "22742368-e7e8-4110-9427-6862e94ce71f")
 	)
 	(segment
@@ -40747,7 +40747,7 @@
 		(end 20.96 51.46)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "3daa7d23-b519-4422-bc2a-1f056bd8a547")
 	)
 	(segment
@@ -40755,7 +40755,7 @@
 		(end 24.8 51.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "3ed35903-543a-443f-a94b-63aa174d8dbf")
 	)
 	(segment
@@ -40763,7 +40763,7 @@
 		(end 17.045 48.58)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "40c71cb1-ec3f-4c93-90ca-2b19a6231587")
 	)
 	(segment
@@ -40771,7 +40771,7 @@
 		(end 19.04 53.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "4b8cf9f4-1966-475e-a5f4-413493196e1a")
 	)
 	(segment
@@ -40779,7 +40779,7 @@
 		(end 17.6 53.7)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "4e0f423d-0824-4df9-bc13-461f1f6a7368")
 	)
 	(segment
@@ -40787,7 +40787,7 @@
 		(end 19.84 52.74)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "529a0448-b46d-4d47-a8c3-cc1f88cdeef4")
 	)
 	(segment
@@ -40795,7 +40795,7 @@
 		(end 21.44 51.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "7ff6dee0-d861-4149-8fc8-0f5a7f6f7b62")
 	)
 	(segment
@@ -40803,7 +40803,7 @@
 		(end 25.76 52.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "8426269e-6751-4505-9586-0045e13ecf01")
 	)
 	(segment
@@ -40811,7 +40811,7 @@
 		(end 17.205 48.74)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "8d65113b-defc-46ae-9b5d-edfcae008517")
 	)
 	(segment
@@ -40819,7 +40819,7 @@
 		(end 17.205 51.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "91a8eda4-65a5-4cbb-8c58-fa5d0064a831")
 	)
 	(segment
@@ -40827,7 +40827,7 @@
 		(end 41.28 70.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "92d9c0b3-01d7-46fe-811e-386125dcc8ed")
 	)
 	(segment
@@ -40835,7 +40835,7 @@
 		(end 44 70.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "a7fd4cce-f89d-44b6-86e5-1c153a2dfd33")
 	)
 	(segment
@@ -40843,7 +40843,7 @@
 		(end 29.92 54.5)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "aad4b706-8021-4a27-b9a3-f3387c1e1825")
 	)
 	(segment
@@ -40851,7 +40851,7 @@
 		(end 40 69.38)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "acdb8633-55ac-470e-a152-02ac0800d123")
 	)
 	(segment
@@ -40859,7 +40859,7 @@
 		(end 17.6 53.7)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "ad8d68b7-2819-4bbf-beee-b35a37907422")
 	)
 	(segment
@@ -40867,7 +40867,7 @@
 		(end 45.92 71.94)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "b2c47395-815d-42dd-847e-0fb6049fdca7")
 	)
 	(segment
@@ -40875,7 +40875,7 @@
 		(end 29.76 54.34)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "ba775e72-3652-4b04-a441-53f70e93bf2a")
 	)
 	(segment
@@ -40883,7 +40883,7 @@
 		(end 45.12 71.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "cb1d5dfc-8d20-4dbc-88e5-dc3546f01add")
 	)
 	(segment
@@ -40891,7 +40891,7 @@
 		(end 44.48 71.14)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "d039eb51-a91e-46f6-84b5-870e06f3b071")
 	)
 	(segment
@@ -40899,7 +40899,7 @@
 		(end 17.045 43.62)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "d0d10f03-8b15-4a12-a969-6948ead344c6")
 	)
 	(segment
@@ -40907,7 +40907,7 @@
 		(end 17.525 53.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "ea3ef9b6-7037-4326-a073-dace5a36da9c")
 	)
 	(via
@@ -40915,7 +40915,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "b23c1983-69cb-4e42-8045-00ac33743de8")
 	)
 	(via
@@ -40923,7 +40923,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "b52faac0-073f-48c1-a312-1d5e992ac69b")
 	)
 	(via
@@ -40931,7 +40931,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "b7f03987-ab51-4ed4-8efd-588fa5dabab8")
 	)
 	(via
@@ -40939,7 +40939,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "c0f014c2-9518-4a77-ad5d-71d5ba432f56")
 	)
 	(via
@@ -40947,7 +40947,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "eefeae04-f5e9-4cae-aada-3b971909d8b7")
 	)
 	(segment
@@ -40955,7 +40955,7 @@
 		(end 16.725 42.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "2cbbc520-cdaf-4cc4-bdf8-2519406d4c14")
 	)
 	(segment
@@ -40963,7 +40963,7 @@
 		(end 16.725 42.66)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "3849c7eb-ed1e-4b7d-8ab1-1b0cce74117d")
 	)
 	(segment
@@ -40971,7 +40971,7 @@
 		(end 29.76 52.1)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "7b055f74-ec85-4983-bac0-bb230161307d")
 	)
 	(segment
@@ -40979,7 +40979,7 @@
 		(end 14.325 42.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "8bbb6f62-c03b-4e58-ba38-4549dc29ec4b")
 	)
 	(segment
@@ -40987,7 +40987,7 @@
 		(end 16.565 42.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "95f66ada-9f33-4e5b-bcfa-d336cd5b57b1")
 	)
 	(segment
@@ -40995,7 +40995,7 @@
 		(end 14.485 42.5)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "bbcb1e0f-6a23-4552-85d0-2965cf0725fc")
 	)
 	(segment
@@ -41003,7 +41003,7 @@
 		(end 37.44 66.82)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/MENU")
+		(net "/Controller/MENU")
 		(uuid "e16d78e4-e040-4ab2-9b7d-c833bb5661a0")
 	)
 	(segment
@@ -44035,7 +44035,7 @@
 		(end 42.11 87.955)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "24b5ca7c-ecc3-4146-8dd8-32598ae96218")
 	)
 	(segment
@@ -44043,7 +44043,7 @@
 		(end 42.73 87.335)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "355d373a-00ee-4e66-ac51-fa8b6458171f")
 	)
 	(segment
@@ -44051,7 +44051,7 @@
 		(end 42.885 76.33)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "835630c4-3e7c-40e6-8fe5-37a44c09fad0")
 	)
 	(segment
@@ -44059,7 +44059,7 @@
 		(end 42.11 89.66)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "98f8ad52-cb6d-4d8f-8f02-d3694e5fd1c5")
 	)
 	(segment
@@ -44067,7 +44067,7 @@
 		(end 45.675 73.54)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "caa73f02-378e-4268-94de-a237dc7e3f49")
 	)
 	(segment
@@ -44075,7 +44075,7 @@
 		(end 42.73 85.165)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "dd9517df-45f7-451d-92f5-4080504c24b9")
 	)
 	(segment
@@ -44083,7 +44083,7 @@
 		(end 42.885 85.01)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "efbdadf0-28a1-46ba-9631-3290669b0dcb")
 	)
 	(via
@@ -44091,7 +44091,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "5d5ecd21-c959-4339-97a0-a6ba20dc43ed")
 	)
 	(segment
@@ -44099,7 +44099,7 @@
 		(end 29.555 10.92)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "03bc5224-2a80-42c7-8feb-704c484f5847")
 	)
 	(segment
@@ -44107,7 +44107,7 @@
 		(end 43.97 44.71)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "0b467cf1-623e-4e3e-a6c5-7e43a0e7be12")
 	)
 	(segment
@@ -44115,7 +44115,7 @@
 		(end 41.645 18.67)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "0bc54c99-b060-4966-a701-11c2209f248e")
 	)
 	(segment
@@ -44123,7 +44123,7 @@
 		(end 30.02 11.075)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "24549e78-043c-4f2a-b40c-96be9858fedf")
 	)
 	(segment
@@ -44131,7 +44131,7 @@
 		(end 41.18 18.205)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "3ff57a02-3774-483c-b4ef-6ec4d9572d1d")
 	)
 	(segment
@@ -44139,7 +44139,7 @@
 		(end 44.745 45.64)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "40be988b-d29c-4223-a7f3-578cc76e84ad")
 	)
 	(segment
@@ -44147,7 +44147,7 @@
 		(end 27.695 10.92)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "460b592a-bd43-4640-80b9-ccd2632309cf")
 	)
 	(segment
@@ -44155,7 +44155,7 @@
 		(end 44.125 45.02)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "56a1e698-ad1e-460a-b4de-168d30431a49")
 	)
 	(segment
@@ -44163,7 +44163,7 @@
 		(end 36.995 18.05)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "6e049a5b-f1d7-406d-811f-f0788d31ef3a")
 	)
 	(segment
@@ -44171,7 +44171,7 @@
 		(end 41.025 18.205)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "77d2c6c0-4298-4bf4-a43c-4bcc41f03050")
 	)
 	(segment
@@ -44179,7 +44179,7 @@
 		(end 44.125 44.865)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "90504200-2329-48a4-a622-05ed911f33e9")
 	)
 	(segment
@@ -44187,7 +44187,7 @@
 		(end 29.71 11.075)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "979426c5-5975-4515-a2c7-13b31351eaa4")
 	)
 	(segment
@@ -44195,7 +44195,7 @@
 		(end 40.87 18.05)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "b8cdf6f1-44db-4812-870d-76ead758bc45")
 	)
 	(segment
@@ -44203,7 +44203,7 @@
 		(end 45.055 56.8)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "badbf9ef-9b7a-449e-b124-bbda4ea848e2")
 	)
 	(segment
@@ -44211,7 +44211,7 @@
 		(end 43.97 25.645)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "c0594ad9-e1ca-4a68-a0ff-c478eb8534ce")
 	)
 	(segment
@@ -44219,7 +44219,7 @@
 		(end 23.82 7.045)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "c4a41ad4-16c4-45c8-be17-d0b11de94363")
 	)
 	(segment
@@ -44227,7 +44227,7 @@
 		(end 45.055 58.04)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "df93967a-8b14-4a33-8b54-020b406a2388")
 	)
 	(segment
@@ -44235,7 +44235,7 @@
 		(end 44.745 56.49)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "e8cce976-85a9-4d46-afc0-a46852c37f64")
 	)
 	(segment
@@ -44243,7 +44243,7 @@
 		(end 23.775 7)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "f5d492d2-62e1-4f8c-9497-166b1b9ad8d3")
 	)
 	(segment
@@ -44251,7 +44251,7 @@
 		(end 45.675 58.66)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "faf3a1b8-2082-4903-8c74-ea17ab10135d")
 	)
 	(segment
@@ -44259,7 +44259,7 @@
 		(end 41.645 23.32)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/RX_LED")
+		(net "/Controller/RX_LED")
 		(uuid "fcea26c7-1027-4919-96d3-1728897a42bf")
 	)
 	(segment
@@ -44267,7 +44267,7 @@
 		(end 39.511 19.704)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "0b0854e3-8c35-4408-b924-dd7917b913b4")
 	)
 	(segment
@@ -44275,7 +44275,7 @@
 		(end 47.239 25.752)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "23371ddd-2556-499b-ab06-1b4195568290")
 	)
 	(segment
@@ -44283,7 +44283,7 @@
 		(end 43.431 89.816)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "26ccb8f8-378d-4f90-8182-663106539185")
 	)
 	(segment
@@ -44291,7 +44291,7 @@
 		(end 39.399 19.592)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "2bdcf5e0-b356-482d-b61b-dd1c84f57958")
 	)
 	(segment
@@ -44299,7 +44299,7 @@
 		(end 39.511 19.816)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "328e6a69-c799-4ffe-846b-982727e92cc1")
 	)
 	(segment
@@ -44307,7 +44307,7 @@
 		(end 38.503 18.136)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "3fa8d309-0890-45b0-8748-dba30198a4cc")
 	)
 	(segment
@@ -44315,7 +44315,7 @@
 		(end 43.207 21.72)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "50b0db18-078b-4c30-954c-d6a677caa980")
 	)
 	(segment
@@ -44323,7 +44323,7 @@
 		(end 27.639 13.544)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "5d7a2d6f-c5e7-4ce0-8849-ff2db33eef88")
 	)
 	(segment
@@ -44331,7 +44331,7 @@
 		(end 39.399 19.032)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "5ef35fba-57ec-4e8e-aa66-c1a7d9b8f080")
 	)
 	(segment
@@ -44339,7 +44339,7 @@
 		(end 38.279 18.136)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "61dce4c7-9693-4dce-93ff-f3161841bfdf")
 	)
 	(segment
@@ -44347,7 +44347,7 @@
 		(end 47.239 48.6)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "69b46270-2491-4acf-8883-84e23ab30d06")
 	)
 	(segment
@@ -44355,7 +44355,7 @@
 		(end 41.415 21.72)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "798de601-b742-4598-b3b5-95c9c1c03d71")
 	)
 	(segment
@@ -44363,7 +44363,7 @@
 		(end 44.551 90.936)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "8da29aaf-9dd7-4f2d-9f34-6acf5c5c530d")
 	)
 	(segment
@@ -44371,7 +44371,7 @@
 		(end 44.439 90.824)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "a274ea9a-8d04-4de6-90f7-088203d1f41d")
 	)
 	(segment
@@ -44379,7 +44379,7 @@
 		(end 44.103 90.824)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "b650fe4e-ea59-44ad-83ca-3269257b36d0")
 	)
 	(segment
@@ -44387,7 +44387,7 @@
 		(end 34.919 18.024)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "c04331d4-4e3e-4fcd-8a6c-b0fa052b9fac")
 	)
 	(segment
@@ -44395,7 +44395,7 @@
 		(end 47.687 49.048)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "c1aef6d7-1777-4d0d-8dff-2c70cf26e939")
 	)
 	(segment
@@ -44403,7 +44403,7 @@
 		(end 30.439 13.544)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "c2953bf3-b1e3-4004-b7d0-930fbb31e011")
 	)
 	(segment
@@ -44411,7 +44411,7 @@
 		(end 38.167 18.024)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "e031c366-bb3a-47f2-96fa-7f9bf2c983fd")
 	)
 	(segment
@@ -44419,7 +44419,7 @@
 		(end 43.431 90.152)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "e6b73628-55d5-48f3-bdfd-81d00f86fa97")
 	)
 	(segment
@@ -44427,7 +44427,7 @@
 		(end 46.231 90.936)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "f49ed4c2-b845-471e-92e5-d08dafb0e915")
 	)
 	(segment
@@ -44435,7 +44435,7 @@
 		(end 27.079 12.984)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "fefbf0d7-286b-491c-9481-782ef5aa28bf")
 	)
 	(via
@@ -44443,7 +44443,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "0d161466-fcbe-493c-aac3-7d91579e47f1")
 	)
 	(via
@@ -44451,7 +44451,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "2db09962-efc0-4fd0-85cb-a9adabb9f0f1")
 	)
 	(via
@@ -44459,7 +44459,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "d883a22d-2aed-4769-b09c-2d083d8123a6")
 	)
 	(segment
@@ -44467,7 +44467,7 @@
 		(end 23.831 10.856)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "00903eed-6c42-451d-9d6f-d3da71cda464")
 	)
 	(segment
@@ -44475,7 +44475,7 @@
 		(end 26.631 12.76)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "114d7fb6-7670-41c5-a873-4a4a3c9f5947")
 	)
 	(segment
@@ -44483,7 +44483,7 @@
 		(end 48.807 50.392)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "2c46659e-6466-4628-807f-fe552fcde8ea")
 	)
 	(segment
@@ -44491,7 +44491,7 @@
 		(end 48.807 70.552)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "380944fc-bed3-4b89-8c56-1402b5974c42")
 	)
 	(segment
@@ -44499,7 +44499,7 @@
 		(end 23.775 10.8)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "38e2de63-c484-449e-a4d7-4d61c7d69045")
 	)
 	(segment
@@ -44507,7 +44507,7 @@
 		(end 48.359 88.808)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "3dd3a720-c9fc-44af-bb0b-cdcd296df416")
 	)
 	(segment
@@ -44515,7 +44515,7 @@
 		(end 48.359 71)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "565ab4a0-eb32-4b22-b7b2-67467ff9acd7")
 	)
 	(segment
@@ -44523,7 +44523,7 @@
 		(end 25.735 12.76)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "5735dcd6-5061-4aa2-b219-8890e8af413a")
 	)
 	(segment
@@ -44531,7 +44531,7 @@
 		(end 26.855 12.984)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "937f744e-b4c1-466c-a91e-9fe10547ee82")
 	)
 	(segment
@@ -44539,7 +44539,7 @@
 		(end 47.687 49.272)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/LOW_LED")
+		(net "/Controller/LOW_LED")
 		(uuid "cfad10f0-eb92-4f7e-a5fe-1eaf82f80efb")
 	)
 	(segment
@@ -45147,7 +45147,7 @@
 		(end 43.72 86.735)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "313a8875-3469-4c62-8aa5-6a4a30f9c3e1")
 	)
 	(segment
@@ -45155,7 +45155,7 @@
 		(end 50.28 88.655)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "4d78b7f4-0641-4dd3-ba39-44012cad8fa5")
 	)
 	(segment
@@ -45163,7 +45163,7 @@
 		(end 45 88.015)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "5ea361bd-53ea-4f04-ab74-77ec2f0f2ae0")
 	)
 	(segment
@@ -45171,7 +45171,7 @@
 		(end 49.8 88.655)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "b5bed0b9-fc15-4670-8ad3-9d3abee88c69")
 	)
 	(segment
@@ -45179,7 +45179,7 @@
 		(end 50.92 89.615)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "bac652f0-8707-425a-84b6-fe18ef992814")
 	)
 	(segment
@@ -45187,7 +45187,7 @@
 		(end 50.92 89.295)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "bef5826b-e42e-446d-af49-266454b27bc2")
 	)
 	(segment
@@ -45195,7 +45195,7 @@
 		(end 49.16 88.015)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "f15fe37d-8acf-4cbb-872b-5d92b4ce24ae")
 	)
 	(via
@@ -45203,7 +45203,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "6804b43b-5cb0-48ab-b39d-ec7497cd7088")
 	)
 	(segment
@@ -45211,7 +45211,7 @@
 		(end 35.88 82.895)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "09b4b1a1-18aa-4fbf-a8b2-dad80171a0de")
 	)
 	(segment
@@ -45219,7 +45219,7 @@
 		(end 33 80.175)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "0f6479e4-48aa-48db-95bf-40ca13c87859")
 	)
 	(segment
@@ -45227,7 +45227,7 @@
 		(end 33.38 82.575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "15956bb0-76f5-46ad-bf9b-89614c953193")
 	)
 	(segment
@@ -45235,7 +45235,7 @@
 		(end 39.72 82.895)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "168b7f38-f9b7-4e84-b76a-c462e6b30166")
 	)
 	(segment
@@ -45243,7 +45243,7 @@
 		(end 33.86 81.615)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "188c4b2a-4f99-4bd7-86b7-a5b7cceeba13")
 	)
 	(segment
@@ -45251,7 +45251,7 @@
 		(end 30.4 81.935)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "1de6af58-d643-4a47-8dd7-4c12056e8a88")
 	)
 	(segment
@@ -45259,7 +45259,7 @@
 		(end 30.66 81.775)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "33e56258-08dd-4466-935f-be3a70d57d34")
 	)
 	(segment
@@ -45267,7 +45267,7 @@
 		(end 28.64 82.255)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "4ee8dbbd-f5c1-4f8b-b78b-ef54109d8230")
 	)
 	(segment
@@ -45275,7 +45275,7 @@
 		(end 30.5 81.825)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "696939e8-7eba-4ec0-9125-f46c66ddf332")
 	)
 	(segment
@@ -45283,7 +45283,7 @@
 		(end 28.16 81.775)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "6baa3560-568f-42e6-aba2-a9fc4f297efa")
 	)
 	(segment
@@ -45291,7 +45291,7 @@
 		(end 33.7 81.455)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "6f7b0459-cebe-41a9-a1bf-7ae224c98dba")
 	)
 	(segment
@@ -45299,7 +45299,7 @@
 		(end 29.28 82.255)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "7d563056-7bf5-459b-8876-8f907630d278")
 	)
 	(segment
@@ -45307,7 +45307,7 @@
 		(end 31.46 82.575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "7f8e28b2-acf0-469d-b2ee-44ab3232b6e1")
 	)
 	(segment
@@ -45315,7 +45315,7 @@
 		(end 43.56 86.735)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "ac771fa8-8891-4a8e-b90e-c69445603bf8")
 	)
 	(segment
@@ -45323,7 +45323,7 @@
 		(end 33.06 80.335)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "b0eb1170-c62c-479b-8689-c5c030192b2a")
 	)
 	(segment
@@ -45331,7 +45331,7 @@
 		(end 33.7 81.295)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "b240dce6-d332-4a40-895f-7322e36a2d9a")
 	)
 	(segment
@@ -45339,7 +45339,7 @@
 		(end 33.06 80.655)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "c259f692-2206-4c95-8fe4-d53e7aa4ad40")
 	)
 	(segment
@@ -45347,7 +45347,7 @@
 		(end 28 81.775)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "de492382-f5d7-480a-b86e-ebcd2e822089")
 	)
 	(segment
@@ -45355,7 +45355,7 @@
 		(end 33.16 80.175)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "e361a003-24ed-44dd-b6f8-a9fd0d305e06")
 	)
 	(segment
@@ -45363,7 +45363,7 @@
 		(end 33.86 82.095)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "e4583d59-a46d-441a-b5dd-d589e12be18c")
 	)
 	(segment
@@ -45371,7 +45371,7 @@
 		(end 29.6 81.935)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/VSENSE")
+		(net "/Controller/VSENSE")
 		(uuid "f8fb3f10-7e4b-4d73-b5f0-6e599f5678d5")
 	)
 	(segment
@@ -45643,7 +45643,7 @@
 		(end 26.27 25.62)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "1300a1d1-5469-4912-9805-7bd83a6226e4")
 	)
 	(segment
@@ -45651,7 +45651,7 @@
 		(end 26.43 12.82)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "28b8eece-2eee-4497-88d1-2a97016e7e2b")
 	)
 	(segment
@@ -45659,7 +45659,7 @@
 		(end 29.47 9.78)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "3ed6e356-ce35-4eb0-a202-f9fb070c1dac")
 	)
 	(segment
@@ -45667,7 +45667,7 @@
 		(end 29.5 9.62)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "c248adf1-808c-4cd9-b743-bc3857027233")
 	)
 	(segment
@@ -45675,7 +45675,7 @@
 		(end 26.43 25.46)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "c4b0f990-a5de-43ad-a8bc-90fd9c15cf0c")
 	)
 	(segment
@@ -45683,7 +45683,7 @@
 		(end 25.15 30.1)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "c82dfd2c-1351-45a5-b65a-427f94a5ce02")
 	)
 	(segment
@@ -45691,7 +45691,7 @@
 		(end 25.15 29.14)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "d0b593e0-55cc-434e-b30d-a648a7f695ef")
 	)
 	(segment
@@ -45699,7 +45699,7 @@
 		(end 26.27 28.02)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/VOL_TOP")
+		(net "/Audio/VOL_TOP")
 		(uuid "d6849b6a-8c42-4ace-bd77-bbd23891d4c4")
 	)
 	(segment
@@ -46611,7 +46611,7 @@
 		(end 41.5025 108.45)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "17b17b77-f437-4c6b-866c-e73b04e2ac30")
 	)
 	(segment
@@ -46619,7 +46619,7 @@
 		(end 22.4625 105.25)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "24856c97-2e17-48a6-bdcd-8404a940e2f9")
 	)
 	(segment
@@ -46627,7 +46627,7 @@
 		(end 40.8625 109.09)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "473d6311-5595-4bcb-8003-f3bc24ed0f95")
 	)
 	(segment
@@ -46635,7 +46635,7 @@
 		(end 16.0625 97.57)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "51c85014-d1a5-4aad-9e7a-a4d31a98f751")
 	)
 	(segment
@@ -46643,7 +46643,7 @@
 		(end 32.2225 107.33)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "6833eb51-f7cb-424f-b6fa-da14fd5e0777")
 	)
 	(segment
@@ -46651,7 +46651,7 @@
 		(end 24.5425 107.33)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "6843f8a2-cc79-4151-b530-3938f3412800")
 	)
 	(segment
@@ -46659,7 +46659,7 @@
 		(end 22.3025 104.93)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "808f3f9e-9835-4121-bef4-8454f3fb41ca")
 	)
 	(segment
@@ -46667,7 +46667,7 @@
 		(end 33.9825 109.09)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "b47d1856-89fa-47eb-8be6-360c0d22f8a9")
 	)
 	(segment
@@ -46675,7 +46675,7 @@
 		(end 22.3025 103.81)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "bf154f95-a662-4c93-9e36-4e03af114ca8")
 	)
 	(segment
@@ -46683,7 +46683,7 @@
 		(end 22.4625 105.09)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "c0193861-17bb-42d7-aff3-b620339cecb8")
 	)
 	(segment
@@ -46691,7 +46691,7 @@
 		(end 42.9425 108.45)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "c34df870-0fae-4c81-aae6-908a9597e8ea")
 	)
 	(via
@@ -46699,7 +46699,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "66db6eac-d3b7-4573-9c8a-89bf664f8e2a")
 	)
 	(segment
@@ -46707,7 +46707,7 @@
 		(end 11.7425 90.21)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "0076154b-ee2c-4be2-8dfd-3138eba7dc80")
 	)
 	(segment
@@ -46715,7 +46715,7 @@
 		(end 13.5025 92.77)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "021b8a1f-62e2-4b3e-aba2-f68a12ccd74a")
 	)
 	(segment
@@ -46723,7 +46723,7 @@
 		(end 13.5025 91.97)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "08f2d12a-562c-4063-9df6-32e1506fab51")
 	)
 	(segment
@@ -46731,7 +46731,7 @@
 		(end 16.0625 95.33)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "527b9703-658a-49e4-9a29-204e22e79e72")
 	)
 	(segment
@@ -46739,7 +46739,7 @@
 		(end 11.7425 89.57)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "77cfc90e-a1fd-4c54-9e23-9d2a67021e0d")
 	)
 	(segment
@@ -46747,7 +46747,7 @@
 		(end 12.0625 89.25)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/CHG")
+		(net "/Supply/CHG")
 		(uuid "95664547-28da-4976-94f3-0cea5fbc843e")
 	)
 	(segment
@@ -46819,7 +46819,7 @@
 		(end 36.45 107.0575)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "18cd9ea5-4338-4972-828e-00451f339f2f")
 	)
 	(segment
@@ -46827,7 +46827,7 @@
 		(end 38.53 108.3375)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "322853da-3664-4205-9500-a5a806aa964b")
 	)
 	(segment
@@ -46835,7 +46835,7 @@
 		(end 38.05 108.3375)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "4948a655-f2ea-4699-8259-3d0e696d42c0")
 	)
 	(segment
@@ -46843,7 +46843,7 @@
 		(end 35.49 106.0975)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "4bd968f3-c6c0-47fa-adae-e08816ccf902")
 	)
 	(segment
@@ -46851,7 +46851,7 @@
 		(end 36.77 107.0575)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "7a0e3847-0722-4ca7-821f-db37f86dd99a")
 	)
 	(via
@@ -46859,7 +46859,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "b7224807-5e43-4488-9a67-48aa9ea4558d")
 	)
 	(segment
@@ -46867,7 +46867,7 @@
 		(end 13.25 89.9375)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "0ad6b8a6-9be0-41a7-837a-2b85eee839cc")
 	)
 	(segment
@@ -46875,7 +46875,7 @@
 		(end 19.17 95.8575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "1fd3d11d-85e4-49c6-bf8c-ad868e71bc7c")
 	)
 	(segment
@@ -46883,7 +46883,7 @@
 		(end 28.45 99.0575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "37f58af0-97ca-4b8b-b493-00aac5e018e7")
 	)
 	(segment
@@ -46891,7 +46891,7 @@
 		(end 18.85 95.6975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "4562a9cd-d25e-4466-a828-473c166c03e1")
 	)
 	(segment
@@ -46899,7 +46899,7 @@
 		(end 13.25 90.4175)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "56296058-4380-4fc9-8a90-9ce07d85614f")
 	)
 	(segment
@@ -46907,7 +46907,7 @@
 		(end 22.37 99.0575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "9b254a09-e3cd-43b0-bc4f-3dee19cc12cd")
 	)
 	(segment
@@ -46915,7 +46915,7 @@
 		(end 16.93 95.6975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "a827e1a5-b475-4dc1-9456-52b63f9106dd")
 	)
 	(segment
@@ -46923,7 +46923,7 @@
 		(end 13.09 90.5775)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "ab8b1cee-1c21-4948-b4ae-4e68b746e9f2")
 	)
 	(segment
@@ -46931,7 +46931,7 @@
 		(end 13.25 91.0575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "ac3c19df-4db9-4cf0-baca-cf604463fa40")
 	)
 	(segment
@@ -46939,7 +46939,7 @@
 		(end 13.89 91.6975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "afd09166-8f73-4428-b5d3-7a41ee2f49aa")
 	)
 	(segment
@@ -46947,7 +46947,7 @@
 		(end 13.25 90.0975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "c7edf37c-7606-42df-a825-6dcdb9744af8")
 	)
 	(segment
@@ -46955,7 +46955,7 @@
 		(end 13.09 90.7375)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "cd85bdf8-c68b-41d8-bc96-aaf9f916a5ec")
 	)
 	(segment
@@ -46963,7 +46963,7 @@
 		(end 13.89 92.6575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "d8822a14-8f3f-428d-9bfc-72d0141a583a")
 	)
 	(segment
@@ -46971,7 +46971,7 @@
 		(end 13.25 90.8975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "dcb5dddf-8898-4500-8e10-ef9a238cb4c7")
 	)
 	(segment
@@ -46979,7 +46979,7 @@
 		(end 19.01 95.8575)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/USB_OK")
+		(net "/Supply/USB_OK")
 		(uuid "fb3e615d-5938-4aca-818a-94186b231ef5")
 	)
 	(segment
@@ -46987,7 +46987,7 @@
 		(end 5.05 67.5725)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "0d2d0bdd-655d-45d7-b7bd-78b98da9d7c6")
 	)
 	(segment
@@ -46995,7 +46995,7 @@
 		(end 3.93 68.6925)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "50b590c3-6fad-42b2-a530-c561b888d7e9")
 	)
 	(segment
@@ -47003,7 +47003,7 @@
 		(end 3.13 68.6925)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "5844b97c-499e-4e8a-8c29-da6beab07a18")
 	)
 	(segment
@@ -47011,7 +47011,7 @@
 		(end 9.69 62.9325)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "593357a6-413f-4e6b-a28a-61a1f1fc346e")
 	)
 	(segment
@@ -47019,7 +47019,7 @@
 		(end 13 64.125)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "66f01077-eac5-4dbc-b4e2-da45cab99864")
 	)
 	(segment
@@ -47027,7 +47027,7 @@
 		(end 12.94 64.0525)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "898939ed-6962-4a1b-a258-a7523779d588")
 	)
 	(segment
@@ -47035,7 +47035,7 @@
 		(end 9.69 63.5725)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "ed1f9b1c-a9bd-4faf-86b2-5e40f7219856")
 	)
 	(segment
@@ -47043,7 +47043,7 @@
 		(end 10.7 61.8125)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "fab434e0-2b95-4fcf-be88-d6d4a3077498")
 	)
 	(segment
@@ -47051,7 +47051,7 @@
 		(end 5.69 67.5725)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "fe790098-7d7c-4e2b-8148-442a4ebceb5d")
 	)
 	(segment
@@ -47059,7 +47059,7 @@
 		(end 10.65 61.9725)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_P")
+		(net "/Audio/SPK_P")
 		(uuid "ff7c5f59-d110-4821-9dc1-651b89209c66")
 	)
 	(segment
@@ -47067,7 +47067,7 @@
 		(end 5.53 68.705)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "7181bb2d-c5b9-4be7-973f-68d0d510d281")
 	)
 	(segment
@@ -47075,7 +47075,7 @@
 		(end 4.73 65.345)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "88822385-85f1-471c-822b-23e0f9242310")
 	)
 	(segment
@@ -47083,7 +47083,7 @@
 		(end 5.53 67.265)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "a71d6c80-eb9b-4a4f-a513-c9627273de8d")
 	)
 	(segment
@@ -47091,7 +47091,7 @@
 		(end 4.73 66.465)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "c08bf983-6f94-4d91-9abd-2cddb9a504e7")
 	)
 	(via
@@ -47099,7 +47099,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "367e708b-ae72-42b6-9733-9cbe67677259")
 	)
 	(segment
@@ -47107,7 +47107,7 @@
 		(end 3.1 62.0625)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "20538442-4523-4c03-bcfd-a8ce66aac98f")
 	)
 	(segment
@@ -47115,7 +47115,7 @@
 		(end 3.8 64.225)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "93380db7-aa2f-4e32-92ed-6bec70dc665b")
 	)
 	(segment
@@ -47123,7 +47123,7 @@
 		(end 3.13 62.2225)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "9c5c5a65-5184-49e4-9554-b67dc7aedb50")
 	)
 	(segment
@@ -47131,7 +47131,7 @@
 		(end 3.77 64.385)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "9f829cc6-5bf3-4935-a56d-30993ed2315a")
 	)
 	(segment
@@ -47139,7 +47139,7 @@
 		(end 3.77 64.1425)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "ba1a6689-3e7b-4e51-bf89-90f3f7d6a7c5")
 	)
 	(segment
@@ -47147,7 +47147,7 @@
 		(end 3.77 62.8625)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/SPK_M")
+		(net "/Audio/SPK_M")
 		(uuid "bd05503b-d36a-40db-b372-bccd274ea4c1")
 	)
 	(segment
@@ -47155,7 +47155,7 @@
 		(end 14.05 87.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "468b7bdf-51a7-44a8-a997-79bab5d46672")
 	)
 	(segment
@@ -47163,7 +47163,7 @@
 		(end 14.85 87.1)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "8ed5f647-9f08-49bc-a4cf-9d178f54bcc3")
 	)
 	(segment
@@ -47171,7 +47171,7 @@
 		(end 15.65 86.3)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "ac637337-bfd8-4dde-b4ab-e675ab7c8127")
 	)
 	(segment
@@ -47179,7 +47179,7 @@
 		(end 13.25 86.3)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "b9ac1f57-cdc0-4171-93c8-3ff9d9aa7af5")
 	)
 	(via
@@ -47187,7 +47187,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "099044bc-934f-45b7-a962-768a5d16234d")
 	)
 	(via
@@ -47195,7 +47195,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "49dbdc43-575f-43fe-bd1b-7d25b5235807")
 	)
 	(segment
@@ -47203,7 +47203,7 @@
 		(end 16.77 85.98)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "047f79b0-d2c6-404e-8cae-52f7817b9f9b")
 	)
 	(segment
@@ -47211,7 +47211,7 @@
 		(end 13.25 86.94)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "5efcb512-585d-4220-b633-21d99e9afe3f")
 	)
 	(segment
@@ -47219,7 +47219,7 @@
 		(end 16.77 85.66)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "7575ede8-463f-461c-abb6-74c36698f1ec")
 	)
 	(segment
@@ -47227,7 +47227,7 @@
 		(end 13.25 87.0625)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "812e7e10-bcb1-4676-b865-70829abf976d")
 	)
 	(segment
@@ -47235,7 +47235,7 @@
 		(end 16.61 86.14)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "b2aa4953-a736-4e5f-a233-fee21b0d89ea")
 	)
 	(segment
@@ -47243,7 +47243,7 @@
 		(end 16.61 86.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/TIMER")
+		(net "/Supply/TIMER")
 		(uuid "c64c0864-f798-4412-b414-42f8ddd0fe21")
 	)
 	(segment
@@ -47803,7 +47803,7 @@
 		(end 16.685 57.28)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "00c3097b-9c41-44a1-9594-56a494d67c2b")
 	)
 	(segment
@@ -47811,7 +47811,7 @@
 		(end 18.765 56.8)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "331f3d79-3a87-414d-87ce-8977534364b2")
 	)
 	(segment
@@ -47819,7 +47819,7 @@
 		(end 15.725 56)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "491623a0-bfd9-4d6c-83d4-698105f33dc3")
 	)
 	(segment
@@ -47827,7 +47827,7 @@
 		(end 17.165 56.8)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "6ccc6124-ca81-4bc8-a10f-c57519091b39")
 	)
 	(segment
@@ -47835,7 +47835,7 @@
 		(end 15.725 56.16)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "7d038be0-a6b1-4c0a-be6d-e9813e9c96c9")
 	)
 	(segment
@@ -47843,7 +47843,7 @@
 		(end 16.205 57.28)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "95f77391-3947-474d-8a05-396c4fbce6f4")
 	)
 	(segment
@@ -47851,7 +47851,7 @@
 		(end 15.885 56.96)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "b308a373-f78c-4112-8fb4-51300e372672")
 	)
 	(segment
@@ -47859,7 +47859,7 @@
 		(end 15.885 56.32)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_RF")
+		(net "/Regulators/AUX_RF")
 		(uuid "cd0b9f13-75d9-4b4d-800a-66d3146ecc07")
 	)
 	(segment
@@ -47867,7 +47867,7 @@
 		(end 14.635 54.71)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "754499bc-0c73-4a36-a862-55e212496817")
 	)
 	(segment
@@ -47875,7 +47875,7 @@
 		(end 19.095 55.51)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "779059f0-5090-49d1-a84c-57883bdf339e")
 	)
 	(segment
@@ -47883,7 +47883,7 @@
 		(end 17.035 53.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "82a26e56-1acb-4ec5-b5c4-2b7433eeacec")
 	)
 	(segment
@@ -47891,7 +47891,7 @@
 		(end 15.755 54.71)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "831d33c3-20aa-4a19-bfae-38acabc12cb2")
 	)
 	(segment
@@ -47899,7 +47899,7 @@
 		(end 17.335 53.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "91cf373d-ae8a-47ed-94a2-900d1ed67d49")
 	)
 	(segment
@@ -47907,7 +47907,7 @@
 		(end 16.715 53.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "a298f6dd-26b4-468a-938e-98079873c614")
 	)
 	(segment
@@ -47915,7 +47915,7 @@
 		(end 13.675 53.9)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "a44c1f68-d846-4938-8b97-4c13721859c7")
 	)
 	(segment
@@ -47923,7 +47923,7 @@
 		(end 19.255 55.51)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "a88b51a5-3e8c-4404-8881-afd8cec06210")
 	)
 	(segment
@@ -47931,7 +47931,7 @@
 		(end 13.835 53.91)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "aaaa5dbd-062f-4bf9-afb1-5750d4a20ff8")
 	)
 	(segment
@@ -47939,7 +47939,7 @@
 		(end 17.175 53.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_RF")
+		(net "/Regulators/FB_RF")
 		(uuid "b089dd5c-30a5-4797-89f1-13a00ab7bb5f")
 	)
 	(segment
@@ -47947,7 +47947,7 @@
 		(end 24.6 55.815)
 		(width 0.61)
 		(layer "B.Cu")
-		(net "/LX2_RF")
+		(net "/Regulators/LX2_RF")
 		(uuid "7433b40c-4cce-4349-b870-aacc626ff4d1")
 	)
 	(segment
@@ -47955,7 +47955,7 @@
 		(end 21.66 56.5)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX2_RF")
+		(net "/Regulators/LX2_RF")
 		(uuid "7ae04b30-dee2-4273-8e01-cc8786417e0d")
 	)
 	(segment
@@ -47963,7 +47963,7 @@
 		(end 22.345 55.815)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX2_RF")
+		(net "/Regulators/LX2_RF")
 		(uuid "cdb5f8bb-090e-48a3-8d3a-19729a6a44e1")
 	)
 	(segment
@@ -47971,7 +47971,7 @@
 		(end 24.6 58.185)
 		(width 0.61)
 		(layer "B.Cu")
-		(net "/LX1_RF")
+		(net "/Regulators/LX1_RF")
 		(uuid "285a2b52-602a-4fac-94c9-4473af609a72")
 	)
 	(segment
@@ -47979,7 +47979,7 @@
 		(end 21.66 57.5)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX1_RF")
+		(net "/Regulators/LX1_RF")
 		(uuid "4b76f224-d776-4e20-b415-6aaaa625cb28")
 	)
 	(segment
@@ -47987,7 +47987,7 @@
 		(end 22.345 58.185)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX1_RF")
+		(net "/Regulators/LX1_RF")
 		(uuid "adc5f887-4098-413e-86dc-a07f383265f5")
 	)
 	(segment
@@ -48075,7 +48075,7 @@
 		(end 10.665 59.6175)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_P")
+		(net "/Audio/OUT_P")
 		(uuid "204225a6-aba1-477f-be6a-aa1ebbec0abb")
 	)
 	(segment
@@ -48083,7 +48083,7 @@
 		(end 9.065 58.4975)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_P")
+		(net "/Audio/OUT_P")
 		(uuid "262d3427-e00e-4397-8abf-b33c48ebab3f")
 	)
 	(segment
@@ -48091,7 +48091,7 @@
 		(end 8.905 58.4975)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_P")
+		(net "/Audio/OUT_P")
 		(uuid "bf3a6c12-7b6c-4453-b117-45b06872cba4")
 	)
 	(segment
@@ -48099,7 +48099,7 @@
 		(end 10.185 59.6175)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_P")
+		(net "/Audio/OUT_P")
 		(uuid "cf88d339-079f-45d8-bde3-9e1661088a5a")
 	)
 	(segment
@@ -48107,7 +48107,7 @@
 		(end 19.9025 29.29)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "2b15baf3-1f96-4128-9302-8ed5ed13f9e7")
 	)
 	(segment
@@ -48115,7 +48115,7 @@
 		(end 20.0625 29.45)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "68e4199e-5776-4b4b-85d7-9638f069f476")
 	)
 	(segment
@@ -48123,7 +48123,7 @@
 		(end 20.3825 29.61)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "6b7bf018-5f88-4cfb-aa37-79e19e553a44")
 	)
 	(segment
@@ -48131,7 +48131,7 @@
 		(end 18.9425 29.29)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "94e66b5f-5be8-4785-8fc0-958e802e45d7")
 	)
 	(segment
@@ -48139,7 +48139,7 @@
 		(end 16.5425 28.97)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "96e613b3-05fb-414b-a7ec-0ed991f2f534")
 	)
 	(segment
@@ -48147,7 +48147,7 @@
 		(end 20.2225 29.45)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "da13c1e2-c0e7-4d12-8993-e7b2f717197a")
 	)
 	(segment
@@ -48155,7 +48155,7 @@
 		(end 16.0625 28.65)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "e8244822-a2b3-4677-8889-b2e1a8904578")
 	)
 	(segment
@@ -48163,7 +48163,7 @@
 		(end 16.2225 28.65)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "ed83c773-451e-43e2-9ed5-b00d1355af64")
 	)
 	(segment
@@ -48171,7 +48171,7 @@
 		(end 18.6225 28.97)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/PTT_M")
+		(net "/Radio/PTT_M")
 		(uuid "fc5dc9ab-4a2f-4b01-a330-fe381a7d3be9")
 	)
 	(segment
@@ -48179,7 +48179,7 @@
 		(end 16.81 84.36)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "7df0dde2-002d-422a-93b2-f28a707b45a8")
 	)
 	(segment
@@ -48187,7 +48187,7 @@
 		(end 14.73 86.44)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "d09ef61f-0ce6-44e3-bd61-2854b18a5127")
 	)
 	(via
@@ -48195,7 +48195,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "18f1f308-656b-456d-a446-1bc6a7a732f0")
 	)
 	(via
@@ -48203,7 +48203,7 @@
 		(size 0.55)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "7d4f4e55-03ed-4218-88db-06bd0110aba0")
 	)
 	(segment
@@ -48211,7 +48211,7 @@
 		(end 16.81 84.2)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "261aaee0-ee22-4dc7-b5f6-3271b20e7799")
 	)
 	(segment
@@ -48219,7 +48219,7 @@
 		(end 16.81 83.56)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "80ffde94-6b79-4df1-9628-8e7b8234ee74")
 	)
 	(segment
@@ -48227,7 +48227,7 @@
 		(end 14.25 86.92)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "f83fce28-0111-40fd-b789-070f9e0ce0ff")
 	)
 	(segment
@@ -48235,7 +48235,7 @@
 		(end 14.25 87.0625)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ISET")
+		(net "/Supply/ISET")
 		(uuid "f9380ad5-7dfe-4115-bf00-69e4cf4b26f5")
 	)
 	(segment
@@ -48243,7 +48243,7 @@
 		(end 12.0625 87.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM")
+		(net "/Supply/ILIM")
 		(uuid "64f1112c-0773-4584-9edd-1a89b729ddd3")
 	)
 	(segment
@@ -48251,7 +48251,7 @@
 		(end 10.125 85.66)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM")
+		(net "/Supply/ILIM")
 		(uuid "73b34350-d391-41bd-98ab-db9254f08bf9")
 	)
 	(segment
@@ -48259,7 +48259,7 @@
 		(end 12.045 87.58)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM")
+		(net "/Supply/ILIM")
 		(uuid "e3c6253e-f50e-427e-8db7-148ec81f4ed6")
 	)
 	(segment
@@ -48267,7 +48267,7 @@
 		(end 37.265 60.89)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "0903cdbb-8108-418d-b044-0c79ebcf7eb9")
 	)
 	(segment
@@ -48275,7 +48275,7 @@
 		(end 36.145 61.05)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "0d245fca-4513-483c-aa7e-d08b9fd17736")
 	)
 	(segment
@@ -48283,7 +48283,7 @@
 		(end 37.425 60.73)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "0f793faa-3d3a-4022-a521-d539d7805dea")
 	)
 	(segment
@@ -48291,7 +48291,7 @@
 		(end 36.305 60.89)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "257ab9f6-55ec-46c3-b15a-72fbd4240b0f")
 	)
 	(segment
@@ -48299,7 +48299,7 @@
 		(end 35.185 61.05)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "5915b052-13fa-4956-918b-58b3bd95901d")
 	)
 	(segment
@@ -48307,7 +48307,7 @@
 		(end 34.225 60.25)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "5984cb85-855a-410d-8f50-7c773801f841")
 	)
 	(segment
@@ -48315,7 +48315,7 @@
 		(end 37.745 60.73)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "d11e478c-7e27-4a12-96e4-636ee58a2768")
 	)
 	(segment
@@ -48323,7 +48323,7 @@
 		(end 34.385 60.25)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/AUX_CPU")
+		(net "/Regulators/AUX_CPU")
 		(uuid "e4c1d8b3-040c-4c86-a002-5b8add54e1d1")
 	)
 	(segment
@@ -48331,7 +48331,7 @@
 		(end 36.075 57.74)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "11517172-da57-4662-9225-98b53402e63e")
 	)
 	(segment
@@ -48339,7 +48339,7 @@
 		(end 33.675 57.9)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "7d8932a2-d86e-4ed3-94bb-829640ab3240")
 	)
 	(segment
@@ -48347,7 +48347,7 @@
 		(end 35.435 57.9)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "82bc100c-724e-4004-8438-f03c2a8fb650")
 	)
 	(segment
@@ -48355,7 +48355,7 @@
 		(end 35.595 57.74)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "8e6e1711-c600-4dbd-8248-26e308e88ae2")
 	)
 	(segment
@@ -48363,7 +48363,7 @@
 		(end 37.935 59.51)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "9082d564-80d1-429d-8d34-8db7bfef6018")
 	)
 	(segment
@@ -48371,7 +48371,7 @@
 		(end 36.175 57.75)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "9eb2c55f-da4a-4275-b699-fd8a43b7e9c5")
 	)
 	(segment
@@ -48379,7 +48379,7 @@
 		(end 32.875 57.1)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "cb84723b-a6e5-403f-aa59-8d2be3466ff3")
 	)
 	(segment
@@ -48387,7 +48387,7 @@
 		(end 38.255 59.51)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/FB_CPU")
+		(net "/Regulators/FB_CPU")
 		(uuid "e5092cc7-f056-44b9-b3ad-795f97cfc606")
 	)
 	(segment
@@ -48395,7 +48395,7 @@
 		(end 40.66 60.5)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX2_CPU")
+		(net "/Regulators/LX2_CPU")
 		(uuid "3875dcf9-9597-4304-95d1-72147dc37d7e")
 	)
 	(segment
@@ -48403,7 +48403,7 @@
 		(end 43.6 59.815)
 		(width 0.61)
 		(layer "B.Cu")
-		(net "/LX2_CPU")
+		(net "/Regulators/LX2_CPU")
 		(uuid "535d8838-bafc-410a-8e02-b5847a6721aa")
 	)
 	(segment
@@ -48411,7 +48411,7 @@
 		(end 41.345 59.815)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX2_CPU")
+		(net "/Regulators/LX2_CPU")
 		(uuid "f5ff8b6e-3312-4304-b9c5-2ef1451386e6")
 	)
 	(segment
@@ -48419,7 +48419,7 @@
 		(end 40.66 61.5)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX1_CPU")
+		(net "/Regulators/LX1_CPU")
 		(uuid "2bc7ede2-8055-4ba2-915e-ac4b7da9dde6")
 	)
 	(segment
@@ -48427,7 +48427,7 @@
 		(end 41.345 62.185)
 		(width 0.32)
 		(layer "B.Cu")
-		(net "/LX1_CPU")
+		(net "/Regulators/LX1_CPU")
 		(uuid "453d0e95-b091-4500-a61d-12bd46d2bb5c")
 	)
 	(segment
@@ -48435,7 +48435,7 @@
 		(end 43.6 62.185)
 		(width 0.61)
 		(layer "B.Cu")
-		(net "/LX1_CPU")
+		(net "/Regulators/LX1_CPU")
 		(uuid "587be262-99b1-4b39-9ce4-9efb743b326d")
 	)
 	(segment
@@ -48443,7 +48443,7 @@
 		(end 7.795 51.635)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_P")
+		(net "/Audio/IN_P")
 		(uuid "0f59c9d7-0f74-48ff-abcb-95eee55b6480")
 	)
 	(segment
@@ -48451,7 +48451,7 @@
 		(end 7.635 53.395)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_P")
+		(net "/Audio/IN_P")
 		(uuid "d85a511c-cc5a-46c4-96c2-a3303ab8833b")
 	)
 	(segment
@@ -48459,7 +48459,7 @@
 		(end 7.8 51.475)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_P")
+		(net "/Audio/IN_P")
 		(uuid "f54552c0-cfb2-41e0-99d8-89f8e23da654")
 	)
 	(segment
@@ -48467,7 +48467,7 @@
 		(end 7.635 51.795)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_P")
+		(net "/Audio/IN_P")
 		(uuid "f99c2d9d-2cff-47b4-baec-d878eb85c9ef")
 	)
 	(segment
@@ -48475,7 +48475,7 @@
 		(end 10.025 51.635)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_M")
+		(net "/Audio/IN_M")
 		(uuid "2584cbbb-bef9-4cec-827a-307abe9abf86")
 	)
 	(segment
@@ -48483,7 +48483,7 @@
 		(end 8.905 53.395)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_M")
+		(net "/Audio/IN_M")
 		(uuid "a34f2936-ef6c-4d96-a632-b0eb00f215c4")
 	)
 	(segment
@@ -48491,7 +48491,7 @@
 		(end 8.905 52.755)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_M")
+		(net "/Audio/IN_M")
 		(uuid "b23e3c90-1a9f-4d5f-acb5-2fb6ef873480")
 	)
 	(segment
@@ -48499,7 +48499,7 @@
 		(end 10 51.475)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/IN_M")
+		(net "/Audio/IN_M")
 		(uuid "ee1911ca-b870-42a9-a200-db282d8fcb39")
 	)
 	(segment
@@ -48507,7 +48507,7 @@
 		(end 3.1 59.9375)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_M")
+		(net "/Audio/OUT_M")
 		(uuid "1abe5f5f-a650-4594-9420-b96ee7cdf0ba")
 	)
 	(segment
@@ -48515,7 +48515,7 @@
 		(end 4.73 58.4975)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_M")
+		(net "/Audio/OUT_M")
 		(uuid "44b057c0-34d5-4a17-a7a4-a9e31330a495")
 	)
 	(segment
@@ -48523,7 +48523,7 @@
 		(end 3.29 59.9375)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_M")
+		(net "/Audio/OUT_M")
 		(uuid "be5de742-1eca-4702-acba-3c5e1510609e")
 	)
 	(segment
@@ -48531,7 +48531,7 @@
 		(end 5.05 58.4975)
 		(width 0.35)
 		(layer "B.Cu")
-		(net "/OUT_M")
+		(net "/Audio/OUT_M")
 		(uuid "f8390b01-a6b5-4baf-88d5-f544d37287c7")
 	)
 	(segment
@@ -48683,7 +48683,7 @@
 		(end 15.8 27.52)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "16c864b2-d285-4773-bb2d-9720655d2108")
 	)
 	(segment
@@ -48691,7 +48691,7 @@
 		(end 22.68 19.2)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "2185dabf-cc93-4803-8c9b-bf36658494e7")
 	)
 	(segment
@@ -48699,7 +48699,7 @@
 		(end 29.4 12.32)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "2e0d0f5d-ba6b-4ce8-8a23-88d6e9e778c8")
 	)
 	(segment
@@ -48707,7 +48707,7 @@
 		(end 7.8 43.04)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "2ed0b4e2-0a23-4379-8e1f-d6afa8a2e0e7")
 	)
 	(segment
@@ -48715,7 +48715,7 @@
 		(end 7.8 43.175)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "356c5528-3810-4e35-8d87-dad640c0d62c")
 	)
 	(segment
@@ -48723,7 +48723,7 @@
 		(end 15 35.84)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "459508f7-49fe-470c-8cdf-4c716febf0a0")
 	)
 	(segment
@@ -48731,7 +48731,7 @@
 		(end 22.68 19.04)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "91b13bcb-14cb-489d-8717-2052b2d1b434")
 	)
 	(segment
@@ -48739,7 +48739,7 @@
 		(end 15.8 26.08)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "bd3037c1-a0b9-4f6d-b9a8-e7d220946a83")
 	)
 	(segment
@@ -48747,7 +48747,7 @@
 		(end 15 28.32)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/WIPER")
+		(net "/Audio/WIPER")
 		(uuid "cf3c8c3b-9f1a-4398-bc6c-c0cf4ba9d513")
 	)
 	(segment
@@ -48755,7 +48755,7 @@
 		(end 16.33 92.1775)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "02b3603c-c4c0-4c24-b043-f0699cf4987d")
 	)
 	(segment
@@ -48763,7 +48763,7 @@
 		(end 18.405 92.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "10d36e75-509e-434f-94dd-f8520086af43")
 	)
 	(segment
@@ -48771,7 +48771,7 @@
 		(end 16.485 92.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "24e1af91-d317-4821-9d08-57c8cdcfa6b7")
 	)
 	(segment
@@ -48779,7 +48779,7 @@
 		(end 14.25 90.0975)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "308de680-e68d-4d60-9d4d-bb2c780796e7")
 	)
 	(segment
@@ -48787,7 +48787,7 @@
 		(end 16.325 92.3)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "a3e7af51-6a72-49a1-b60a-6c8c05a8ee9b")
 	)
 	(segment
@@ -48795,7 +48795,7 @@
 		(end 14.25 89.9375)
 		(width 0.18)
 		(layer "B.Cu")
-		(net "/ILIM_EN")
+		(net "/Supply/ILIM_EN")
 		(uuid "d424a6b0-d485-462f-9e14-8b6c8e97b510")
 	)
 	(zone

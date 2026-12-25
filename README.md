@@ -10,27 +10,39 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Explore the project
+## Current seven-sheet revision
 
-- [KiCad 10 project and custom libraries](SF-Talkie/KiCad/) · [Schematic PDF](SF-Talkie/Engineering/SF_Talkie.pdf)
-- [ESP-IDF firmware source](SF-Talkie/Firmware/) · [Channel configuration](SF-Talkie/Firmware/main/channels.h)
-- [Electrical calculations](SF-Talkie/Engineering/) · [BOM, placement and STEP assembly](SF-Talkie/Assembly/)
-- [ERC and DRC results](SF-Talkie/Validation/) · [Fabrication review data](SF-Talkie/Fabrication-Review/)
-- [Component references](SF-Talkie/References/) · [Assembly and prototype test procedure](SF-Talkie/READ_ME_FIRST.md)
+**[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
 
-KiCad reported zero errors and zero open connections, with three ERC and three DRC warnings. These checks do not verify radio performance, battery safety, part fit or regulatory compliance. Some mechanical models are simplified or missing. Manufacturer reference documents belong to their respective publishers.
+Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire KiCad folder in place. The root sheet connects six editable subsystem sheets. Each includes explanatory notes, signal names and checks to perform on a prototype.
 
-## Open engineering warnings
+| Page | Editable schematic | Contents |
+|---|---|---|
+| 01 | [System overview](SF-Talkie/KiCad/SF_Talkie.kicad_sch) | Power and voice paths, battery estimates and safety limits |
+| 02 | [Supply](SF-Talkie/KiCad/02_Supply.kicad_sch) | USB-C, BQ24074, MAX17048 and protected pack interface |
+| 03 | [Regulators](SF-Talkie/KiCad/03_Regulators.kicad_sch) | Separate 4.0 V and 3.3 V converters and stability checks |
+| 04 | [Controller](SF-Talkie/KiCad/04_Controller.kicad_sch) | ESP32-S3, GPIO map, controls, USB and OLED |
+| 05 | [Radio](SF-Talkie/KiCad/05_Radio.kicad_sch) | SA818S-U, UART readback, power selection and TX interlock |
+| 06 | [Audio](SF-Talkie/KiCad/06_Audio.kicad_sch) | Mic bias, passive AC simulation, volume and isolated speaker output |
+| 07 | [Service](SF-Talkie/KiCad/07_Service.kicad_sch) | TP1–TP16 coordinates, first-power sequence and RF dummy load |
 
-[Read the six-warning review](SF-Talkie/Validation/ERC_DRC_REVIEW.md) for the pin audit, footprint comparisons, CAM evidence and closure checklist for hardware revision [85fa694](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a). All 104 nets matched. Three ERC warnings concern power-label scope; the three footprint warnings cover U1, SW1 and J1. **Before fabrication, confirm J1 USB land tolerances and U1 thermal-pad assembly with the manufacturer.** No warnings were suppressed or fixed in this documentation update.
+## Validation and release holds
 
-## Front-panel review revision
+| KiCad 10.0.8 check | Result |
+|---|---|
+| [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
+| [DRC](SF-Talkie/Validation/DRC.json) | Zero errors; three footprint-library warnings. No unrouted items or parity differences. |
+| Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Sheet links and local net paths were updated without moving copper. |
 
-Use the [redesigned PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb), [matching BOM](SF-Talkie/Assembly/SF_Talkie_BOM.xlsx) and [validation reports](SF-Talkie/Validation/) together. The two-sided layout has 44 front and 85 rear SMD placements. The [front-panel models](SF-Talkie/KiCad/Models/) show provisional fit, not supplier-verified parts. R16 still requires sourcing confirmation. See the [mounting dimensions and open issues](SF-Talkie/READ_ME_FIRST.md).
+**Before ordering:** review the [three remaining DRC warnings](SF-Talkie/Validation/ERC_DRC_REVIEW.md). Check J1’s ground lands and 1.075 mm board-edge reference offset, U1’s thermal pad and stencil, and SW1’s actuator clearance. U1 and SW1 retain off-board silkscreen fragments. No footprint changes are claimed in this update.
 
-## Historical archives
+The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. Pre-hierarchy manufacturing files and the workbook's original net names are for review only. Re-export after sign-off.
 
-These archives predate the integrated front-panel layout. Do not mix them with the current placement or fabrication files.
+## Project files
 
-- [Earlier UHF prototype](SF_Talkie_V1.0_UHF_Prototype_Review.zip)
-- [Earlier engineering snapshot](SF_Talkie_V1.0_Engineering_Review.zip)
+- [PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb) · [Custom footprints](SF-Talkie/KiCad/SF_Talkie.pretty/) · [Mechanical models](SF-Talkie/KiCad/Models/)
+- [BOM for two units](SF-Talkie/Assembly/SF_Talkie_BOM.xlsx) · [Two-sided placement and assembly](SF-Talkie/Assembly/) · [Fabrication review only](SF-Talkie/Fabrication-Review/)
+- [Electrical calculations](SF-Talkie/Engineering/SF_Talkie_Electrical_V1.0.xlsx) · [Reference documents](SF-Talkie/References/) · [Prototype procedure](SF-Talkie/READ_ME_FIRST.md)
+- [ESP-IDF source](SF-Talkie/Firmware/) · [Empty channel table and transmit lock](SF-Talkie/Firmware/main/channels.h)
+
+The two older ZIPs on this branch are historical, pre-front-panel snapshots. Do not use them for this revision. Manufacturer reference documents belong to their respective publishers.
