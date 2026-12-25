@@ -40,6 +40,9 @@ Long or via-heavy routes left after retrying different route orders are listed b
 | /RUN | U5.14 – U4.14 | 19.42 | 52.73 | 6 |
 
 ## Native checks on this revision
+
+See the [detailed ERC/DRC review](Validation/ERC_DRC_REVIEW.md) for all six open warnings, the 32 local power-label endpoints, the exact footprint differences and the fabrication checks. J1 and U1 need process confirmation before ordering. All corrective actions in that review are proposals, not completed fixes.
+
 - 157 schematic/PCB references including 16 test points and 4 mechanical holes. Compared all assigned pins with exported net groups and all symbol pin-number sets with footprint pad numbers. No mismatch in these comparisons. This is not an independent manufacturer audit of each package.
 - KiCad CLI ERC: 0 errors, 3 warnings, shared local/global names GND, +3V3 and +4V. Intended common rails verified by net membership. Do not rename a local power label independently.
 - Native zone refill and KiCad DRC with schematic parity: 0 unconnected, 0 errors, 0 parity differences. Three local footprint differences: U1 0.25 mm thermal drills and clipped external silkscreen, J1 slightly shortened outer ground lands for locator clearance, SW1 actuator silk cropped at edge. Do not refresh those footprints from stock without reapplying changes and rerunning DRC. No DRC exclusions added. 412 routed vias including ground and RF stitching, plus footprint holes. Reference text omitted from 38 sites (Silk exceptions tab); use the board editor to locate them. No silk DRC violations remain. The BOM's circuit map includes actual pin connections. Raw reports are in Validation.
