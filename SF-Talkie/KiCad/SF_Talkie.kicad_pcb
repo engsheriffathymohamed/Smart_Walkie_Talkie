@@ -7262,11 +7262,11 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_SMD:SW_SPDT_PCM12"
+	(footprint "SF_Talkie:PCM12SMTR_Edge"
 		(layer "F.Cu")
 		(uuid "77c2a610-ab84-47a7-ac8e-f804fec6ad9b")
 		(at 52.5 48.9 90)
-		(descr "Ultraminiature Surface Mount Slide Switch, right-angle, https://www.ckswitches.com/media/1424/pcm.pdf")
+		(descr "C&K PCM12SMTR, SPDT right-angle edge switch. Based on KiCad Button_Switch_SMD:SW_SPDT_PCM12; actuator outline on F.Fab only. Nominal board edge at local Y +2.50 mm.")
 		(property "Reference" "SW1"
 			(at 0 -5.1 90)
 			(layer "F.SilkS")
@@ -7392,36 +7392,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "13562c43-ad66-4992-b801-eb935fa7ff1c")
-		)
-		(fp_line
-			(start -0.1 3.02)
-			(end -0.3 3.23)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3c468eb5-851c-49ac-99a7-fb00009d9ded")
-		)
-		(fp_line
-			(start -1.4 3.02)
-			(end -1.2 3.23)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8eb5474e-8fdd-467e-8492-0cb8baed55d7")
-		)
-		(fp_line
-			(start -1.2 3.23)
-			(end -0.3 3.23)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c64fb331-9236-44ef-8048-55b2e92facd4")
 		)
 		(fp_line
 			(start 4.4 -2.45)

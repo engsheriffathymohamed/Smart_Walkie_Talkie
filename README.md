@@ -10,7 +10,7 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Current seven-sheet revision
+## Phase 2 · Seven-sheet revision
 
 **[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
 
@@ -31,12 +31,14 @@ Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire
 | KiCad 10.0.8 check | Result |
 |---|---|
 | [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
-| [DRC](SF-Talkie/Validation/DRC.json) | Zero errors; three footprint-library warnings. No unrouted items or parity differences. |
+| [DRC](SF-Talkie/Validation/DRC.json) | Zero errors; two footprint-library warnings (U1 and J1). No unrouted items or parity differences. |
 | Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Sheet links and local net paths were updated without moving copper. |
 
-**Before ordering:** review the [three remaining DRC warnings](SF-Talkie/Validation/ERC_DRC_REVIEW.md). Check J1’s ground lands and 1.075 mm board-edge reference offset, U1’s thermal pad and stencil, and SW1’s actuator clearance. U1 and SW1 retain off-board silkscreen fragments. No footprint changes are claimed in this update.
+**SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
-The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. Pre-hierarchy manufacturing files and the workbook's original net names are for review only. Re-export after sign-off.
+**Before ordering:** review the [two remaining DRC warnings](SF-Talkie/Validation/ERC_DRC_REVIEW.md). Check the USB-C connector J1’s ground lands and 1.075 mm board-edge reference offset. Verify U1’s thermal-pad process, stencil and remaining off-board legend.
+
+The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placement, fabrication review data, schematic PDF and reports reflect Phase 2. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
 
 ## Project files
 

@@ -1,10 +1,10 @@
-# SF-Talkie V1.0 · Three DRC warnings open, three ERC warnings resolved
+# SF-Talkie V1.0 · Two DRC warnings open · SW1 and all three ERC warnings resolved
 
 **Integrated front-panel revision · Sherif Fathy · 25 December 2026**
 
 **Current scope:** [seven-sheet schematic](../KiCad/SF_Talkie.kicad_sch), [front-panel PCB](../KiCad/SF_Talkie.kicad_pcb) and [engineering guide](../READ_ME_FIRST.md). The pinned [original review revision](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a) is historical.
 
-> **Prototype hold.** Phase 1 closed the power-label findings. All three board-library mismatches are still open. The latest review was read-only. No footprint substitutions, rule changes or warning exclusions were made. Electrical agreement is not assembly or regulatory approval.
+> **Prototype hold.** Phase 1 closed the power-label findings. Phase 2 closed DRC-02 by assigning the local SW1 edge footprint. U1 and J1 remain open. No rules or exclusions changed. Electrical agreement is not assembly or regulatory approval.
 
 ## Decision register
 
@@ -16,7 +16,7 @@ Risk is an engineering assessment, not KiCad's severity. The three ERC entries w
 | ERC-02 | +3V3 | Closed | 3 local names replaced by power symbols | J4, J5 and TP2 verified. |
 | ERC-03 | +4V | Closed | 2 local names replaced by power symbols | U2 and TP10 verified. |
 | DRC-01 | U1 | Medium | 12 larger plated holes in the ground pad; two removed front silkscreen strokes | Confirm via treatment and stencil with assembler. |
-| DRC-02 | SW1 | Very low | Two actuator legend strokes removed; no pad changes | Review the three residual off-board strokes and confirm actuator travel. |
+| DRC-02 | SW1 | Closed | Local footprint; three residual off-board strokes removed | Confirm physical actuator travel in the enclosure. |
 | DRC-03 | J1 | Medium–high | Two physical USB ground lands shortened, affecting four pad IDs | Check 1.075 mm edge offset and qualify land tolerances before ordering. |
 
 ## What was checked
@@ -24,10 +24,10 @@ Risk is an engineering assessment, not KiCad's severity. The three ERC entries w
 | Check | Result at the reviewed revision |
 |---|---|
 | [Electrical rules](ERC.json) | 7 sheets, 0 errors, 0 warnings |
-| [PCB design rules](DRC.json) | 0 errors, 3 warnings, all `lib_footprint_mismatch` |
+| [PCB design rules](DRC.json) | 0 errors, 2 warnings: U1 and J1 (`lib_footprint_mismatch`) |
 | Unconnected PCB items / schematic parity discrepancies | 0 / 0 |
 | Schematic netlist vs. PCB | 104 nets, 429 distinct reference/pin assignments, 157 components; no mismatch |
-| Silkscreen findings | No KiCad violations. Off-board legend fragments were found in the front Gerber; see U1 and SW1. |
+| Silkscreen findings | No KiCad silkscreen violations. The front Gerber retains a U1 off-board line. SW1 now prints entirely within the profile. |
 
 The latest KiCad 10.0.8 check included a zone refill in memory and schematic parity. The DRC warnings match the saved report. Inspect the actual land pattern, connector support and fabrication output in addition to the DRC results.
 
@@ -76,11 +76,11 @@ Coordinates are in millimetres on the previous A1 schematic. Use the connected p
 | J1 · USB-C | Board bottom Y = 110.000 mm, footprint PCB-edge guide Y = 111.075 mm. The difference is **1.075 mm**. | This is a mechanical discrepancy, not another DRC error. Check the GCT board-edge datum, front-panel opening, plug insertion and shell anchor support before approving the placement. Do not move it on this measurement alone. |
 | U1 · ground pad | The annular ring is 0.175 mm. Filling and capping are not specified as enabled in board setup. | Obtain explicit via treatment and stencil acceptance. A drill file or tenting preference does not establish filling. |
 | U1 · legend | A remaining front silkscreen line is at X = 61.15 mm, beyond the 55 mm outline. | Trim the external artwork in the approved local footprint; preserve the antenna keepout. |
-| SW1 · actuator | Three remaining front legend strokes run from X = 55.52 to 55.73 mm outside the board. The actuator outline extends approximately 0.65 mm beyond the edge. | Trim stray print only; retain the actual actuator and mechanical outline. Verify the switch travel in the enclosure. |
+| SW1 · actuator | Phase 2 removed three front legend strokes at X = 55.52–55.73 mm. The actuator outline still extends approximately 0.65 mm beyond the edge. | Check the actual actuator in the case. No change to the component body or outline. |
 
 ## DRC · Board versus library
 
-The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** The footprint identifiers proposed below are not yet installed.
+The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** SW1 now uses the local library. The U1 and J1 identifiers below remain proposals only.
 
 ### DRC-01 · U1 — ESP32-S3-WROOM-1-N8
 
@@ -115,9 +115,9 @@ This is not a measurement of deposited solder or voiding. The [CAM archive](../F
 
 ### DRC-02 · SW1 — C&K / Littelfuse PCM12SMTR
 
-**Position:** (52.50, 48.90). **Library:** `Button_Switch_SMD:SW_SPDT_PCM12`.
+**Closed in Phase 2.** Front, (52.50, 48.90) mm, 90°. [SF_Talkie:PCM12SMTR_Edge](../KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned to both sheet 02 and the PCB. Based on KiCad `Button_Switch_SMD:SW_SPDT_PCM12`; no stock library was modified.
 
-Only two front silkscreen segments showing the overhanging actuator were removed. The footprint has 26 line primitives instead of 28. All three electrical terminals, four mechanical lands and two locating holes match the library. The actuator itself was not shortened.
+The earlier board omitted two actuator strokes. Phase 2 removed the other three outside the PCB, leaving five front silkscreen strokes. Front Gerber inspection confirms the furthest stroke centre is X = 54.23 mm. The printed edge is X = 54.29 mm with the 0.12 mm line width, leaving 0.71 mm to the 55 mm board edge. The three contacts, four mechanical solder lands and two 0.90 mm locating holes match the stock footprint. All 10 F.Fab lines, 8 courtyard lines, model, rotation, tracks and vias are unchanged.
 
 | Contact | Net | Effect |
 |---|---|---|
@@ -125,7 +125,7 @@ Only two front silkscreen segments showing the overhanging actuator were removed
 | 2 | RUN | Common; connects to R12.1, U4.14 and U5.14. |
 | 3 | SYS | Position 2 joins 2–3 and enables both regulators. |
 
-The [PCM series datasheet, pp. 1–2](../References/PCM12.pdf#page=2) gives a 0.3 A rating at 6 V DC and the SPDT contact diagram. This switch controls the regulator enables, not the full transmitter supply current. **OFF does not isolate the cell or charger.** Check enclosure travel, access and orientation with the actual switch before assembly. Keep the cropped legend in `SF_Talkie:PCM12SMTR_Edge` if the fit is accepted. No electrical redesign is indicated by this warning.
+The [PCM series datasheet, pp. 1–2](../References/PCM12.pdf#page=2) gives a 0.3 A rating at 6 V DC and the SPDT contact diagram. This switch controls the regulator enables, not the full transmitter supply current. **OFF does not isolate the cell or charger.** Check enclosure travel, access and orientation with the actual switch before assembly. The footprint warning is closed, not a claim of enclosure fit.
 
 ### DRC-03 · J1 — GCT USB4105-GF-A
 
@@ -170,8 +170,9 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 ## Closure checklist
 
 - [x] **Schematic:** all 32 local power labels replaced. Seven-sheet netlist and board parity checked. No ERC warnings or errors remain.
+- [x] **SW1:** edge footprint assigned, all 104 nets and 429 pin IDs preserved. ERC, DRC, schematic parity and the exported switch legend rechecked. No other component assignment changed.
 - [ ] **Manufacturing:** obtain fabricator/assembler acceptance of U1 and J1, including stencil and hole tolerances. Check SW1 travel in the enclosure. If a change is required, repeat the appropriate clearance and routing reviews.
-- [ ] **Libraries:** capture each approved footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
+- [ ] **U1 / J1 libraries:** capture each approved footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
 - [ ] **After board changes:** rerun ERC, refill all zones, rerun DRC with schematic parity, and review the ignored-check lists. Target zero errors, zero warnings, zero unconnected items and zero parity differences **without** making the rules more permissive. Archive the new reports against the exact revision tested. Re-export and inspect affected CAM, placement and assembly data.
 - [ ] **Prototype:** record the actual parts, hardware revision, photos, measurements and test conditions before marking mechanical or electrical items passed.
 

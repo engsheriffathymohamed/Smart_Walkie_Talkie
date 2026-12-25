@@ -7122,7 +7122,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPDT_PCM12"
+		(property "Footprint" "SF_Talkie:PCM12SMTR_Edge"
 			(at 147.32 201.93 0)
 			(effects
 				(font
