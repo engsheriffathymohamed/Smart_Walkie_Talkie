@@ -1,0 +1,107 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T10:26:43",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/efa26ceb-8d96-4f42-84c8-34aedeb1e571",
+            "violations": [
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR043 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 156.21
+                            },
+                            "uuid": "012bd133-1706-4fe7-92af-bb2fdec4eebf"
+                        },
+                        {
+                            "description": "Label '+3V3'",
+                            "pos": {
+                                "x": 594.36,
+                                "y": 261.62
+                            },
+                            "uuid": "1ef09236-7ac6-4e94-85ac-97563824272a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR084 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 619.76,
+                                "y": 425.45
+                            },
+                            "uuid": "06c4f7c4-dff9-4464-af09-90e02fe5d038"
+                        },
+                        {
+                            "description": "Label 'GND'",
+                            "pos": {
+                                "x": 267.97,
+                                "y": 83.82
+                            },
+                            "uuid": "0b6939ca-0948-4d1e-85d0-07dbd141898a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR027 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 629.92,
+                                "y": 279.4
+                            },
+                            "uuid": "297d30ef-fc35-4244-bed2-ddbab1c1c9f1"
+                        },
+                        {
+                            "description": "Label '+4V'",
+                            "pos": {
+                                "x": 320.04,
+                                "y": 500.38
+                            },
+                            "uuid": "add0a21e-865f-412c-88ca-7a2bd2edde6a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "SF_Talkie.kicad_sch"
+}

@@ -1,0 +1,17 @@
+# Local CAD and editor state
+*.kicad_prl
+*.lck
+*.FCBak
+*-backups/
+~$*
+.DS_Store
+Thumbs.db
+
+# ESP-IDF local outputs
+SF-Talkie/Firmware/build/
+SF-Talkie/Firmware/managed_components/
+SF-Talkie/Firmware/sdkconfig
+SF-Talkie/Firmware/sdkconfig.old
+
+# Working copies and temporary files
+vector-drafts/
