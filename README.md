@@ -36,7 +36,16 @@ Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire
 
 **SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
-**Before ordering:** review the [two remaining DRC warnings](SF-Talkie/Validation/ERC_DRC_REVIEW.md). Check the USB-C connector J1’s ground lands and 1.075 mm board-edge reference offset. Verify U1’s thermal-pad process, stencil and remaining off-board legend.
+### Next hardware decisions
+
+The [Phase 3 and 4 action plan](SF-Talkie/Validation/ERC_DRC_REVIEW.md#remaining-drc-action-plan) separates KiCad warning closure from manufacturing approval. **Both footprint warnings remain open.**
+
+| Phase | Item | Needed before changing the footprint |
+|---|---|---|
+| 3 | U1 · ESP32-S3 | Confirm thermal-pad copper, via treatment and stencil; preserve the antenna keepout. |
+| 4 | J1 · USB-C | Verify ground-land tolerances and the 1.075 mm edge-guide offset against the connector and enclosure. |
+
+Do not bulk-refresh the two footprints from stock libraries or relax clearance rules. The proposed one-warning and zero-warning milestones are targets, not current results.
 
 The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placement, fabrication review data, schematic PDF and reports reflect Phase 2. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
 

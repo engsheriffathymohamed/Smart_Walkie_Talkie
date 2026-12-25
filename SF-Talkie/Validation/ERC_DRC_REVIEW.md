@@ -167,6 +167,37 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 
 **Acceptance:** check the exact receptacle on the finished board, inspect outer solder fillets and shield retention, then test programming and charging in both plug orientations and assess insertion/removal durability. Save the accepted land pattern as `SF_Talkie:USB4105_GF_A_Rev1` only after review. Pin mapping alone does not certify USB compliance.
 
+## Remaining DRC action plan
+
+**Status: Phase 2 complete. Phases 3 and 4 are proposed, not applied.** Both warnings are `lib_footprint_mismatch`. They flag differences from stock footprints, not short circuits. A project-library match would clear the software warning, but it would not prove solderability or mechanical fit. Keep the prototype hold in place.
+
+Baseline: [Phase 2 board](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/KiCad/SF_Talkie.kicad_pcb) · [DRC](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Validation/DRC.json) · [ERC](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Validation/ERC.json) · [CAM review package](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Fabrication-Review/SF_Talkie_Gerber_Excellon.zip). Start U1 first to minimize routing disruption. Request both supplier reviews in parallel; J1 has the higher mechanical risk.
+
+### Phase 3 — U1 thermal pad and antenna
+
+- [ ] **Compare the land patterns.** Check pad 41 against [Espressif Figure 11-1, p. 45](../References/ESP32-S3-WROOM-1.pdf#page=45). The current 3.9 mm square continuous copper with nine paste apertures differs from the segmented pattern shown by Espressif. Preserve all 40 edge contacts, pad numbering and the ground net.
+- [ ] **Request a process decision.** Provide the board fabricator and assembler with the twelve 0.25 mm plated holes on 0.60 mm lands, the 0.175 mm nominal ring, and nine 0.90 mm square paste apertures (47.9% nominal coverage). Ask for the approved fill/cap process, stencil thickness and paste pattern, plus an inspection plan for solder loss and voids. Record any required dimensions before changing the land pattern. Do not assume that tenting is filling.
+- [ ] **Check the edge.** Remove only the remaining external U1 legend line at X 61.15 mm. Keep the module position, off-board antenna area and keepout on all four copper layers. Confirm clearance to the enclosure, cell and cables.
+- [ ] **Assign the approved version.** If 0.25 mm drills are accepted, use `SF_Talkie:ESP32_S3_WROOM_1_025` on [sheet 04](../KiCad/04_Controller.kicad_sch) and the PCB. Otherwise revise the geometry and name together. Compare the new footprint against the accepted drawing and inspect the regenerated copper, paste, mask and drill files.
+
+### Phase 4 — J1 USB-C land pattern and placement
+
+- [ ] **Establish the mechanical datum first.** Compare the [GCT USB4105 drawing, sheet 1](../References/USB4105dwg.pdf#page=1) with the board profile, shell slots and connector sample. The library edge guide is 1.075 mm beyond the lower board edge. Confirm the intended projection, enclosure opening, plug seating and shell support. Do not translate the connector by the offset without checking these features.
+- [ ] **Qualify the two physical ground lands.** Ask the assembler to evaluate the 1.10 mm board length against the 1.15 mm recommendation, the 0.65 mm locating holes and the 0.2431 mm nominal copper-to-hole gap. The 0.0431 mm nominal margin over the board rule is not a worst-case tolerance calculation. Check drill registration, etching, mask, paste and outer solder fillets together.
+- [ ] **Implement only the accepted change.** Preserve the two independent CC paths, VBUS, shield and both orientations of D+ and D−. If the connector moves, review anchor slots, the ESD path to D1, pair routing over ground and the 90 Ω differential target. Assign `SF_Talkie:USB4105_GF_A_Rev1` on [sheet 02](../KiCad/02_Supply.kicad_sch) and the PCB after the mechanical review.
+- [ ] **Test the assembled connector.** Inspect the anchor and ground joints; verify charging, USB programming and recovery in both cable orientations. Document retention and insertion/removal results with the enclosure fitted.
+
+### Acceptance after each phase
+
+| Check | Phase 2 verified | Phase 3 target | Phase 4 target |
+|---|---|---|---|
+| ERC errors / warnings | 0 / 0 | 0 / 0 | 0 / 0 |
+| DRC errors / warnings | 0 / 2 (U1, J1) | 0 / 1 (J1) | 0 / 0 |
+| Opens / schematic parity differences | 0 / 0 | 0 / 0 | 0 / 0 |
+| Electrical connectivity | 104 nets, 429 pin assignments | Same pin sets | Same pin sets |
+
+For each phase, retain the approved drawing or written process decision, CAD diff, new check reports and CAM review. Keep project rules and warning exclusions unchanged. Record physical fit and bench results separately; do not close them on the basis of a clean DRC.
+
 ## Closure checklist
 
 - [x] **Schematic:** all 32 local power labels replaced. Seven-sheet netlist and board parity checked. No ERC warnings or errors remain.

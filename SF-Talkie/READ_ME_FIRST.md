@@ -59,6 +59,8 @@ Long or via-heavy routes left after retrying different route orders are listed b
 
 ## Native checks on this revision
 
+**Next steps:** use the [Phase 3 and 4 checklist](Validation/ERC_DRC_REVIEW.md#remaining-drc-action-plan) to obtain the U1 thermal-pad and J1 mechanical decisions before revising the footprints. Both warnings remain open.
+
 The [warning review](Validation/ERC_DRC_REVIEW.md) records three **closed** ERC findings, the **closed** SW1 mismatch and two **open** DRC mismatches (U1 and J1). Confirm the U1 thermal-pad process and J1 ground lands before ordering. Verify J1's edge reference, which is 1.075 mm beyond the lower board edge. Check SW1 actuator travel and the remaining off-board legend at U1. SW1 uses the [project edge footprint](KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod). Only its off-board legend was trimmed; the mechanical drawing and copper are unchanged.
 
 - 157 schematic/PCB references including 16 test points and 4 mechanical holes. Compared all assigned pins with exported net groups and all symbol pin-number sets with footprint pad numbers. No mismatch in these comparisons. This is not an independent manufacturer audit of each package.
