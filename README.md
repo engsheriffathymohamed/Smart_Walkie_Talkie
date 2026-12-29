@@ -10,7 +10,7 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Phase 4 · Seven-sheet revision
+## Phase 5 · Seven-sheet revision
 
 **[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
 
@@ -32,7 +32,7 @@ Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire
 |---|---|
 | [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
 | [DRC](SF-Talkie/Validation/DRC.json) | Zero errors, zero warnings, zero unrouted items and zero schematic parity differences. |
-| Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 4 preserved all pin assignments. Only J1, D1, R1 and R2 moved. |
+| Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 5 preserved all pin assignments and component positions. |
 
 **SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
@@ -48,9 +48,15 @@ Before ordering, confirm selective hole filling and capping, mask registration, 
 
 The [local GCT USB4105-GF-A footprint](SF-Talkie/KiCad/SF_Talkie.pretty/USB4105_GF_A_Rev1.kicad_mod) is assigned on [sheet 02](SF-Talkie/KiCad/02_Supply.kicad_sch) and the [PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb). Moving J1 inward by 1.075 mm places the front shield slots 2.60 mm from the board edge. Both outer ground lands are now 1.15 mm long with 0.27 mm corner relief facing the locators. The exported artwork gives a nominal 0.248 mm pad-to-hole gap against the 0.200 mm project rule. Both USB data lines remain on the front layer without signal vias.
 
-**All six original CAD warnings are resolved. Production approval is still pending.** See the [validation review](SF-Talkie/Validation/ERC_DRC_REVIEW.md) for the CAM checks and remaining tests. Confirm the modified ground lands, slot stencil, connector fit and both plug orientations on samples. Keep high-current charging disabled until the charger-side trace is qualified or widened. The assembly STEP lacks U3 and U6 models.
+**All six original CAD warnings are resolved. Production approval is still pending.** See the [validation review](SF-Talkie/Validation/ERC_DRC_REVIEW.md) for the CAM checks and remaining tests. Confirm the modified ground lands, slot stencil, connector fit and both plug orientations on samples. The assembly STEP lacks U3 and U6 models.
 
-The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placement, fabrication review data, schematic PDF and reports reflect Phase 4. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
+### Phase 5 · Charger input
+
+The [PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb) now uses a 0.65 mm VBUS feed to U3 pin 13 in place of the 0.31 mm section. One VBUS via moved; use the [updated copper and drill files](SF-Talkie/Fabrication-Review/SF_Talkie_Gerber_Excellon.zip) together. The USB-C pad connections remain 0.55 mm wide.
+
+The [current estimate and CAM checks](SF-Talkie/Validation/ERC_DRC_REVIEW.md#phase-5--charger-input) support the wider trace, but do not establish a measured current rating. Keep the default 100 mA mode until the source, via plating, voltage drop and temperature rise have been verified under load.
+
+The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placements and schematic are unchanged from Phase 4. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
 
 ## Project files
 

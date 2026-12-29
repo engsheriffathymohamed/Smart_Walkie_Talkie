@@ -1,4 +1,4 @@
-# SF-Talkie V1.0 · Phase 4 · all six original CAD warnings resolved
+# SF-Talkie V1.0 · Phase 5 · all six original CAD warnings resolved
 
 **Integrated front-panel revision · Sherif Fathy · 29 December 2026**
 
@@ -159,7 +159,7 @@ The nominal margin over the project 0.200 mm rule is 0.048 mm, **not** a worst-c
 
 Lengths sum the connected segment centrelines, including runs through D1 pads, not pad-edge shortcuts. The longest skew corresponds to roughly 27 ps at 6 ps/mm versus an 83 ns full-speed bit at 12 Mbit/s. Both lines are 0.25 mm on F.Cu, without data vias. Both projected centrelines lie inside the In1 ground-zone polygon in the Gerber. The 38 opposite-side USB pour projections are not In1 trace slots. This is not an impedance or signal-integrity test; qualify 90 Ω differential, connector branches, ESD and both plug orientations.
 
-**Power screen.** VBUS joins the two lands by 0.55 mm escapes, Ø0.25 mm vias and a 0.65 mm backside link. The unchanged path near U3 still has 13.52 mm total of 0.31 mm copper. The estimated A4 and A9 paths to U3.13 are 31.7 and 35.3 mΩ respectively, excluding contact resistance. For 35 µm outer copper, the IPC-2221 empirical screen at a 10 °C rise suggests 0.369 mm for 1.16 A; 0.31 mm screens at about 1.02 A. A 0.25 mm via with assumed 20 µm plating screens at about 1.34 A. Do not infer approval for high-current mode. Widen or thermally qualify the charger-side constriction and measure drop before using that mode. Keep the default USB100 setting until the source and path are verified.
+**USB power path.** The 0.55 mm J1 connections and 0.65 mm backside link are unchanged. See [Phase 5](#phase-5--charger-input) for the updated feed to U3.
 
 | Connector contacts | PCB nets checked |
 |---|---|
@@ -171,9 +171,27 @@ Lengths sum the connected segment centrelines, including runs through D1 pads, n
 
 **Acceptance:** inspect connector seating, shell anchors, both outer ground joints and mask registration. Test charging, programming, recovery and retention with both plug orientations in the case. Pin mapping alone does not certify USB compliance.
 
+## Phase 5 — Charger input
+
+**Routing change only.** Replaced all twelve 0.31 mm VBUS segments with seven 0.65 mm segments between the transition at (18.795, 96.3375) and the side of U3 pin 13. Verified the apertures and endpoints in the front and rear copper Gerbers: 13.707 mm on the front and 0.420 mm on the back. The last segment overlaps the existing input pad, not its adjacent TIMER pad. The charger-side via moved from (12.335, 87.0725) to (12.210, 86.900) mm. The 0.55 mm via diameter and 0.25 mm drill are unchanged. Coordinates are front view, Y down. Use the copper and plated drill data from the same [review package](../Fabrication-Review/SF_Talkie_Gerber_Excellon.zip).
+
+| Check | Phase 4 | Phase 5 |
+|---|---:|---:|
+| Charger-side series trace width | 0.31 mm | 0.65 mm |
+| Minimum series trace from J1 to U3 | 0.31 mm | 0.55 mm at J1 |
+| Estimated A4 / A9 to U3.13 resistance | 31.7 / 35.3 mΩ | 21.8 / 25.4 mΩ |
+| Estimated A4 / A9 drop at 1.158 A | 36.7 / 40.9 mV | 25.2 / 29.4 mV |
+| Estimated rise of the replaced trace at 1.158 A | 13.3 °C | 3.9 °C |
+
+Resistance estimates include three via transitions per path; they exclude the cable, contacts and ground return. Each drop assumes one leg supplies the load. The narrower C7, D1 and indicator branches do not feed the full charger current. No other net's tracks or vias changed. All component positions, pads, assignments, USB data lines, outline and rules were preserved. All seven zones were refilled. KiCad 10.0.8 found no ERC or DRC errors or warnings, no opens and no parity differences. Drill comparison found only the one moved via. Mask, paste and silkscreen artwork did not change.
+
+**Engineering screen, not a measured rating.** [TI BQ24074, pp. 12–13, 21 and 40](../References/BQ24074.pdf#page=12) separates input limiting from battery charge current. With R6 at its low 1% tolerance, the programmed upper input estimate is \(1720/(1500\times0.99)=1.158\,\mathrm{A}\). For 35 µm outer copper, the legacy IPC-2221 approximation \(I=0.048\,\Delta T^{0.44} A^{0.725}\), with area in square mils, gives about 1.75 A for 0.65 mm and 1.55 A for 0.55 mm at 10 °C rise. A 0.25 mm barrel with assumed 20 µm plating screens at roughly 1.34 A by equivalent area; the trace formula is not a validated via thermal model. Confirm finished copper thickness and barrel plating. Do not infer USB or thermal certification.
+
+**Before high-current operation:** retain USB100 until the dedicated source and full path are qualified. Use a current-limited fixture and cell emulator. Check J1-to-U3 voltage drop, case temperature, both SYS output escapes and via heating under sustained combined system and charge load. The firmware setting, 0.20 mm SYS escapes and battery path are unchanged. The assembly STEP still lacks U3 and U6 models.
+
 ## Remaining DRC action plan
 
-**Status: Phase 4 CAD complete; process approval, enclosure checks and bench qualification remain open.** No rules were relaxed and no new exclusions were added.
+**Status: Phase 5 CAD complete; process approval, enclosure checks and bench qualification remain open.** No rules were relaxed and no new exclusions were added.
 
 ### Phase 3 — U1 thermal pad and antenna
 
