@@ -1,10 +1,10 @@
-# SF-Talkie V1.0 · Two DRC warnings open · SW1 and all three ERC warnings resolved
+# SF-Talkie V1.0 · Phase 3 · one DRC warning open (J1)
 
-**Integrated front-panel revision · Sherif Fathy · 25 December 2026**
+**Integrated front-panel revision · Sherif Fathy · 29 December 2026**
 
 **Current scope:** [seven-sheet schematic](../KiCad/SF_Talkie.kicad_sch), [front-panel PCB](../KiCad/SF_Talkie.kicad_pcb) and [engineering guide](../READ_ME_FIRST.md). The pinned [original review revision](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a) is historical.
 
-> **Prototype hold.** Phase 1 closed the power-label findings. Phase 2 closed DRC-02 by assigning the local SW1 edge footprint. U1 and J1 remain open. No rules or exclusions changed. Electrical agreement is not assembly or regulatory approval.
+> **Prototype hold.** Phase 1 closed the power-label findings. Phase 2 closed DRC-02 by assigning the local SW1 edge footprint. Phase 3 resolved U1’s KiCad library mismatch with a prototype-specific footprint. J1 remains the only DRC warning. U1 manufacturing acceptance is still open. No rules or exclusions changed. Electrical agreement is not assembly or regulatory approval.
 
 ## Decision register
 
@@ -15,7 +15,7 @@ Risk is an engineering assessment, not KiCad's severity. The three ERC entries w
 | ERC-01 | GND | Closed | 27 local names replaced by power symbols | Keep one common return. |
 | ERC-02 | +3V3 | Closed | 3 local names replaced by power symbols | J4, J5 and TP2 verified. |
 | ERC-03 | +4V | Closed | 2 local names replaced by power symbols | U2 and TP10 verified. |
-| DRC-01 | U1 | Medium | 12 larger plated holes in the ground pad; two removed front silkscreen strokes | Confirm via treatment and stencil with assembler. |
+| DRC-01 | U1 | CAD closed, DFM open | Segmented solder mask, reduced paste and edge-safe artwork | Approve hole treatment, mask registration, stencil and first article. |
 | DRC-02 | SW1 | Closed | Local footprint; three residual off-board strokes removed | Confirm physical actuator travel in the enclosure. |
 | DRC-03 | J1 | Medium–high | Two physical USB ground lands shortened, affecting four pad IDs | Check 1.075 mm edge offset and qualify land tolerances before ordering. |
 
@@ -24,10 +24,10 @@ Risk is an engineering assessment, not KiCad's severity. The three ERC entries w
 | Check | Result at the reviewed revision |
 |---|---|
 | [Electrical rules](ERC.json) | 7 sheets, 0 errors, 0 warnings |
-| [PCB design rules](DRC.json) | 0 errors, 2 warnings: U1 and J1 (`lib_footprint_mismatch`) |
+| [PCB design rules](DRC.json) | 0 errors, 1 warning: J1 (`lib_footprint_mismatch`) |
 | Unconnected PCB items / schematic parity discrepancies | 0 / 0 |
 | Schematic netlist vs. PCB | 104 nets, 429 distinct reference/pin assignments, 157 components; no mismatch |
-| Silkscreen findings | No KiCad silkscreen violations. The front Gerber retains a U1 off-board line. SW1 now prints entirely within the profile. |
+| Silkscreen findings | No KiCad silkscreen violations. The front Gerber has no remaining U1 or SW1 strokes beyond the right edge. |
 
 The latest KiCad 10.0.8 check included a zone refill in memory and schematic parity. The DRC warnings match the saved report. Inspect the actual land pattern, connector support and fabrication output in addition to the DRC results.
 
@@ -75,43 +75,41 @@ Coordinates are in millimetres on the previous A1 schematic. Use the connected p
 |---|---|---|
 | J1 · USB-C | Board bottom Y = 110.000 mm, footprint PCB-edge guide Y = 111.075 mm. The difference is **1.075 mm**. | This is a mechanical discrepancy, not another DRC error. Check the GCT board-edge datum, front-panel opening, plug insertion and shell anchor support before approving the placement. Do not move it on this measurement alone. |
 | U1 · ground pad | The annular ring is 0.175 mm. Filling and capping are not specified as enabled in board setup. | Obtain explicit via treatment and stencil acceptance. A drill file or tenting preference does not establish filling. |
-| U1 · legend | A remaining front silkscreen line is at X = 61.15 mm, beyond the 55 mm outline. | Trim the external artwork in the approved local footprint; preserve the antenna keepout. |
+| U1 · legend | Phase 3 removed the off-board line at X 61.15 mm. Pin 1 and the four-layer keepout remain unchanged. | Verify case and battery clearances. |
 | SW1 · actuator | Phase 2 removed three front legend strokes at X = 55.52–55.73 mm. The actuator outline still extends approximately 0.65 mm beyond the edge. | Check the actual actuator in the case. No change to the component body or outline. |
 
 ## DRC · Board versus library
 
-The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** SW1 now uses the local library. The U1 and J1 identifiers below remain proposals only.
+The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** SW1 and U1 now use the local library. J1 remains a proposal only.
 
 ### DRC-01 · U1 — ESP32-S3-WROOM-1-N8
 
-**Position:** (48.25, 81.00). **Library:** `RF_Module:ESP32-S3-WROOM-1`.
+**KiCad mismatch resolved; fabrication and assembly process NOT signed off.** [Project footprint](../KiCad/SF_Talkie.pretty/ESP32_S3_WROOM_1_025.kicad_mod) `SF_Talkie:ESP32_S3_WROOM_1_025`, [sheet 04](../KiCad/04_Controller.kicad_sch). Top side, X 48.25 mm, Y 81 mm, rotation −90°. MPN unchanged. This is not a vendor-approved pattern or a claim of improved operating temperature.
 
-| Feature | Stock | Board |
+![U1 ground pad, overlay derived from CAM and coordinates for 12 plated holes](U1_Thermal_CAM.png)
+
+| Feature | Phase 2 PCB | Phase 3 PCB |
 |---|---|---|
-| Peripheral pads | 40 | Same positions, dimensions and numbering |
-| Plated thermal holes on GND pad 41 | 12, Ø0.20 mm | 12, Ø0.25 mm |
-| Thermal hole land diameter | 0.60 mm | 0.60 mm |
-| Central copper | Continuous 3.9 mm square | Same |
-| Stencil | Nine 0.9 mm square apertures | Same |
-| Footprint line primitives | 20 | 18; two antenna-end front silkscreen lines removed |
+| Edge contacts, pins 1–40 | 1.50 × 0.90 mm, 1.27 mm pitch | Unchanged; all 40 pad records compared |
+| GND pin 41 | Continuous 3.90 mm square copper | Same ground spreader and net |
+| Thermal holes | Twelve plated Ø0.25 mm, Ø0.60 mm lands | Same X/Y and drill size, between windows, with no dedicated mask openings |
+| Front mask | Large opening over pad and holes | Nine 0.90 mm square openings on 1.40 mm pitch, spanning 3.70 mm |
+| Front paste | Nine 0.90 mm squares | Nine centered 0.80 mm squares, inset 0.05 mm per side |
+| Legend | One remaining stroke beyond the right edge | Removed. Pin 1 triangle retained. |
 
-The project minimum through-hole diameter is 0.25 mm. Restoring the original holes would put them below this setting. Nominal annular ring, compared with the 0.125 mm configured minimum:
+**Design intent.** [Espressif v1.8, pp. 10–12, 41–42 and 45](../References/ESP32-S3-WROOM-1.pdf#page=45) identifies pin 41 as ground. Figure 11-1 shows nine copper islands and twelve interstitial holes. We chose continuous ground copper with mask-defined solder sites on that pattern, **not** nine isolated copper islands. This keeps the existing heat-spreading copper and ground connections while placing a nominal mask dam between solder sites and holes. The mask-defined method and paste reduction are project engineering choices, not specified by Espressif. Its p. 41 notes that soldering the EPAD is optional and too much paste can lift the module.
 
-$$
-r = \frac{0.60-0.25}{2} = 0.175\ \mathrm{mm},\qquad r-0.125 = 0.050\ \mathrm{mm}.
-$$
+**Nominal geometry, not tolerance guarantees:** the hole annular ring is 0.175 mm. Nearest hole-edge to exposed opening is 0.125 mm; nearest hole-edge to stencil opening is 0.175 mm. The mask web between adjacent openings is 0.50 mm. RF ground and switching loops were not rerouted.
 
-**Separate assembly issue:** [Espressif module datasheet v1.8, Figure 11-1, p. 45](../References/ESP32-S3-WROOM-1.pdf#page=45) shows a segmented copper pattern spanning about 3.7 mm. Both stock and board use continuous copper with segmented paste. These are not identical to the illustration. The nominal aperture area relative to the central copper area is
+- Exposed solderable area: 7.29 mm². Stencil opening area: 5.76 mm², down 21.0% from Phase 2. At equal stencil thickness, actual transferred paste volume still depends on release, printing and process.
+- Paste is 79.0% of the **new exposed area**, or 37.9% of the **unchanged 15.21 mm² copper area**. The former 47.9% used copper as the denominator. Do not compare 79.0% directly to 47.9%.
+- The antenna keepout still covers all four copper layers at X 55–76 and Y 57–105 mm. The nominal antenna overhang is 6 mm beyond the right edge. Check 15 mm clearance from surrounding hardware in the housing per the [Espressif layout guide, PDF p. 33](../References/ESP32-S3-guidelines.pdf#page=33).
 
-$$
-\frac{9(0.9\ \mathrm{mm})^2}{(3.9\ \mathrm{mm})^2}\times100\% \approx 47.9\%.
-$$
+**Send the [hole map](U1_Thermal_CAM.png) with the [CAM review package](../Fabrication-Review/SF_Talkie_Gerber_Excellon.zip).** Request a quote and written confirmation for selective epoxy filling, planarization and copper capping of these 12 positions, or a qualified alternative with equivalent control of solder loss. The files use 0.25 mm **plated component drills** at U1, not routed vias. Other board vias share the diameter. Identify by coordinates, not by drill size alone. The mask files request no openings on these bores; this does not prove tenting or filling. The board-wide filling and capping defaults were deliberately not changed. See [JLCPCB via treatments](https://jlcpcb.com/blog/five-via-finishes).
 
-This is not a measurement of deposited solder or voiding. The [CAM archive](../Fabrication-Review/SF_Talkie_Gerber_Excellon.zip) contains 12 plated 0.25 mm component drills and nine front paste windows at U1. A drill file alone does not specify filling or capping. Ask the fabricator and assembler to approve exposed-pad copper, via treatment, paste and stencil thickness. Assess solder loss and voids on the first build, using X-ray where appropriate.
+**Hold before tooling:** confirm drill registration and mask tolerances against the 0.125 mm nominal gap; qualify the stencil thickness, 0.80 mm aperture choice, solder volume and cap planarity. Plan assembly so U1 sees one reflow only per [Espressif p. 47](../References/ESP32-S3-WROOM-1.pdf#page=47). Inspect first articles for lift, all perimeter joints, EPAD voids and solder loss; use X-ray where appropriate. Check heat rise and RF performance in the housing.
 
-**Antenna:** the right edge is at X 55. The footprint keepout covers X 55–76 and Y 57–105 on all four copper layers, with tracks, vias, pads, pours and footprints prohibited there. This preserves the off-board antenna intent. It is not evidence of enclosure clearance: check the cell, wiring, case and metal fasteners with the actual module. See [Espressif hardware guidelines, p. 33](../References/ESP32-S3-guidelines.pdf#page=33).
-
-**After approval:** preserve the approved geometry as `SF_Talkie:ESP32_S3_WROOM_1_025`, or revise it to the agreed process and recheck pad 41, keepout and CAM.
+**Verified digitally:** DRC with zone refill and parity; unchanged 104 nets and 429 assigned pin IDs. The updated mask, paste and silkscreen were checked in the exported Gerbers. All four copper plots, both drill outputs, board profile and all other layer plots matched Phase 2 after removing date metadata. All 129 SMD placements are the same except U1's package name. Verify the assembler's pad-centre convention for the offset U1 origin before ordering.
 
 ### DRC-02 · SW1 — C&K / Littelfuse PCM12SMTR
 
@@ -169,16 +167,14 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 
 ## Remaining DRC action plan
 
-**Status: Phase 2 complete. Phases 3 and 4 are proposed, not applied.** Both warnings are `lib_footprint_mismatch`. They flag differences from stock footprints, not short circuits. A project-library match would clear the software warning, but it would not prove solderability or mechanical fit. Keep the prototype hold in place.
-
-Baseline: [Phase 2 board](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/KiCad/SF_Talkie.kicad_pcb) · [DRC](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Validation/DRC.json) · [ERC](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Validation/ERC.json) · [CAM review package](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/blob/90026dc4ab8914ee601a6655326b904e40a7e128/SF-Talkie/Fabrication-Review/SF_Talkie_Gerber_Excellon.zip). Start U1 first to minimize routing disruption. Request both supplier reviews in parallel; J1 has the higher mechanical risk.
+**Status: Phase 3 CAD complete; U1 process qualification and Phase 4 still pending.** No rules were relaxed and no new exclusions were added.
 
 ### Phase 3 — U1 thermal pad and antenna
 
-- [ ] **Compare the land patterns.** Check pad 41 against [Espressif Figure 11-1, p. 45](../References/ESP32-S3-WROOM-1.pdf#page=45). The current 3.9 mm square continuous copper with nine paste apertures differs from the segmented pattern shown by Espressif. Preserve all 40 edge contacts, pad numbering and the ground net.
-- [ ] **Request a process decision.** Provide the board fabricator and assembler with the twelve 0.25 mm plated holes on 0.60 mm lands, the 0.175 mm nominal ring, and nine 0.90 mm square paste apertures (47.9% nominal coverage). Ask for the approved fill/cap process, stencil thickness and paste pattern, plus an inspection plan for solder loss and voids. Record any required dimensions before changing the land pattern. Do not assume that tenting is filling.
-- [ ] **Check the edge.** Remove only the remaining external U1 legend line at X 61.15 mm. Keep the module position, off-board antenna area and keepout on all four copper layers. Confirm clearance to the enclosure, cell and cables.
-- [ ] **Assign the approved version.** If 0.25 mm drills are accepted, use `SF_Talkie:ESP32_S3_WROOM_1_025` on [sheet 04](../KiCad/04_Controller.kicad_sch) and the PCB. Otherwise revise the geometry and name together. Compare the new footprint against the accepted drawing and inspect the regenerated copper, paste, mask and drill files.
+- [x] Preserve the 40 perimeter pads, GND pad 41, all twelve thermal drills and the four-layer antenna keepout.
+- [x] Add the local U1 footprint with segmented mask, reduced paste and no overhanging legend. Assign it on sheet 04 and the PCB. Verify the Gerbers, drills and KiCad checks.
+- [ ] Obtain written fabricator and assembler acceptance of the selective fill/cap, registration, stencil and reflow plan. Use the [marked hole map](U1_Thermal_CAM.png).
+- [ ] Check solder joints, temperature and enclosure clearance on a physical sample. No measured results are claimed.
 
 ### Phase 4 — J1 USB-C land pattern and placement
 
@@ -189,7 +185,7 @@ Baseline: [Phase 2 board](https://github.com/engsheriffathymohamed/Smart_Walkie_
 
 ### Acceptance after each phase
 
-| Check | Phase 2 verified | Phase 3 target | Phase 4 target |
+| Check | Phase 2 verified | Phase 3 CAD verified | Phase 4 target |
 |---|---|---|---|
 | ERC errors / warnings | 0 / 0 | 0 / 0 | 0 / 0 |
 | DRC errors / warnings | 0 / 2 (U1, J1) | 0 / 1 (J1) | 0 / 0 |
@@ -203,7 +199,8 @@ For each phase, retain the approved drawing or written process decision, CAD dif
 - [x] **Schematic:** all 32 local power labels replaced. Seven-sheet netlist and board parity checked. No ERC warnings or errors remain.
 - [x] **SW1:** edge footprint assigned, all 104 nets and 429 pin IDs preserved. ERC, DRC, schematic parity and the exported switch legend rechecked. No other component assignment changed.
 - [ ] **Manufacturing:** obtain fabricator/assembler acceptance of U1 and J1, including stencil and hole tolerances. Check SW1 travel in the enclosure. If a change is required, repeat the appropriate clearance and routing reviews.
-- [ ] **U1 / J1 libraries:** capture each approved footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
+- [x] **U1 library:** footprint assigned and artwork verified. This closes only the library warning.
+- [ ] **J1 library:** capture the agreed footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
 - [ ] **After board changes:** rerun ERC, refill all zones, rerun DRC with schematic parity, and review the ignored-check lists. Target zero errors, zero warnings, zero unconnected items and zero parity differences **without** making the rules more permissive. Archive the new reports against the exact revision tested. Re-export and inspect affected CAM, placement and assembly data.
 - [ ] **Prototype:** record the actual parts, hardware revision, photos, measurements and test conditions before marking mechanical or electrical items passed.
 

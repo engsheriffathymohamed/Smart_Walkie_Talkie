@@ -10,7 +10,7 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Phase 2 · Seven-sheet revision
+## Phase 3 · Seven-sheet revision
 
 **[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
 
@@ -31,23 +31,20 @@ Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire
 | KiCad 10.0.8 check | Result |
 |---|---|
 | [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
-| [DRC](SF-Talkie/Validation/DRC.json) | Zero errors; two footprint-library warnings (U1 and J1). No unrouted items or parity differences. |
+| [DRC](SF-Talkie/Validation/DRC.json) | Zero errors; one footprint-library warning (J1). No unrouted items or parity differences. |
 | Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Sheet links and local net paths were updated without moving copper. |
 
 **SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
-### Next hardware decisions
+### Phase 3 · ESP32-S3 thermal pad
 
-The [Phase 3 and 4 action plan](SF-Talkie/Validation/ERC_DRC_REVIEW.md#remaining-drc-action-plan) separates KiCad warning closure from manufacturing approval. **Both footprint warnings remain open.**
+**U1’s KiCad mismatch is resolved. Manufacturing approval is still pending.** The [local U1 footprint](SF-Talkie/KiCad/SF_Talkie.pretty/ESP32_S3_WROOM_1_025.kicad_mod) is assigned on sheet 04 and the PCB. Pad 41 keeps the continuous ground copper and twelve 0.25 mm plated holes. Nine 0.90 mm solder-mask openings and nine centered 0.80 mm paste apertures replace the previous pattern. The off-board U1 legend was removed without changing the antenna keepout or routing.
 
-| Phase | Item | Needed before changing the footprint |
-|---|---|---|
-| 3 | U1 · ESP32-S3 | Confirm thermal-pad copper, via treatment and stencil; preserve the antenna keepout. |
-| 4 | J1 · USB-C | Verify ground-land tolerances and the 1.075 mm edge-guide offset against the connector and enclosure. |
+[View the marked thermal-hole map](SF-Talkie/Validation/U1_Thermal_CAM.png) · [Read the verification and manufacturing checklist](SF-Talkie/Validation/ERC_DRC_REVIEW.md#remaining-drc-action-plan)
 
-Do not bulk-refresh the two footprints from stock libraries or relax clearance rules. The proposed one-warning and zero-warning milestones are targets, not current results.
+Before ordering, confirm selective hole filling and capping, mask registration, stencil thickness and the first-article inspection plan. The design change is not a measured thermal result. **Phase 4 remains open:** verify J1’s USB-C ground lands and the 1.075 mm edge-guide offset against the actual connector and enclosure before changing that footprint.
 
-The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placement, fabrication review data, schematic PDF and reports reflect Phase 2. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
+The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placement, fabrication review data, schematic PDF and reports reflect Phase 3. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
 
 ## Project files
 

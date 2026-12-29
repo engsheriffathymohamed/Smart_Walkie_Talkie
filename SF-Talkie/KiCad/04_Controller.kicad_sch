@@ -2028,7 +2028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "SF_Talkie:ESP32_S3_WROOM_1_025"
 			(at 132.08 82.55 0)
 			(effects
 				(font
@@ -9368,7 +9368,7 @@
 		)
 		(uuid "8be7bfa9-7e6c-4f61-8357-db035822e11e")
 	)
-	(text "ASSEMBLY   /   U1 pad 41: twelve 0.25 mm plated holes and nine paste windows. Review filling and paste. Keep the right edge clear."
+	(text "U1.41   /   12 plated Ø0.25 mm holes. Nine 0.90 mm mask and 0.80 mm paste squares. Confirm fill and stencil. Keep the antenna clear."
 		(at 19 282 0)
 		(effects
 			(font
