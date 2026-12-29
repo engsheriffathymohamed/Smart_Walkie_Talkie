@@ -1,40 +1,54 @@
 # SF-Talkie | Smart Walkie Talkie
 
-**V1.0 UHF prototype** · Designed by Sherif Fathy
+**V1.0 UHF prototype** · Designed by Sherif Fathy · KiCad 10.0.8
 
-A pair of identical half-duplex analog handheld radios built around the ESP32-S3-WROOM-1 and NiceRF SA818S-U. The board is 55 × 110 mm, four layers, with a protected 1S battery interface and USB-C.
+**PCB routing: 100% complete** · **Six of six CAD phases complete** · **Fabrication on hold**
 
-> **Engineering review only — not approved for production.** The firmware is uncompiled and untested. All 16 presets are empty and transmission is locked. Read the [engineering and safety notes](SF-Talkie/READ_ME_FIRST.md) before ordering parts, connecting a battery or testing RF.
+The [saved PCB check](SF-Talkie/Validation/DRC.json) reports **0 unrouted connections** and **0 schematic parity differences**. The percentage measures routing only, not manufacturing approval, firmware readiness or physical testing.
+
+[Fabrication review note (PDF)](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf) · [Seven schematic PNGs](#schematic-sheets) · [Project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) · [Validation results](#validation-and-release-holds)
+
+Each handset uses a 55 × 110 mm, four-layer board with an ESP32-S3-WROOM-1, a NiceRF SA818S-U analog FM module, a protected single-cell battery interface and USB-C. Two identical handsets form a pair.
+
+> **Engineering review only.** Do not order or assemble boards until the fabricator and project engineer have approved the process. The prototype has not been bench-tested. Firmware is uncompiled, the 16 channel presets are empty and transmission is locked. Read the [engineering and safety notes](SF-Talkie/READ_ME_FIRST.md) first.
 
 | Front | Back |
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Phase 6 · Seven-sheet revision
+## Schematic sheets
 
-**[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
+[Seven-page PDF](SF-Talkie/Engineering/SF_Talkie.pdf) · [All PNGs](SF-Talkie/Engineering/Schematic_PNG/) · [Contact sheet](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png) · [Editable KiCad project](SF-Talkie/KiCad/SF_Talkie.kicad_pro)
 
-Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire KiCad folder in place. The root sheet connects six editable subsystem sheets. Each includes explanatory notes, signal names and checks to perform on a prototype.
+Select a preview to open the full **4961 × 3508 px** sheet. The seven 300 dpi images are separate exports of the A3 schematic. Keep the KiCad folder together when editing the project.
 
-| Page | Editable schematic | Contents |
-|---|---|---|
-| 01 | [System overview](SF-Talkie/KiCad/SF_Talkie.kicad_sch) | Power and voice paths, battery estimates and safety limits |
-| 02 | [Supply](SF-Talkie/KiCad/02_Supply.kicad_sch) | USB-C, BQ24074, MAX17048 and protected pack interface |
-| 03 | [Regulators](SF-Talkie/KiCad/03_Regulators.kicad_sch) | Separate 4.0 V and 3.3 V converters and stability checks |
-| 04 | [Controller](SF-Talkie/KiCad/04_Controller.kicad_sch) | ESP32-S3, GPIO map, controls, USB and OLED |
-| 05 | [Radio](SF-Talkie/KiCad/05_Radio.kicad_sch) | SA818S-U, UART readback, power selection and TX interlock |
-| 06 | [Audio](SF-Talkie/KiCad/06_Audio.kicad_sch) | Mic bias, passive AC simulation, volume and isolated speaker output |
-| 07 | [Service](SF-Talkie/KiCad/07_Service.kicad_sch) | TP1–TP16 coordinates, first-power sequence and RF dummy load |
+| Preview | Sheet and files | Contents |
+|:---:|---|---|
+| <a href="SF-Talkie/Engineering/Schematic_PNG/01_System_Overview.png"><img src="SF-Talkie/Engineering/Schematic_PNG/01_System_Overview.png" width="170" alt="01 · System overview"></a> | **01 · System overview**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/01_System_Overview.png) · [KiCad](SF-Talkie/KiCad/SF_Talkie.kicad_sch) | Power and voice paths, battery estimates and safety limits |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/02_Supply.png"><img src="SF-Talkie/Engineering/Schematic_PNG/02_Supply.png" width="170" alt="02 · USB-C, charging and cell monitoring"></a> | **02 · Supply**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/02_Supply.png) · [KiCad](SF-Talkie/KiCad/02_Supply.kicad_sch) | USB-C, BQ24074 charger, MAX17048 fuel gauge and battery pack |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/03_Regulators.png"><img src="SF-Talkie/Engineering/Schematic_PNG/03_Regulators.png" width="170" alt="03 · Regulated supplies"></a> | **03 · Regulators**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/03_Regulators.png) · [KiCad](SF-Talkie/KiCad/03_Regulators.kicad_sch) | 4.0 V and 3.3 V converters, feedback and stability checks |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/04_Controller.png"><img src="SF-Talkie/Engineering/Schematic_PNG/04_Controller.png" width="170" alt="04 · Controller, display and controls"></a> | **04 · Controller**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/04_Controller.png) · [KiCad](SF-Talkie/KiCad/04_Controller.kicad_sch) | ESP32-S3, GPIO assignments, USB, display and controls |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/05_Radio.png"><img src="SF-Talkie/Engineering/Schematic_PNG/05_Radio.png" width="170" alt="05 · UHF transceiver and transmit interlock"></a> | **05 · Radio**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/05_Radio.png) · [KiCad](SF-Talkie/KiCad/05_Radio.kicad_sch) | SA818S-U, UART readback, power selection and transmit interlock |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/06_Audio.png"><img src="SF-Talkie/Engineering/Schematic_PNG/06_Audio.png" width="170" alt="06 · Voice input and speaker output"></a> | **06 · Audio**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/06_Audio.png) · [KiCad](SF-Talkie/KiCad/06_Audio.kicad_sch) | Electret bias, audio filters and bridge speaker output |
+| <a href="SF-Talkie/Engineering/Schematic_PNG/07_Service.png"><img src="SF-Talkie/Engineering/Schematic_PNG/07_Service.png" width="170" alt="07 · Service connections and first power"></a> | **07 · Service**<br>[Full PNG](SF-Talkie/Engineering/Schematic_PNG/07_Service.png) · [KiCad](SF-Talkie/KiCad/07_Service.kicad_sch) | TP1–TP16 locations, first power and RF dummy-load procedure |
+
+The [63-file project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) and its fabrication archive remain byte-for-byte identical to the revisions in the [release note](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf). The individual PNGs and the release note are available separately in this repository.
 
 ## Validation and release holds
 
 | KiCad 10.0.8 check | Result |
 |---|---|
-| [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
+| [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. |
 | [DRC](SF-Talkie/Validation/DRC.json) | Zero errors, zero warnings, zero unrouted items and zero schematic parity differences. |
 | Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 6 preserved all pin assignments and component positions. |
 
-**SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
+### Phase 1 · Schematic power symbols
+
+Replaced 27 GND, three +3V3 and two +4V local labels with power symbols. The seven linked sheets retain the original electrical connections.
+
+### Phase 2 · Power switch
+
+The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
 ### Phase 3 · ESP32-S3 thermal pad
 
@@ -69,4 +83,4 @@ The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, 
 - [Electrical calculations](SF-Talkie/Engineering/SF_Talkie_Electrical_V1.0.xlsx) · [Reference documents](SF-Talkie/References/) · [Prototype procedure](SF-Talkie/READ_ME_FIRST.md)
 - [ESP-IDF source](SF-Talkie/Firmware/) · [Empty channel table and transmit lock](SF-Talkie/Firmware/main/channels.h)
 
-The two older ZIPs on this branch are historical, pre-front-panel snapshots. Do not use them for this revision. Manufacturer reference documents belong to their respective publishers.
+The engineering and UHF prototype ZIPs are historical, pre-front-panel snapshots. Do not use them for this revision. Manufacturer reference documents belong to their respective publishers.
