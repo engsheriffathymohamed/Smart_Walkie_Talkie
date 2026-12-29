@@ -1,10 +1,10 @@
-# SF-Talkie V1.0 · Phase 3 · one DRC warning open (J1)
+# SF-Talkie V1.0 · Phase 4 · all six original CAD warnings resolved
 
 **Integrated front-panel revision · Sherif Fathy · 29 December 2026**
 
 **Current scope:** [seven-sheet schematic](../KiCad/SF_Talkie.kicad_sch), [front-panel PCB](../KiCad/SF_Talkie.kicad_pcb) and [engineering guide](../READ_ME_FIRST.md). The pinned [original review revision](https://github.com/engsheriffathymohamed/Smart_Walkie_Talkie/commit/85fa694a91148c6ded26cf0192d60a7cb227426a) is historical.
 
-> **Prototype hold.** Phase 1 closed the power-label findings. Phase 2 closed DRC-02 by assigning the local SW1 edge footprint. Phase 3 resolved U1’s KiCad library mismatch with a prototype-specific footprint. J1 remains the only DRC warning. U1 manufacturing acceptance is still open. No rules or exclusions changed. Electrical agreement is not assembly or regulatory approval.
+> **Prototype hold.** The power labels, SW1, U1 and J1 now pass the configured KiCad checks. No rules or exclusions changed. The footprints are engineering proposals, not qualified production parts. U1 and J1 require process approval and the case still needs a fit check.
 
 ## Decision register
 
@@ -17,19 +17,19 @@ Risk is an engineering assessment, not KiCad's severity. The three ERC entries w
 | ERC-03 | +4V | Closed | 2 local names replaced by power symbols | U2 and TP10 verified. |
 | DRC-01 | U1 | CAD closed, DFM open | Segmented solder mask, reduced paste and edge-safe artwork | Approve hole treatment, mask registration, stencil and first article. |
 | DRC-02 | SW1 | Closed | Local footprint; three residual off-board strokes removed | Confirm physical actuator travel in the enclosure. |
-| DRC-03 | J1 | Medium–high | Two physical USB ground lands shortened, affecting four pad IDs | Check 1.075 mm edge offset and qualify land tolerances before ordering. |
+| DRC-03 | J1 | CAD closed, DFM open | Project footprint, relieved ground corners and corrected edge datum | Approve tolerances and stencil, then check enclosure, mating and USB in both orientations. |
 
 ## What was checked
 
 | Check | Result at the reviewed revision |
 |---|---|
 | [Electrical rules](ERC.json) | 7 sheets, 0 errors, 0 warnings |
-| [PCB design rules](DRC.json) | 0 errors, 1 warning: J1 (`lib_footprint_mismatch`) |
+| [PCB design rules](DRC.json) | 0 errors, 0 warnings; the J1 library mismatch is cleared |
 | Unconnected PCB items / schematic parity discrepancies | 0 / 0 |
 | Schematic netlist vs. PCB | 104 nets, 429 distinct reference/pin assignments, 157 components; no mismatch |
 | Silkscreen findings | No KiCad silkscreen violations. The front Gerber has no remaining U1 or SW1 strokes beyond the right edge. |
 
-The latest KiCad 10.0.8 check included a zone refill in memory and schematic parity. The DRC warnings match the saved report. Inspect the actual land pattern, connector support and fabrication output in addition to the DRC results.
+KiCad 10.0.8 saved seven refilled zones. A second run on the published files checked all sheets, the PCB, the project footprint library and schematic parity. The exported netlist has the same pin groups as Phase 3; only the J1 footprint assignment changed. Ignored checks are listed below.
 
 ## ERC-01 to ERC-03 · Closed in Phase 1
 
@@ -73,14 +73,14 @@ Coordinates are in millimetres on the previous A1 schematic. Use the connected p
 
 | Item | Measurement | Required follow-up |
 |---|---|---|
-| J1 · USB-C | Board bottom Y = 110.000 mm, footprint PCB-edge guide Y = 111.075 mm. The difference is **1.075 mm**. | This is a mechanical discrepancy, not another DRC error. Check the GCT board-edge datum, front-panel opening, plug insertion and shell anchor support before approving the placement. Do not move it on this measurement alone. |
+| J1 · USB-C | Board bottom and J1 edge guide both at Y = 110.000 mm. Front slots at Y = 107.400 mm. | Confirm plug seating and shell support with the finished case; the former 1.075 mm projection is removed. |
 | U1 · ground pad | The annular ring is 0.175 mm. Filling and capping are not specified as enabled in board setup. | Obtain explicit via treatment and stencil acceptance. A drill file or tenting preference does not establish filling. |
 | U1 · legend | Phase 3 removed the off-board line at X 61.15 mm. Pin 1 and the four-layer keepout remain unchanged. | Verify case and battery clearances. |
 | SW1 · actuator | Phase 2 removed three front legend strokes at X = 55.52–55.73 mm. The actuator outline still extends approximately 0.65 mm beyond the edge. | Check the actual actuator in the case. No change to the component body or outline. |
 
 ## DRC · Board versus library
 
-The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** SW1 and U1 now use the local library. J1 remains a proposal only.
+The comparisons below use the installed KiCad libraries and footprint-local coordinates after accounting for placement and rotation. PCB locations are from the upper left, in millimetres. A mismatch records a difference, not necessarily an error in the board. **Do not bulk-refresh these footprints from the stock libraries.** SW1, U1 and J1 use the project library.
 
 ### DRC-01 · U1 — ESP32-S3-WROOM-1-N8
 
@@ -127,33 +127,39 @@ The [PCM series datasheet, pp. 1–2](../References/PCM12.pdf#page=2) gives a 0.
 
 ### DRC-03 · J1 — GCT USB4105-GF-A
 
-**Position:** (27.50, 107.40). **Library:** `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`.
+**Phase 4 · CAD resolved; assembly qualification pending.** [Local footprint](../KiCad/SF_Talkie.pretty/USB4105_GF_A_Rev1.kicad_mod) · [sheet 02](../KiCad/02_Supply.kicad_sch) · [GCT USB4105, B4, sheet 1](../References/USB4105dwg.pdf#page=1) · [CAM for review](../Fabrication-Review/SF_Talkie_Gerber_Excellon.zip).
 
-This is the first manufacturing question to close. The four ground pad identifiers represent **two physical lands**: A1/B12 and A12/B1. The outer lands are shorter on the locating-hole side. The opposite edge remains fixed. The data, CC, VBUS, shield slots and locating holes are unchanged.
+The local derivative of KiCad's `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` retains the 16 contact numbers, 12 distinct SMD lands, mechanical pads, edge guide and 3D link. The two paired ground lands have one mirrored, locator-facing 0.27 mm chamfer each. This is a **project deviation** from GCT's rectangular artwork, not an approved vendor land pattern. The three other corners retain a 0.15 mm radius. Keep the library under revision control.
 
-| Feature | Stock | Board |
+| Feature | Phase 3 | Phase 4 |
 |---|---:|---:|
-| Ground land width | 0.60 mm | 0.60 mm |
-| Ground land length | 1.15 mm | 1.10 mm |
-| Local land centre Y | −3.680 mm | −3.705 mm |
-| Rounded corner radius | 0.15 mm | 0.15 mm |
-| Locator diameter | 0.65 mm | 0.65 mm |
-| Calculated nominal land-to-hole gap | 0.1944 mm | 0.2431 mm |
-| Margin against 0.2000 mm project rule | −0.0056 mm | +0.0431 mm |
+| Body centre, mm; front, 0° | 27.500, 107.400 | 27.500, 106.325 |
+| Front slot centre to PCB edge | 1.525 mm | 2.600 mm |
+| PCB edge guide Y | 111.075 mm | 110.000 mm |
+| A1/B12 and B1/A12 land envelope | 0.60 × 1.10 mm | 0.60 × 1.15 mm |
+| Ground land centre Y | 103.695 mm | 102.645 mm |
+| Nearest nominal pad-to-locator edge | 0.2431 mm | 0.2481 mm |
 
-**Clearance calculation.** For the left land, the centre X is −3.20 and the circular locator centre is (−2.89, −2.605). The right pair is symmetric. The nearest rounded-corner centre is 0.16 mm away horizontally from the locator centre; its vertical distance is 0.65 mm stock or 0.70 mm modified. In millimetres, subtract the corner and locator radii from their centre distance:
+**CAM verification.** Front view, X right and Y down from the upper left. The bottom edge is Y 110.000. The front and rear slot centres are at X 23.18 and 31.82, Y 107.40 and 103.22 respectively. The plated slots are 0.60 × 1.40 front and 0.60 × 1.70 rear, with 1.00 × 1.80 and 1.00 × 2.10 lands. The two non-plated Ø0.65 locators are at (24.61, 103.72) and (30.39, 103.72). Excellon uses negative Y. Confirm the standard 0.95 mm stake option with the assembler. The shell slots carry front paste openings inherited from the KiCad source: confirm the stencil and soldering method, not just the outlines.
 
-$$
-g_{\mathrm{stock}}=\sqrt{0.16^2+0.65^2}-0.15-0.325\approx 0.1944\ \mathrm{mm}
-$$
+The front copper, mask and paste files contain matching mirrored aperture polygons at (24.30, 102.645) and (30.70, 102.645). Each polygon measures about 0.638 mm². Duplicate pad IDs produce coincident flashes, not extra stencil thickness. The nearest point to the left locator is the end of the chamfer at (24.33, 103.22). Subtract the hole radius from the distance to the locator centre:
 
 $$
-g_{\mathrm{board}}=\sqrt{0.16^2+0.70^2}-0.15-0.325\approx 0.2431\ \mathrm{mm}.
+g = \sqrt{0.28^2 + 0.50^2} - 0.325 = 0.24806\ \mathrm{mm}.
 $$
 
-This is a nominal geometry comparison, not a tolerance analysis or a DRC run on a substituted footprint. The [GCT USB4105 drawing, sheet 1, revision B4](../References/USB4105dwg.pdf#page=1) specifies a recommended 1.15 mm land length and a general PCB layout tolerance of ±0.05 mm. The board nominal is already at that lower limit. The positive KiCad margin does not establish process capability. Obtain written acceptance of the land, hole diameter, drill registration, mask, stencil and assembly tolerances, or revise the pattern. Do not reduce the project clearance rule to conceal a conflict.
+The nominal margin over the project 0.200 mm rule is 0.048 mm, **not** a worst-case guarantee. A rounded-rectangle-only approximation that drops the chamfer reports 0.1944 mm; native KiCad and the actual aperture polygons include the relief. GCT specifies ±0.05 mm PCB-layout tolerance. Confirm hole registration, copper etch, mask, stencil, tail coverage and solder fillets as a tolerance stack. [JLCPCB capabilities](https://jlcpcb.com/capabilities/) distinguish the 0.20 mm NPTH-to-track guide from pad-hole-to-hole spacing; ask for the actual NPTH-to-SMD-land limit and written approval of this artwork.
 
-**CAM evidence:** front copper, mask and paste show the two shortened ground lands at board coordinates (24.30, 103.695) and (30.70, 103.695). The non-plated drill file has Ø0.65 mm locators at (24.61, 104.795) and (30.39, 104.795). Stacked pad identifiers do not mean extra physical contacts or double paste thickness.
+**Local routing.** J1 moved inward by 1.075 mm. D1 moved to (27.5, 99.4); R1 and R2 to (21.1, 100.2) and (33.9, 100.2). No other component centres changed. J1 now has a visible reference; C1, C2 and nearby legends were repositioned. The two separate 5.1 kΩ pull-downs remain; no PD or automatic current detection was added. The D1 pin map matches [ST USBLC6-2, p. 1](../References/USBLC6.pdf#page=1): 1/6 DM, 3/4 DP, 2 GND, 5 VBUS. Unchanged SOT-23-6 lands are 0.60 × 1.325 mm at 2.275 mm row spacing, not the exact 0.60 × 1.20 and 2.30 mm in Fig. 19, p. 13. Check paste and soldering. D1.5 to C2.1 is about 6.93 mm by copper, through two vias. Verify suppression at the connector on hardware.
+
+| Track centreline from J1 to resistor pad 2 | D+ to R4 | D− to R3 | Difference |
+|---|---:|---:|---:|
+| A6 / A7 | 41.53 mm | 46.11 mm | 4.58 mm |
+| B6 / B7 | 40.67 mm | 43.45 mm | 2.77 mm |
+
+Lengths sum the connected segment centrelines, including runs through D1 pads, not pad-edge shortcuts. The longest skew corresponds to roughly 27 ps at 6 ps/mm versus an 83 ns full-speed bit at 12 Mbit/s. Both lines are 0.25 mm on F.Cu, without data vias. Both projected centrelines lie inside the In1 ground-zone polygon in the Gerber. The 38 opposite-side USB pour projections are not In1 trace slots. This is not an impedance or signal-integrity test; qualify 90 Ω differential, connector branches, ESD and both plug orientations.
+
+**Power screen.** VBUS joins the two lands by 0.55 mm escapes, Ø0.25 mm vias and a 0.65 mm backside link. The unchanged path near U3 still has 13.52 mm total of 0.31 mm copper. The estimated A4 and A9 paths to U3.13 are 31.7 and 35.3 mΩ respectively, excluding contact resistance. For 35 µm outer copper, the IPC-2221 empirical screen at a 10 °C rise suggests 0.369 mm for 1.16 A; 0.31 mm screens at about 1.02 A. A 0.25 mm via with assumed 20 µm plating screens at about 1.34 A. Do not infer approval for high-current mode. Widen or thermally qualify the charger-side constriction and measure drop before using that mode. Keep the default USB100 setting until the source and path are verified.
 
 | Connector contacts | PCB nets checked |
 |---|---|
@@ -163,11 +169,11 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 | A6, B6 / A7, B7 | DP / DM respectively |
 | A8, B8 | Separate intentional no-connects |
 
-**Acceptance:** check the exact receptacle on the finished board, inspect outer solder fillets and shield retention, then test programming and charging in both plug orientations and assess insertion/removal durability. Save the accepted land pattern as `SF_Talkie:USB4105_GF_A_Rev1` only after review. Pin mapping alone does not certify USB compliance.
+**Acceptance:** inspect connector seating, shell anchors, both outer ground joints and mask registration. Test charging, programming, recovery and retention with both plug orientations in the case. Pin mapping alone does not certify USB compliance.
 
 ## Remaining DRC action plan
 
-**Status: Phase 3 CAD complete; U1 process qualification and Phase 4 still pending.** No rules were relaxed and no new exclusions were added.
+**Status: Phase 4 CAD complete; process approval, enclosure checks and bench qualification remain open.** No rules were relaxed and no new exclusions were added.
 
 ### Phase 3 — U1 thermal pad and antenna
 
@@ -178,14 +184,14 @@ This is a nominal geometry comparison, not a tolerance analysis or a DRC run on 
 
 ### Phase 4 — J1 USB-C land pattern and placement
 
-- [ ] **Establish the mechanical datum first.** Compare the [GCT USB4105 drawing, sheet 1](../References/USB4105dwg.pdf#page=1) with the board profile, shell slots and connector sample. The library edge guide is 1.075 mm beyond the lower board edge. Confirm the intended projection, enclosure opening, plug seating and shell support. Do not translate the connector by the offset without checking these features.
-- [ ] **Qualify the two physical ground lands.** Ask the assembler to evaluate the 1.10 mm board length against the 1.15 mm recommendation, the 0.65 mm locating holes and the 0.2431 mm nominal copper-to-hole gap. The 0.0431 mm nominal margin over the board rule is not a worst-case tolerance calculation. Check drill registration, etching, mask, paste and outer solder fillets together.
-- [ ] **Implement only the accepted change.** Preserve the two independent CC paths, VBUS, shield and both orientations of D+ and D−. If the connector moves, review anchor slots, the ESD path to D1, pair routing over ground and the 90 Ω differential target. Assign `SF_Talkie:USB4105_GF_A_Rev1` on [sheet 02](../KiCad/02_Supply.kicad_sch) and the PCB after the mechanical review.
+- [x] **Mechanical datum in CAD.** Checked the dimension chain against the GCT sheet and the plated-slot and profile exports. Physical connector and case fit are not established.
+- [x] **Assign and check.** J1 uses the same project definition on sheet 02 and the PCB. Native ERC, refill, DRC, parity, before/after net sets, copper, mask, stencil, drills and placement data were checked.
+- [ ] **Process approval.** Obtain acceptance for the relieved ground lands, minimum gaps, locating holes and plated slots. Inspect paste on the four shell slots, stake solder fill and the ground fillets. Confirm impedance and ESD performance on the finished stack.
 - [ ] **Test the assembled connector.** Inspect the anchor and ground joints; verify charging, USB programming and recovery in both cable orientations. Document retention and insertion/removal results with the enclosure fitted.
 
 ### Acceptance after each phase
 
-| Check | Phase 2 verified | Phase 3 CAD verified | Phase 4 target |
+| Check | Phase 2 verified | Phase 3 CAD verified | Phase 4 CAD verified |
 |---|---|---|---|
 | ERC errors / warnings | 0 / 0 | 0 / 0 | 0 / 0 |
 | DRC errors / warnings | 0 / 2 (U1, J1) | 0 / 1 (J1) | 0 / 0 |
@@ -200,13 +206,13 @@ For each phase, retain the approved drawing or written process decision, CAD dif
 - [x] **SW1:** edge footprint assigned, all 104 nets and 429 pin IDs preserved. ERC, DRC, schematic parity and the exported switch legend rechecked. No other component assignment changed.
 - [ ] **Manufacturing:** obtain fabricator/assembler acceptance of U1 and J1, including stencil and hole tolerances. Check SW1 travel in the enclosure. If a change is required, repeat the appropriate clearance and routing reviews.
 - [x] **U1 library:** footprint assigned and artwork verified. This closes only the library warning.
-- [ ] **J1 library:** capture the agreed footprint in the project library and point its schematic symbol to the same definition. Compare the resulting board against the reviewed board, including pad numbers, coordinates, layers, mask, paste, keepouts, drills and silkscreen. A matching library is not proof of fit.
-- [ ] **After board changes:** rerun ERC, refill all zones, rerun DRC with schematic parity, and review the ignored-check lists. Target zero errors, zero warnings, zero unconnected items and zero parity differences **without** making the rules more permissive. Archive the new reports against the exact revision tested. Re-export and inspect affected CAM, placement and assembly data.
+- [x] **J1 library:** the local definition and instance agree; positioning, signal pairs, grounds, locators and shell features were reviewed. No positional correction has been applied to the native placement export.
+- [x] **After board changes:** refreshed ERC, DRC, schematic parity, CAM, BOM, SMD positions, STEP, renders and the schematic PDF. Zero errors, warnings, opens or parity differences under the same configured checks. STEP lacks the U3 and U6 models; check the physical clearance of both parts separately.
 - [ ] **Prototype:** record the actual parts, hardware revision, photos, measurements and test conditions before marking mechanical or electrical items passed.
 
 ### Independent release holds
 
-Closing the remaining warnings alone cannot release the product. The [project review and bench procedure](../READ_ME_FIRST.md) also requires:
+Clearing all six warnings cannot release the product. The [project review and bench procedure](../READ_ME_FIRST.md) also requires:
 
 - Verify the exact SA818S-U landing, orientation, logic levels, enclosure and antenna. Confirm R16's exact 96.0 kΩ MPN with Vishay or an authorized source. Confirm accessory dimensions and sourcing.
 - Qualify the battery protection, reverse connection behavior, NTC, charging and USB limits. Check converter stability, heating, ripple and rail droop under low-cell and peak-load conditions. Use current-limited test equipment before connecting a cell.
@@ -223,7 +229,7 @@ kicad-cli sch export netlist -o review.net SF-Talkie/KiCad/SF_Talkie.kicad_sch
 kicad-cli pcb drc --format json --severity-all --refill-zones --all-track-errors --schematic-parity -o review-drc.json SF-Talkie/KiCad/SF_Talkie.kicad_pcb
 ```
 
-Compare the netlist nodes with the board pad nets, grouping by net name and deduplicating repeated pin numbers. Compare the three embedded footprints with the stock versions in local coordinates. Check the USB ground flashes in front copper, mask and paste against the non-plated locator drill file, and U1 paste windows against the plated component drill file.
+Compare the netlist nodes with the board pad nets, grouping by net name and deduplicating repeated pin numbers. Compare the three embedded footprints with the assigned project versions in local coordinates. Check the USB ground flashes in front copper, mask and paste against the non-plated locator drill file, and U1 paste windows against the plated component drill file.
 
 The saved reports also list checks configured as ignored. These are not additional findings or checks that passed:
 

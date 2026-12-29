@@ -3232,7 +3232,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "SF_Talkie:USB4105_GF_A_Rev1"
 			(at 45.72 88.9 0)
 			(effects
 				(font
@@ -9474,7 +9474,7 @@
 		)
 		(uuid "7ee8ba32-c7ff-499a-b4a3-17b6d8d19024")
 	)
-	(text "A1/B12 and A12/B1 ground lands: 1.10 mm."
+	(text "GND: 0.60 × 1.15 mm, 0.27 mm corner cut."
 		(at 108 129.03 0)
 		(effects
 			(font
@@ -9485,7 +9485,7 @@
 		)
 		(uuid "2194db8a-681b-480c-ad41-53618c62ed57")
 	)
-	(text "Nominal locator clearance: 0.243 mm."
+	(text "Pad to locator: 0.248 mm nominal."
 		(at 108 133.41 0)
 		(effects
 			(font
@@ -9496,7 +9496,7 @@
 		)
 		(uuid "37d0c0cb-b2f6-4b6f-834a-9b350cac894e")
 	)
-	(text "Review tolerances against GCT sheet 1."
+	(text "Front slots: 2.60 mm from edge. Check fit."
 		(at 108 137.79 0)
 		(effects
 			(font
