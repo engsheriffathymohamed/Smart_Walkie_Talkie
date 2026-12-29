@@ -4,9 +4,13 @@
 
 **PCB routing: 100% complete** · **Six of six CAD phases complete** · **Fabrication on hold**
 
-The [saved PCB check](SF-Talkie/Validation/DRC.json) reports **0 unrouted connections** and **0 schematic parity differences**. The percentage measures routing only, not manufacturing approval, firmware readiness or physical testing.
+## Update summary
 
-[Fabrication review note (PDF)](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf) · [Seven schematic PNGs](#schematic-sheets) · [Project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) · [Validation results](#validation-and-release-holds)
+- **Schematic gallery:** [Browse all seven sheets](#schematic-sheets) as 300 dpi PNGs (4961 × 3508 px). Each preview links to the full image, with the editable KiCad sheet alongside it. The [seven-page PDF](SF-Talkie/Engineering/SF_Talkie.pdf) is available for printing.
+- **PCB routing:** The [saved checks](#validation-and-release-holds) show zero unrouted connections, schematic parity differences, ERC findings or DRC findings. The completion percentage applies to routing only.
+- **Manufacturing approval:** Before a prototype build, verify the SA818S-U footprint and R16 sourcing, confirm enclosure fit, and obtain written approval for the stackup, U1 thermal holes, J1 lands and assembly process. Production requires first-article testing and sign-off.
+
+[Fabrication review note (PDF)](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf) · [Project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) · [Manufacturing checklist](SF-Talkie/Validation/ERC_DRC_REVIEW.md#closure-checklist)
 
 Each handset uses a 55 × 110 mm, four-layer board with an ESP32-S3-WROOM-1, a NiceRF SA818S-U analog FM module, a protected single-cell battery interface and USB-C. Two identical handsets form a pair.
 
