@@ -10,7 +10,7 @@ A pair of identical half-duplex analog handheld radios built around the ESP32-S3
 |:---:|:---:|
 | <img src="SF-Talkie/Renders/SF_Talkie_top.png" width="300" alt="Front of the SF-Talkie PCB"> | <img src="SF-Talkie/Renders/SF_Talkie_bottom.png" width="300" alt="Back of the SF-Talkie PCB"> |
 
-## Phase 5 · Seven-sheet revision
+## Phase 6 · Seven-sheet revision
 
 **[Download the project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip)** · [Read the seven-page schematic](SF-Talkie/Engineering/SF_Talkie.pdf) · [See all pages at a glance](SF-Talkie/Engineering/SF_Talkie_7_Sheets.png)
 
@@ -32,7 +32,7 @@ Open the [KiCad 10 project](SF-Talkie/KiCad/SF_Talkie.kicad_pro) with the entire
 |---|---|
 | [ERC](SF-Talkie/Validation/ERC.json) | Seven sheets, zero errors and zero warnings. Phase 1 replaced 32 local power labels. |
 | [DRC](SF-Talkie/Validation/DRC.json) | Zero errors, zero warnings, zero unrouted items and zero schematic parity differences. |
-| Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 5 preserved all pin assignments and component positions. |
+| Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 6 preserved all pin assignments and component positions. |
 
 **SW1 resolved.** The [PCM12SMTR edge footprint](SF-Talkie/KiCad/SF_Talkie.pretty/PCM12SMTR_Edge.kicad_mod) is assigned on sheet 02 and the PCB. The three remaining off-board switch legend strokes were removed. The front Gerber now leaves 0.71 mm between the printed switch legend and the board edge. Pads, holes, routing, switch location and the mechanical actuator outline are unchanged. Confirm physical travel in the enclosure.
 
@@ -55,6 +55,10 @@ The [local GCT USB4105-GF-A footprint](SF-Talkie/KiCad/SF_Talkie.pretty/USB4105_
 The [PCB](SF-Talkie/KiCad/SF_Talkie.kicad_pcb) now uses a 0.65 mm VBUS feed to U3 pin 13 in place of the 0.31 mm section. One VBUS via moved; use the [updated copper and drill files](SF-Talkie/Fabrication-Review/SF_Talkie_Gerber_Excellon.zip) together. The USB-C pad connections remain 0.55 mm wide.
 
 The [current estimate and CAM checks](SF-Talkie/Validation/ERC_DRC_REVIEW.md#phase-5--charger-input) support the wider trace, but do not establish a measured current rating. Keep the default 100 mA mode until the source, via plating, voltage drop and temperature rise have been verified under load.
+
+### Phase 6 · U3 SYS outputs
+
+Both U3 output traces (pins 10 and 11) now use 0.65 mm rear copper instead of 0.20 mm. They join under the solder mask and retain separate solder openings and both existing vias. The [SYS review](SF-Talkie/Validation/ERC_DRC_REVIEW.md#phase-6--u3-sys-outputs) records the Gerber comparison and local clearances. The traces share copper, so their individual current estimates cannot be added. Verify current sharing, temperature rise and voltage drop under load before enabling high-current operation.
 
 The [engineering guide](SF-Talkie/READ_ME_FIRST.md) lists the other open items, including R16 sourcing, radio pin orientation, battery and regulator safety, firmware readback and prototype measurements. The panel models are provisional. The BOM, placements and schematic are unchanged from Phase 4. The workbook’s net audit retains earlier flat net names. Re-export all production data after sign-off.
 

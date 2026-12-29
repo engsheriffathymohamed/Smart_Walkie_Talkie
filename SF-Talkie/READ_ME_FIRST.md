@@ -43,7 +43,7 @@ Use the FreeCAD parameter sheet to edit the fit models. Re-export the panel STEP
 
 ## Routing checks and open issues
 
-All 157 reference-to-footprint mappings and pad nets were compared with the prior board; MPNs are unchanged. Reviewed the major signal and power routes, not each segment individually. All seven zones filled. Layer 2 has no signal tracks. The routing checker reports 587 projected crossings between the outer pours and opposite-side traces; these are not slots through layer 2. Check return paths at L3 power boundaries, particularly I²C and audio, on a test board. USB data runs on the front with no signal vias; confirm differential impedance, routing skew and connector signal quality. Nominal nearest bypass paths: U1 3.51, U2 3.82, U3 1.67, U4 and U5 1.60, U6 0.72 and U7 3.00 mm. U1 and U7 rely partly on the power plane. Check switch noise near the long microphone route. Two short 0.20 mm U3 output escapes share the SYS load; verify current sharing, temperature and drop at low cell voltage. Do not infer validated current capacity from the net-class widths.
+All 157 reference-to-footprint mappings and pad nets were compared with the prior board; MPNs are unchanged. Reviewed the major signal and power routes, not each segment individually. All seven zones filled. Layer 2 has no signal tracks. The routing checker reports 586 projected crossings between the outer pours and opposite-side traces; these are not slots through layer 2. Check return paths at L3 power boundaries, particularly I²C and audio, on a test board. USB data runs on the front with no signal vias; confirm differential impedance, routing skew and connector signal quality. Nominal nearest bypass paths: U1 3.51, U2 3.82, U3 1.67, U4 and U5 1.60, U6 0.72 and U7 3.00 mm. U1 and U7 rely partly on the power plane. Check switch noise near the long microphone route. The two 0.65 mm U3 output connections share copper and the SYS load; verify current sharing, temperature and drop at low cell voltage. Do not infer validated current capacity from the net-class widths.
 
 Long or via-heavy routes left after retrying different route orders are listed below. The central two-sided converter and button area and reserved USB lane restrict crossings. For a further spin, consider moving the control FETs or freeing a bus corridor beside the power stages. Keep USB and RF uninterrupted. Confirm reset, power sequencing and interlock behavior under injected noise before enabling TX.
 
@@ -58,6 +58,8 @@ Long or via-heavy routes left after retrying different route orders are listed b
 | /RUN | U5.14 – U4.14 | 19.42 | 52.73 | 6 |
 
 ## Native checks on this revision
+
+**Phase 6: U3 SYS outputs widened.** Both pins now use 0.65 mm rear copper to their existing vias. The [SYS routing review](Validation/ERC_DRC_REVIEW.md#phase-6--u3-sys-outputs) explains the shared copper and the remaining load tests. Use the updated fabrication review archive.
 
 **Phase 5: charger input rerouted.** The [VBUS review](Validation/ERC_DRC_REVIEW.md#phase-5--charger-input) documents the wider tracks, relocated via and current estimates. Use the new copper and drill files together. The default 100 mA input setting has not changed.
 

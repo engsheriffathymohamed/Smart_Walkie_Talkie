@@ -1,4 +1,4 @@
-# SF-Talkie V1.0 · Phase 5 · all six original CAD warnings resolved
+# SF-Talkie V1.0 · Phase 6 · all six original CAD warnings resolved
 
 **Integrated front-panel revision · Sherif Fathy · 29 December 2026**
 
@@ -187,11 +187,24 @@ Resistance estimates include three via transitions per path; they exclude the ca
 
 **Engineering screen, not a measured rating.** [TI BQ24074, pp. 12–13, 21 and 40](../References/BQ24074.pdf#page=12) separates input limiting from battery charge current. With R6 at its low 1% tolerance, the programmed upper input estimate is \(1720/(1500\times0.99)=1.158\,\mathrm{A}\). For 35 µm outer copper, the legacy IPC-2221 approximation \(I=0.048\,\Delta T^{0.44} A^{0.725}\), with area in square mils, gives about 1.75 A for 0.65 mm and 1.55 A for 0.55 mm at 10 °C rise. A 0.25 mm barrel with assumed 20 µm plating screens at roughly 1.34 A by equivalent area; the trace formula is not a validated via thermal model. Confirm finished copper thickness and barrel plating. Do not infer USB or thermal certification.
 
-**Before high-current operation:** retain USB100 until the dedicated source and full path are qualified. Use a current-limited fixture and cell emulator. Check J1-to-U3 voltage drop, case temperature, both SYS output escapes and via heating under sustained combined system and charge load. The firmware setting, 0.20 mm SYS escapes and battery path are unchanged. The assembly STEP still lacks U3 and U6 models.
+**Before high-current operation:** retain USB100 until the dedicated source and full path are qualified. Use a current-limited fixture and cell emulator. Check J1-to-U3 voltage drop, case temperature, both SYS output escapes and via heating under sustained combined system and charge load. The firmware setting and battery path are unchanged. Phase 6 widened the SYS connections. The assembly STEP still lacks U3 and U6 models.
+
+## Phase 6 — U3 SYS outputs
+
+Both BQ24074 OUT pins now reach their original SYS vias on 0.65 mm rear copper. The 0.20 mm traces were removed. The two runs are offset toward one another by 0.11 mm each to preserve clearance to pad 9 (CHG) and pad 12 (ILIM). They intentionally merge on the same net under the mask. Separate solder-mask and paste openings remain at each pad.
+
+| U3 output | Existing via centre, mm | Track width | Routed centreline length |
+|---|---|---:|---:|
+| 10 | (11.2625, 88.7500) | 0.65 mm | 0.846 mm |
+| 11 | (11.1025, 88.2500) | 0.65 mm | 1.006 mm |
+
+**Geometry and CAM.** The straight portions overlap by 0.37 mm, giving a 0.93 mm common span. Nominal clearance to the neighbouring CHG and ILIM pads is 0.16 mm versus the 0.15 mm project rule. Four 0.65 mm strokes were verified in the rear copper Gerber. The opposite copper, planes, drills, mask, paste, outline and legends did not change. Both Ø0.25 mm vias still join the In2 SYS plane. All other tracks, 412 vias, 157 component placements, footprints and the Phase 5 VBUS feed were preserved. Schematic and assembly assignments are unchanged.
+
+**Checks and limits.** KiCad 10.0.8 refilled all seven zones. The saved board has zero DRC findings, opens or parity differences. ERC found no issues on the seven sheets. The Phase 5 empirical screen for a single 0.65 mm outer conductor applies only as a sizing reference here. Do not add two independent current ratings: the copper overlaps, and SYS may also be fed by the battery. Confirm via plating, current sharing, heating and voltage drop under the maximum intended SYS load at low cell voltage, as well as while charging. No battery path, charger setting or firmware changes were made.
 
 ## Remaining DRC action plan
 
-**Status: Phase 5 CAD complete; process approval, enclosure checks and bench qualification remain open.** No rules were relaxed and no new exclusions were added.
+**Status: Phase 6 CAD complete; process approval, enclosure checks and bench qualification remain open.** No rules were relaxed and no new exclusions were added.
 
 ### Phase 3 — U1 thermal pad and antenna
 
