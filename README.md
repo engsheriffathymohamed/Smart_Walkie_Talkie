@@ -8,6 +8,19 @@
 
 **PCB routing: 100% complete** · **Six of six CAD phases complete** · **Fabrication on hold**
 
+## Table of contents
+
+- [Update summary](#update-summary)
+- [Schematic sheets](#schematic-sheets)
+- [Validation and release holds](#validation-and-release-holds)
+  - [Phase 1 · Schematic power symbols](#phase-1--schematic-power-symbols)
+  - [Phase 2 · Power switch](#phase-2--power-switch)
+  - [Phase 3 · ESP32-S3 thermal pad](#phase-3--esp32-s3-thermal-pad)
+  - [Phase 4 · J1 USB-C receptacle](#phase-4--j1-usb-c-receptacle)
+  - [Phase 5 · Charger input](#phase-5--charger-input)
+  - [Phase 6 · U3 SYS outputs](#phase-6--u3-sys-outputs)
+- [Project files](#project-files)
+
 ## Update summary
 
 - **Schematic gallery:** [Browse all seven sheets](#schematic-sheets) as 300 dpi PNGs (4961 × 3508 px). Each preview links to the full image, with the editable KiCad sheet alongside it. The [seven-page PDF](SF-Talkie/Engineering/SF_Talkie.pdf) is available for printing.
