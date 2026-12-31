@@ -12,8 +12,8 @@
 
 - [Update summary](#update-summary)
 - [Schematic sheets](#schematic-sheets)
-- [Validation and release holds](#validation-and-release-holds)
-  - [Phase 1 · Schematic power symbols](#phase-1--schematic-power-symbols)
+- [Validation & holds](#validation--holds)
+  - [Phase 1 · Power symbols](#phase-1--power-symbols)
   - [Phase 2 · Power switch](#phase-2--power-switch)
   - [Phase 3 · ESP32-S3 thermal pad](#phase-3--esp32-s3-thermal-pad)
   - [Phase 4 · J1 USB-C receptacle](#phase-4--j1-usb-c-receptacle)
@@ -24,7 +24,7 @@
 ## Update summary
 
 - **Schematic gallery:** [Browse all seven sheets](#schematic-sheets) as 300 dpi PNGs (4961 × 3508 px). Each preview links to the full image, with the editable KiCad sheet alongside it. The [seven-page PDF](SF-Talkie/Engineering/SF_Talkie.pdf) is available for printing.
-- **PCB routing:** The [saved checks](#validation-and-release-holds) show zero unrouted connections, schematic parity differences, ERC findings or DRC findings. The completion percentage applies to routing only.
+- **PCB routing:** The [saved checks](#validation--holds) show zero unrouted connections, schematic parity differences, ERC findings or DRC findings. The completion percentage applies to routing only.
 - **Manufacturing approval:** Before a prototype build, verify the SA818S-U footprint and R16 sourcing, confirm enclosure fit, and obtain written approval for the stackup, U1 thermal holes, J1 lands and assembly process. Production requires first-article testing and sign-off.
 
 [Fabrication review note (PDF)](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf) · [Project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) · [Manufacturing checklist](SF-Talkie/Validation/ERC_DRC_REVIEW.md#closure-checklist)
@@ -55,7 +55,7 @@ Select a preview to open the full **4961 × 3508 px** sheet. The seven 300 dpi i
 
 The [63-file project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) and its fabrication archive remain byte-for-byte identical to the revisions in the [release note](SF-Talkie/Fabrication-Review/SF_Talkie_V1.0_Phases_1-6_Release_Note.pdf). The individual PNGs and the release note are available separately in this repository.
 
-## Validation and release holds
+## Validation & holds
 
 | KiCad 10.0.8 check | Result |
 |---|---|
@@ -63,7 +63,7 @@ The [63-file project ZIP](SF_Talkie_V1.0_Seven_Sheet_Review.zip) and its fabrica
 | [DRC](SF-Talkie/Validation/DRC.json) | Zero errors, zero warnings, zero unrouted items and zero schematic parity differences. |
 | Electrical connectivity | 104 nets, 429 pin assignments and 157 references. Phase 6 preserved all pin assignments and component positions. |
 
-### Phase 1 · Schematic power symbols
+### Phase 1 · Power symbols
 
 Replaced 27 GND, three +3V3 and two +4V local labels with power symbols. The seven linked sheets retain the original electrical connections.
 
