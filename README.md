@@ -2,6 +2,8 @@
 
 ![SF-Talkie UHF prototype — 3D view of the PCB](SF-Talkie/Renders/SF_Talkie_3D_Dark_Banner.png)
 
+**Full-size 3D renders:** [Light theme](SF-Talkie/Renders/SF_Talkie_3D.png) · [Dark theme](SF-Talkie/Renders/SF_Talkie_3D_Dark_Banner.png)
+
 **V1.0 UHF prototype** · Designed by Sherif Fathy · KiCad 10.0.8
 
 **PCB routing: 100% complete** · **Six of six CAD phases complete** · **Fabrication on hold**
