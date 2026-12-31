@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="21" role="img" aria-label="ERC: Pass">
+  <title>ERC: Pass</title>
+  <clipPath id="rounded"><rect width="55" height="21" rx="4"/></clipPath>
+  <g clip-path="url(#rounded)">
+    <rect width="55" height="21" fill="#384455"/>
+    <rect x="26" width="29" height="21" fill="#167442"/>
+  </g>
+  <g fill="white" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="13.0" y="14.5" textLength="19" lengthAdjust="spacingAndGlyphs">ERC</text>
+    <text x="40.5" y="14.5" textLength="22" lengthAdjust="spacingAndGlyphs">Pass</text>
+  </g>
+</svg>

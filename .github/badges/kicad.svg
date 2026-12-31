@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="21" role="img" aria-label="KiCad: 10.0.8">
+  <title>KiCad: 10.0.8</title>
+  <clipPath id="rounded"><rect width="75" height="21" rx="4"/></clipPath>
+  <g clip-path="url(#rounded)">
+    <rect width="75" height="21" fill="#384455"/>
+    <rect x="37" width="38" height="21" fill="#2459A6"/>
+  </g>
+  <g fill="white" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="18.5" y="14.5" textLength="30" lengthAdjust="spacingAndGlyphs">KiCad</text>
+    <text x="56.0" y="14.5" textLength="31" lengthAdjust="spacingAndGlyphs">10.0.8</text>
+  </g>
+</svg>

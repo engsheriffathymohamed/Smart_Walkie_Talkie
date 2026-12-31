@@ -1,5 +1,7 @@
 # SF-Talkie | Smart Walkie Talkie
 
+[![KiCad: 10.0.8](.github/badges/kicad.svg)](SF-Talkie/KiCad/SF_Talkie.kicad_pro) [![PCB routing: 100%](.github/badges/routing.svg)](#validation--holds) [![ERC: Pass](.github/badges/erc.svg)](SF-Talkie/Validation/ERC.json) [![DRC: Pass](.github/badges/drc.svg)](SF-Talkie/Validation/DRC.json)
+
 ![SF-Talkie UHF prototype — 3D view of the PCB](SF-Talkie/Renders/SF_Talkie_3D_Dark_Banner.png)
 
 **3D renders:** [Light](SF-Talkie/Renders/SF_Talkie_3D.png) · [Dark](SF-Talkie/Renders/SF_Talkie_3D_Dark_Banner.png)
